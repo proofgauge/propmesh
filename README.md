@@ -86,6 +86,36 @@ propmesh export --preset vending-kiosk --format glb --surface-materials -o kiosk
 
 Python: `export_glb(mesh, "kiosk-materials.glb", surface_materials=True)`. This keeps all authored geometry and vertex base colors, grouping by source material and uniform strong luminous color; it does not make opaque glazing transparent or promise illumination of surrounding geometry in every viewer. Metallic/roughness values are artistic proxies, not measured materials. Mixed strong emissive triangles require a future emissive-texture implementation and are explicitly rejected. CLI/Python only; OBJ and local Studio retain their original output. See [evidence and constraints](docs/glb-surface-materials-20261225.md).
 
+
+### Optional historical earthenware scene prop (Python / GLB)
+
+An independent procedural domestic object inspired by ancient Egyptian desert-clay
+vessels, with actual hollow geometry, a rounded lip, restrained hand-form variation,
+and an optional generated tangent-space normal map:
+
+```python
+from pathlib import Path
+from propmesh.earthenware import generate_earthenware_jar
+from propmesh import export_glb
+from propmesh.earthenware_pbr import mesh_to_earthenware_pbr_glb
+
+jar = generate_earthenware_jar(seed=42, segments=160)
+export_glb(jar, "jar-geometry.glb", surface_materials=True)
+Path("jar-textured.glb").write_bytes(
+    mesh_to_earthenware_pbr_glb(seed=42, segments=160, resolution=1024, desert_finish=True)
+)
+```
+
+This is a scene asset, not a measured archaeological replica or usable ceramic vessel.
+All dimensions and surface parameters are artist-authored; the primary visual
+reference and actual comparison are documented in
+[the research notes](docs/earthenware-desert-finish-20261225.md).
+The six existing presets, render defaults and CLI/Studio are unchanged; import
+the exported jar GLB in a compatible DCC (actual Blender import tested).
+Normal textures encode relief rather than painted light/shadow; 512 / 1024 /
+2048 texture options have different CPU and memory costs. No claim of
+independent photographic quality acceptance.
+
 ## Importing into 3D Engines & DCC Tools
 
 Every `.glb` uses standard right-handed **Y-up** coordinates in meters, centered on X/Z and ground-aligned at `y = 0`, with per-vertex `POSITION`, `NORMAL`, and linear `COLOR_0`:
