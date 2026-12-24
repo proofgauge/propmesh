@@ -76,6 +76,16 @@ export_obj(mesh, "pod.obj")
 print(mesh.vertex_count, mesh.face_count, mesh.dimensions_m)
 ```
 
+### Optional grouped GLB surface materials
+
+The original GLB output remains the default and is unchanged for valid existing assets. For an opt-in grouped GLB with distinct surface proxies and actual glTF emission on uniformly luminous authored faces:
+
+```bash
+propmesh export --preset vending-kiosk --format glb --surface-materials -o kiosk-materials.glb
+````
+
+Python: `export_glb(mesh, "kiosk-materials.glb", surface_materials=True)`. This keeps all authored geometry and vertex base colors, grouping by source material and uniform strong luminous color; it does not make opaque glazing transparent or promise illumination of surrounding geometry in every viewer. Metallic/roughness values are artistic proxies, not measured materials. Mixed strong emissive triangles require a future emissive-texture implementation and are explicitly rejected. CLI/Python only; OBJ and local Studio retain their original output. See [evidence and constraints](docs/glb-surface-materials-20261225.md).
+
 ## Importing into 3D Engines & DCC Tools
 
 Every `.glb` uses standard right-handed **Y-up** coordinates in meters, centered on X/Z and ground-aligned at `y = 0`, with per-vertex `POSITION`, `NORMAL`, and linear `COLOR_0`:
