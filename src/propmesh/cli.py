@@ -34,6 +34,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_exp = sub.add_parser("export", help="Generate and export a 3D mesh (.glb or .obj/.mtl)")
     _add_gen_args(p_exp)
     p_exp.add_argument("--format", choices=("glb", "obj"), default="glb", help="Output 3D format")
+    p_exp.add_argument("--surface-materials", action="store_true", help="GLB only: opt-in authored materials and light emission")
     p_exp.add_argument("-o", "--output", required=True, help="Output file path")
 
     p_ren = sub.add_parser("render", help="Render a 3D studio preview PNG")
@@ -70,12 +71,14 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.command == "export":
+        if args.surface_materials and args.format != "glb":
+            parser.error("--surface-materials is only supported with --format glb")
         mesh = generate_prop(
             args.preset, seed=args.seed, scale=args.scale, span=args.span, detail=args.detail,
             weathering=args.weathering, hue=args.hue,
         )
         if args.format == "glb":
-            out = export_glb(mesh, args.output)
+            out = export_glb(mesh, args.output, surface_materials=args.surface_materials)
             print(f"Exported GLB: {out} ({mesh.vertex_count:,} verts, {mesh.face_count:,} tris, {out.stat().st_size:,} bytes)")
         else:
             obj_p, mtl_p = export_obj(mesh, args.output)
