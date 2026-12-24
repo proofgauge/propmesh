@@ -16,7 +16,7 @@ _PROFILE = np.array([
     [0.000,.043], [.004,.055], [.012,.066], [.028,.079],
     [.052,.091], [.086,.097], [.120,.096], [.149,.089],
     [.173,.076], [.187,.059], [.196,.045], [.205,.042],
-    [.216,.042], [.225,.048], [.229,.050], [.233,.048]
+    [.216,.042], [.220,.0425], [.225,.044]
 ],dtype=np.float64)
 
 def _radius(ys: np.ndarray) -> np.ndarray:
@@ -57,10 +57,13 @@ def generate_earthenware_jar(*,seed:int=42,segments:int=160) -> MeshData:
         rr+=.00008*np.sin(23*theta+197*y+p[2])*np.sin(17*theta-233*y+p[4])
         dy=.0008*t**2*np.sin(theta+p[4])+.00035*t**4*np.sin(5*theta+p[1])
         return np.stack((rr*np.cos(theta),np.broadcast_to(y+dy,rr.shape),rr*np.sin(theta)),axis=1)
-    yo=np.unique(np.r_[np.linspace(0,.233,105),_PROFILE[:,0]])
+    yo=np.unique(np.r_[np.linspace(0,.225,105),_PROFILE[:,0]])
     outer=[ring(y,r) for y,r in zip(yo,_radius(yo),strict=True)]
-    # Eight continuous rounded lip rings turn from exterior to the cavity.
-    lip=[ring(y,r) for y,r in ((.2335,.0476),(.2343,.0465),(.2347,.0448),(.2345,.0430),(.234,.0417),(.233,.0408),(.2315,.0400),(.230,.0400))]
+    # An actual curved elliptical lip cross section starts at the last
+    # outer profile ring and turns continuously inwards. Exact dimensions
+    # are artistic "ours", not taken from the photograph.
+    phi=np.linspace(-math.pi/2,math.pi+math.pi/6,19)[1:]
+    lip=[ring(.2314+.0064*math.sin(a),.044+.0068*math.cos(a)) for a in phi]
     yi=np.unique(np.r_[np.linspace(.008,.225,100),_PROFILE[(_PROFILE[:,0]>.008)&(_PROFILE[:,0]<.225),0]])[::-1]
     inner=[ring(y,r-.006) for y,r in zip(yi,_radius(yi),strict=True)]
     rings=outer+lip+inner
