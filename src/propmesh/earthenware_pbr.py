@@ -84,10 +84,12 @@ def _surface_chart(mesh: MeshData, segments: int):
     return chart,uva,ta,src,length
 
 
-def _normal_texture(seed:int, length:float, resolution:int=1024):
+def _normal_texture(seed:int, length:float, resolution:int=1024, *, desert_finish:bool=False):
     """Periodic height slopes -> tangent-space normal map; no baked lighting."""
-    if type(resolution) is not int or resolution not in (512,1024):
-        raise ValueError("normal texture resolution must be 512 or 1024")
+    if type(resolution) is not int or resolution not in (512,1024,2048):
+        raise ValueError("normal texture resolution must be 512, 1024 or 2048")
+    if type(desert_finish) is not bool:
+        raise ValueError("desert_finish must be a boolean")
     width_m=.58  # ours: nominal circumference near belly; not exact neck metric.
     rng=np.random.default_rng(seed ^ 0x61A2FC)
     fy=np.fft.fftfreq(resolution,d=length/resolution)[:,None]
@@ -101,6 +103,37 @@ def _normal_texture(seed:int, length:float, resolution:int=1024):
     fine=band(320.,130.);coarse=band(102.,65.)
     pore=np.clip((-fine-1.05)/1.1,0.,1.);pore=pore*pore*(3-2*pore)
     height=.000024*fine+.000018*coarse-.000075*pore
+    # Higher-resolution mode only: irregular finer relief, below the
+    # geometry/standard texture sample spacing. Ours; no measured sample.
+    if resolution==2048:
+        micro=band(700.,260.)
+        height+=.000010*micro
+    if desert_finish:
+        # Restrained variation observed comparatively in Met desert-clay
+        # photos 36.1.107/108/109; all metric values are ours. Preserve
+        # a matte field instead of applying a black-topped firing finish.
+        broad=band(8.,5.)
+        height*=.74+.18*np.tanh(broad)
+        sparse_pore=np.clip((-fine-1.55)/.95,0.,1.)
+        sparse_pore=sparse_pore*sparse_pore*(3-2*sparse_pore)
+        height+=.000050*pore-.000045*sparse_pore
+        # Occasional shallow, tapered, short tool/weather marks; no long
+        # uniform horizontal bands and no copied artifact pattern.
+        sy,sx=length/resolution,width_m/resolution
+        span=math.ceil(.013/min(sx,sy))
+        for _ in range(110):
+            cy,cx=rng.integers(0,resolution,size=2)
+            angle=float(rng.normal(0.,.55))
+            c,sn=math.cos(angle),math.sin(angle)
+            long=float(rng.uniform(.0016,.0038))
+            short=float(rng.uniform(.00030,.00070))
+            depth=float(rng.uniform(.000015,.000055))
+            idx=np.arange(-span,span+1)
+            xx=idx[None,:]*sx;yy=idx[:,None]*sy
+            a=c*xx+sn*yy;b=-sn*xx+c*yy
+            q=(a/long)**2+(b/short)**2
+            field=-depth*np.exp(-.5*q)*np.clip((9.-q)/3.,0.,1.)
+            height[np.ix_((cy+idx)%resolution,(cx+idx)%resolution)]+=field
     # Texture coordinates grow right/down as in glTF images.
     du=(np.roll(height,-1,axis=1)-np.roll(height,1,axis=1))*(resolution/(2*width_m))
     dv=(np.roll(height,-1,axis=0)-np.roll(height,1,axis=0))*(resolution/(2*length))
@@ -111,10 +144,12 @@ def _normal_texture(seed:int, length:float, resolution:int=1024):
     return out.getvalue(),height,vec
 
 
-def mesh_to_earthenware_pbr_glb(*, seed:int=42, segments:int=160, resolution:int=1024)->bytes:
+def mesh_to_earthenware_pbr_glb(*, seed:int=42, segments:int=160, resolution:int=1024, desert_finish:bool=False)->bytes:
     """Opt-in jar-only GLB with generated, embedded normal texture and UVs."""
-    if type(resolution) is not int or resolution not in (512,1024):
-        raise ValueError("normal texture resolution must be 512 or 1024")
+    if type(resolution) is not int or resolution not in (512,1024,2048):
+        raise ValueError("normal texture resolution must be 512, 1024 or 2048")
+    if type(desert_finish) is not bool:
+        raise ValueError("desert_finish must be a boolean")
     mesh=generate_earthenware_jar(seed=seed,segments=segments)
     chart,uv,tang,_,length=_surface_chart(mesh,segments)
     raw=mesh_to_glb_bytes(chart,surface_materials=True)
@@ -136,7 +171,7 @@ def mesh_to_earthenware_pbr_glb(*, seed:int=42, segments:int=160, resolution:int
         return len(doc['accessors'])-1
     attrs=doc['meshes'][0]['primitives'][0]['attributes']
     attrs['TEXCOORD_0']=accessor(uv,'VEC2');attrs['TANGENT']=accessor(tang,'VEC4')
-    png,_,_=_normal_texture(seed,length,resolution)
+    png,_,_=_normal_texture(seed,length,resolution,desert_finish=desert_finish)
     im=view(png)
     doc['images']=[{'bufferView':im,'mimeType':'image/png','name':'procedural_clay_normal_ours'}]
     doc['samplers']=[{'magFilter':9729,'minFilter':9987,'wrapS':10497,'wrapT':10497}]
