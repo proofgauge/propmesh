@@ -15,8 +15,8 @@ from .generator import MeshData, MAT_REGOLITH, _compute_smooth_normals
 _PROFILE = np.array([
     [0.000,.043], [.004,.055], [.012,.066], [.028,.079],
     [.052,.091], [.086,.097], [.120,.096], [.149,.089],
-    [.173,.076], [.187,.059], [.196,.045], [.205,.042],
-    [.216,.042], [.220,.0425], [.225,.044]
+    [.173,.076], [.187,.059], [.196,.045], [.205,.041],
+    [.212,.040], [.219,.0415], [.225,.044]
 ],dtype=np.float64)
 
 def _radius(ys: np.ndarray) -> np.ndarray:
@@ -56,7 +56,14 @@ def generate_earthenware_jar(*,seed:int=42,segments:int=160) -> MeshData:
         rr=r+delta+.000055*np.sin(y*2*math.pi/.006+0.7*np.sin(3*theta+p[3]))
         rr+=.00008*np.sin(23*theta+197*y+p[2])*np.sin(17*theta-233*y+p[4])
         dy=.0008*t**2*np.sin(theta+p[4])+.00035*t**4*np.sin(5*theta+p[1])
-        return np.stack((rr*np.cos(theta),np.broadcast_to(y+dy,rr.shape),rr*np.sin(theta)),axis=1)
+        # Restrained hand-form drift (ours): non-axisymmetric shape in
+        # material coordinates, with identical offsets for inner and outer
+        # rings at the same height. Keep the flat ground base unchanged.
+        form=np.sin(math.pi*min(1.0,max(0.0,t)))**2
+        shift_x=.0017*form*math.sin(p[0]+1.6*t)
+        shift_z=.0013*form*math.cos(p[1]+1.2*t)
+        rr+=.0012*form*np.sin(theta+p[4]+3.0*t)
+        return np.stack((rr*np.cos(theta)+shift_x,np.broadcast_to(y+dy,rr.shape),rr*np.sin(theta)+shift_z),axis=1)
     yo=np.unique(np.r_[np.linspace(0,.225,105),_PROFILE[:,0]])
     outer=[ring(y,r) for y,r in zip(yo,_radius(yo),strict=True)]
     # An actual curved elliptical lip cross section starts at the last
