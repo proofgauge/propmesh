@@ -1,0 +1,7 @@
+# Hand-form neck and body test, V5 — read 2026-12-25 JST
+
+Base 9d234891a1dcea533ceb33dc644052aeb0b15c71. From two official Met 36.1.109 catalogue photographs and primary manufacturing evidence https://doi.org/10.1016/j.jasrep.2021.102989 . The rounded lip of V4 is preserved; a modest concavity in the neck, plus a bounded low-frequency material-coordinate centerline/asymmetric radial drift are ours, representing hand-formed visual irregularity, not a traced or exact artifact. No new materials or source images used. First and second surface use same height-dependent offsets, base drift zero.
+
+Actual root Cycles 640² 24spp front and oblique, same lighting/camera composition policy: neck curvature closer to observed artifact, silhouette asymmetry remains intentionally subtle. V4/V5 profile resampling and pigment order differ, not a pixel-isolated comparison. Actual V5 39,682 vertices /79,360 faces, dimensions .19208 × .23900 × .19659 m. Root 16 new jar cases pass; actual Blender imported BVH self-overlap 180 total same/shared topology, disjoint nonadjacent 0. This is not an all-seed proof, no independent exact full V5 geometry audit yet. Existing six presets/exporter unchanged.
+
+Worst faults: residual uniform macro surface and fine relief, subtle asymmetry still rather regular, no measured material/dimensions for Met object. Visual HOLD; no main update. No fees or new dependencies. Actual work 3 minutes plus CPU render/independent review pending.
