@@ -1,0 +1,312 @@
+{
+  "raw_sha256": "91d82e1e2714000143f8dda51b3647b5d17e7a532cb9c825a618ac448d04cfff",
+  "gates": {
+    "shape_raster": true,
+    "directional_level1": true,
+    "broad": true,
+    "local": true,
+    "source_exact": true
+  },
+  "all_numeric": true,
+  "lower_mean_A_B": [
+    0.006171819878964559,
+    0.006171819878964559
+  ],
+  "views": {
+    "+1": {
+      "control_decoded_exact": true,
+      "proxy_levels": {
+        "0": {
+          "r": 0.8503192331395449,
+          "top30_sign": 0.9911228406909789,
+          "pixels": 13891,
+          "delta_RMS_proxy": 0.049081322035658514,
+          "delta_RMS_actual": 0.015011607776708454,
+          "pred_positive_fraction": 0.5033474911813405,
+          "actual_positive_fraction": 0.5008998632207904,
+          "old_direct_increment_corr_old_beauty": 0.28854399877109344,
+          "fixed_direct_increment_corr_new_beauty": 0.289249695331371,
+          "gate": true
+        },
+        "1": {
+          "r": 0.8415311374027807,
+          "top30_sign": 0.988003838771593,
+          "pixels": 13891,
+          "delta_RMS_proxy": 0.032796767047798235,
+          "delta_RMS_actual": 0.015011607776708454,
+          "pred_positive_fraction": 0.5019077100280758,
+          "actual_positive_fraction": 0.5008998632207904,
+          "old_direct_increment_corr_old_beauty": 0.283979812620965,
+          "fixed_direct_increment_corr_new_beauty": 0.28802217419856385,
+          "gate": true
+        },
+        "2": {
+          "r": 0.47017649898226904,
+          "top30_sign": 0.8085412667946257,
+          "pixels": 13891,
+          "delta_RMS_proxy": 0.01732894360218498,
+          "delta_RMS_actual": 0.015011607776708454,
+          "pred_positive_fraction": 0.5074508674681448,
+          "actual_positive_fraction": 0.5008998632207904,
+          "old_direct_increment_corr_old_beauty": 0.167265494186979,
+          "fixed_direct_increment_corr_new_beauty": 0.1498591085695379,
+          "gate": true
+        }
+      },
+      "broad": {
+        "0.12-0.24": {
+          "A": 0.2727788235294117,
+          "B": 0.2733294117647059,
+          "abs": 0.0005505882352941915,
+          "gate": true
+        },
+        "0.3-0.42": {
+          "A": 0.4211443137254902,
+          "B": 0.4211443137254902,
+          "abs": 0.0,
+          "gate": true
+        },
+        "0.48-0.6": {
+          "A": 0.5029466666666667,
+          "B": 0.5032298039215686,
+          "abs": 0.00028313725490192176,
+          "gate": true
+        },
+        "0.7-0.8": {
+          "A": 0.6106898039215686,
+          "B": 0.6110988235294117,
+          "abs": 0.00040901960784311964,
+          "gate": true
+        }
+      },
+      "stats_A": {
+        "height_px": 230,
+        "width_px": 184,
+        "pixels": 13049,
+        "local_RMS": 0.02158670533706987,
+        "bands": [
+          0.012098030445906866,
+          0.0072959914889144,
+          0.007906735287217397,
+          0.00834924057834468,
+          0.010387675487194065
+        ],
+        "tail_percentiles": [
+          -0.05858281903328855,
+          -0.03596684599256228,
+          -0.00040113765047569347,
+          0.034212340394702126,
+          0.05612382693526858
+        ],
+        "components": {
+          "-1": {
+            "density_per1k": 6.284006437274887,
+            "median_area": 4.0,
+            "count": 82
+          },
+          "1": {
+            "density_per1k": 5.287761514292283,
+            "median_area": 4.0,
+            "count": 69
+          }
+        },
+        "tile_count": 16,
+        "tile_Q90_Q10": 1.8183568925146725
+      },
+      "stats_B": {
+        "height_px": 230,
+        "width_px": 184,
+        "pixels": 13048,
+        "local_RMS": 0.021678718704252274,
+        "bands": [
+          0.012099515057452062,
+          0.007407727023977765,
+          0.00786013030748456,
+          0.008408773039763463,
+          0.010389213199192011
+        ],
+        "tail_percentiles": [
+          -0.05926627820753527,
+          -0.036520251658004085,
+          -0.00013463178751114708,
+          0.03340603819690757,
+          0.05524904850876288
+        ],
+        "components": {
+          "-1": {
+            "density_per1k": 6.9742489270386265,
+            "median_area": 4.0,
+            "count": 91
+          },
+          "1": {
+            "density_per1k": 5.441446965052116,
+            "median_area": 4.0,
+            "count": 71
+          }
+        },
+        "tile_count": 16,
+        "tile_Q90_Q10": 1.7970005055414542
+      },
+      "local_ratio": 1.004262501653015,
+      "bands_ratio": [
+        1.0001227151437446,
+        1.0153146471227574,
+        0.9941056608018506,
+        1.0071302845881804,
+        1.0001480323485117
+      ],
+      "local_gate": true,
+      "rgb_diff_RMS": 0.004687261036670294,
+      "source_visible_pixels": 34347
+    },
+    "-1": {
+      "control_decoded_exact": true,
+      "proxy_levels": {
+        "0": {
+          "r": 0.8256687659451699,
+          "top30_sign": 0.9872993050563144,
+          "pixels": 13908,
+          "delta_RMS_proxy": 0.042792568481634215,
+          "delta_RMS_actual": 0.013485216994837235,
+          "pred_positive_fraction": 0.5012223180903077,
+          "actual_positive_fraction": 0.4998561978717285,
+          "old_direct_increment_corr_old_beauty": 0.23413146036410706,
+          "fixed_direct_increment_corr_new_beauty": 0.23813896129958337,
+          "gate": true
+        },
+        "1": {
+          "r": 0.8188220934620601,
+          "top30_sign": 0.9872993050563144,
+          "pixels": 13908,
+          "delta_RMS_proxy": 0.029146422661290305,
+          "delta_RMS_actual": 0.013485216994837235,
+          "pred_positive_fraction": 0.505176876617774,
+          "actual_positive_fraction": 0.4998561978717285,
+          "old_direct_increment_corr_old_beauty": 0.2306140513675232,
+          "fixed_direct_increment_corr_new_beauty": 0.2394110789828006,
+          "gate": true
+        },
+        "2": {
+          "r": 0.49272126174136793,
+          "top30_sign": 0.8241073568176371,
+          "pixels": 13908,
+          "delta_RMS_proxy": 0.01626118898566912,
+          "delta_RMS_actual": 0.013485216994837235,
+          "pred_positive_fraction": 0.5036669542709232,
+          "actual_positive_fraction": 0.4998561978717285,
+          "old_direct_increment_corr_old_beauty": 0.13505655054601706,
+          "fixed_direct_increment_corr_new_beauty": 0.15291880002086772,
+          "gate": true
+        }
+      },
+      "broad": {
+        "0.12-0.24": {
+          "A": 0.26239843137254903,
+          "B": 0.2615647058823529,
+          "abs": 0.0008337254901961133,
+          "gate": true
+        },
+        "0.3-0.42": {
+          "A": 0.40181960784313725,
+          "B": 0.40310627450980385,
+          "abs": 0.0012866666666666027,
+          "gate": true
+        },
+        "0.48-0.6": {
+          "A": 0.5225545098039215,
+          "B": 0.5225545098039215,
+          "abs": 0.0,
+          "gate": true
+        },
+        "0.7-0.8": {
+          "A": 0.5956956862745098,
+          "B": 0.5956956862745098,
+          "abs": 0.0,
+          "gate": true
+        }
+      },
+      "stats_A": {
+        "height_px": 230,
+        "width_px": 184,
+        "pixels": 12934,
+        "local_RMS": 0.022316796771662532,
+        "bands": [
+          0.012581573023281518,
+          0.007521519628475538,
+          0.00836424534809621,
+          0.010568447417337304,
+          0.01119174254418162
+        ],
+        "tail_percentiles": [
+          -0.06448896428939396,
+          -0.03704143936147482,
+          -0.0002064627651243347,
+          0.034551545371899264,
+          0.055830929645808824
+        ],
+        "components": {
+          "-1": {
+            "density_per1k": 6.185248183083346,
+            "median_area": 4.0,
+            "count": 80
+          },
+          "1": {
+            "density_per1k": 4.484304932735426,
+            "median_area": 5.0,
+            "count": 58
+          }
+        },
+        "tile_count": 15,
+        "tile_Q90_Q10": 2.0933853756471046
+      },
+      "stats_B": {
+        "height_px": 230,
+        "width_px": 184,
+        "pixels": 12931,
+        "local_RMS": 0.022282562701372185,
+        "bands": [
+          0.012407982988844862,
+          0.007537751812674537,
+          0.008434386117371991,
+          0.010566552343101573,
+          0.011193030356475208
+        ],
+        "tail_percentiles": [
+          -0.06246063426258588,
+          -0.037231565325821475,
+          -0.00019327750791021427,
+          0.03423195052633024,
+          0.05785346353358063
+        ],
+        "components": {
+          "-1": {
+            "density_per1k": 5.722681927151806,
+            "median_area": 5.0,
+            "count": 74
+          },
+          "1": {
+            "density_per1k": 5.026680071146856,
+            "median_area": 4.0,
+            "count": 65
+          }
+        },
+        "tile_count": 15,
+        "tile_Q90_Q10": 2.03789327321624
+      },
+      "local_ratio": 0.9984659953379234,
+      "bands_ratio": [
+        0.9862028353596616,
+        1.0021580990279604,
+        1.0083857857292227,
+        0.9998206856541083,
+        1.0001150680770672
+      ],
+      "local_gate": true,
+      "rgb_diff_RMS": 0.0042187548206740035,
+      "source_visible_pixels": 34488
+    }
+  },
+  "art": "HOLD: no meaningful native320 bilateral visual gain; no 640 or production adoption",
+  "original_evaluator_failure_retained": true,
+  "render_count": 0
+}
