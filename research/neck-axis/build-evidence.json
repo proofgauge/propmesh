@@ -1,0 +1,75 @@
+{
+  "source_sha256": "58c339c8c5283220029fd8f1a329e20f4b60009d58a708816e803318c61e4114",
+  "coordinate": {
+    "amplitude_m": 0.0042,
+    "start_y_m": 0.18,
+    "end_y_m": 0.225
+  },
+  "vertices": 39682,
+  "chart_vertices": 40252,
+  "faces": 79360,
+  "changed_source": 11205,
+  "affected_source": 11526,
+  "below_cut_position_exact": true,
+  "below_cut_count": 28965,
+  "normal_changed": 9532,
+  "tangent_changed": 9556,
+  "lower_basis_changes_neighborhood_only": 310,
+  "max_displacement_m": 0.004200000315904617,
+  "bounds_exact": true,
+  "volume_m3": [
+    0.0006972599446783226,
+    0.000697259898118229
+  ],
+  "volume_relative_error": 6.67758043847612e-08,
+  "centroid_m": [
+    [
+      7.881837888392349e-05,
+      0.10915328031131338,
+      -0.0007959113605239905
+    ],
+    [
+      0.000510431658400728,
+      0.10915327569569042,
+      -0.000795908506394791
+    ]
+  ],
+  "support_min_cross_m2": 3.767222789355868e-05,
+  "foot_area_m2": 0.003320335291745864,
+  "min_face_area": [
+    1.4036487326944946e-08,
+    1.4264422403941572e-08
+  ],
+  "min_face_cos": 0.9858099875468088,
+  "basis_old": {
+    "min_abs_uv_det": 2.1625186441553979e-07,
+    "min_tangent_cos": 0.9964698059422059,
+    "p01_tangent_cos": 0.999295073796409,
+    "nonpositive_handedness": 0,
+    "max_normal_unit_error": 5.960464477539063e-08,
+    "max_tangent_unit_error": 5.960464477539063e-08,
+    "max_normal_tangent_dot": 5.960464477539063e-08
+  },
+  "basis_new": {
+    "min_abs_uv_det": 2.1625186441553979e-07,
+    "min_tangent_cos": 0.9964698059422059,
+    "p01_tangent_cos": 0.9992951331040042,
+    "nonpositive_handedness": 0,
+    "max_normal_unit_error": 5.960464477539063e-08,
+    "max_tangent_unit_error": 5.960464477539063e-08,
+    "max_normal_tangent_dot": 5.960464477539063e-08
+  },
+  "gates": {
+    "volume": true,
+    "orientation": true,
+    "ground": true,
+    "basis": true
+  },
+  "preliminary_pass": true,
+  "rendered": false,
+  "candidate_sha256": "50904dd01bec7663ed948d41114c20234868db4b4290034a20949bf1dba7b0ab",
+  "non_PNT_binary_exact": true,
+  "attributes_and_materials_exact": true,
+  "build_s": 2.171595480001997,
+  "finite_audit": "pending"
+}
