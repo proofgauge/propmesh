@@ -1,0 +1,59 @@
+{
+  "status": "fresh deliverable reopened and rendered",
+  "glb": {
+    "triangle_count": 1269760,
+    "imported_vertices": 639441,
+    "dimensions_m": [
+      0.18718430399894714,
+      0.18861232697963715,
+      0.23976345360279083
+    ],
+    "uv_layer_count": 3,
+    "attributes": [
+      "_CLAYEXTERNALMASK",
+      "_UPPEROUTERISOTROPICNORMALS",
+      "_CLAYINNERUPPERMASK",
+      "position",
+      ".select_vert",
+      ".edge_verts",
+      "sharp_edge",
+      ".select_poly",
+      "sharp_face",
+      ".corner_vert",
+      ".corner_edge",
+      "UVMap",
+      "UVMap.001",
+      "UVMap.002"
+    ]
+  },
+  "native_dimensions_m": [
+    0.18718430399894714,
+    0.18861232697963715,
+    0.23976345360279083
+  ],
+  "native_mesh_vertices": 637151,
+  "uv_layers": [
+    "UVMap",
+    "ClaySurfaceGlobalField",
+    "ClayInsideUniqueField"
+  ],
+  "textures_reopened": [
+    "outer-clay-rgb-roughness.png",
+    "outer-height.png",
+    "inner-clay-rgb-roughness.png",
+    "inner-height.png"
+  ],
+  "render_s": 59.87813121000363,
+  "render_sha256": "2243eb4d40adeedfeaeee957dc8a600c21b4ce466e7a0988454d3b6d89475e87",
+  "size": [
+    640,
+    640
+  ],
+  "shader_scope": "native Blender exact graph with 16-bit linear maps quantized from original float fields",
+  "benchmark_pixel_compare": {
+    "mean_absolute_rgb8_difference": 0.0006119791666666667,
+    "p99_rgb8_difference": 0.0,
+    "max_rgb8_difference": 6,
+    "fraction_rgb_channels_within_2": 0.9999796549479166
+  }
+}

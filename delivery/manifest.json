@@ -1,0 +1,376 @@
+{
+  "files": {
+    "LICENSE": {
+      "bytes": 1067,
+      "sha256": "47314705090a7b313389d91612d327b956ae6fcb6297de80f71c1b181eb04fab",
+      "parts": [
+        {
+          "name": "files/LICENSE",
+          "bytes": 1067,
+          "sha256": "47314705090a7b313389d91612d327b956ae6fcb6297de80f71c1b181eb04fab",
+          "gzip": false
+        }
+      ]
+    },
+    "benchmark-640.png": {
+      "bytes": 566818,
+      "sha256": "8595f9a7a9a7218717b45ca4fa2e7c5187032b4d0b43dd8c883e0d648fb18a64",
+      "parts": [
+        {
+          "name": "files/benchmark-640.png",
+          "bytes": 566818,
+          "sha256": "8595f9a7a9a7218717b45ca4fa2e7c5187032b4d0b43dd8c883e0d648fb18a64",
+          "gzip": false
+        }
+      ]
+    },
+    "dimensions.json": {
+      "bytes": 3207,
+      "sha256": "9cef923412b29f89673fecb79f9cd2bbbcd0a5464cc1d67e7d3e4d8e0e1e194c",
+      "parts": [
+        {
+          "name": "files/dimensions.json",
+          "bytes": 3207,
+          "sha256": "9cef923412b29f89673fecb79f9cd2bbbcd0a5464cc1d67e7d3e4d8e0e1e194c",
+          "gzip": false
+        }
+      ]
+    },
+    "export_delivery.py": {
+      "bytes": 8847,
+      "sha256": "d29f502978848483c4fd9dc80e3b91e8b590183ff20fc078ac5605e532593d3a",
+      "parts": [
+        {
+          "name": "files/export_delivery.py",
+          "bytes": 8847,
+          "sha256": "d29f502978848483c4fd9dc80e3b91e8b590183ff20fc078ac5605e532593d3a",
+          "gzip": false
+        }
+      ]
+    },
+    "jar.blend": {
+      "bytes": 67479761,
+      "sha256": "5510d1193419e96c2f597cfdfaedbf8929173de3fb2fa234e03ab248076c1835",
+      "parts": [
+        {
+          "name": "parts/jar.blend.001.part",
+          "bytes": 7500000,
+          "sha256": "5604493f274172705fcf5b77f90abecf64cffc309d33eaef24c71677cd43aabb",
+          "gzip": false
+        },
+        {
+          "name": "parts/jar.blend.002.part",
+          "bytes": 7500000,
+          "sha256": "6875105ade9a67b6ad41c9e68ce50dc165c7e5752373d0ff83d206beb5e98d36",
+          "gzip": false
+        },
+        {
+          "name": "parts/jar.blend.003.part",
+          "bytes": 7500000,
+          "sha256": "10699eb1f975d7b53f1605f56b1ebca3ce8374f0be27579437e9d1286bafb004",
+          "gzip": false
+        },
+        {
+          "name": "parts/jar.blend.004.part",
+          "bytes": 7500000,
+          "sha256": "fae64fd4e73176d7b8ae7862a0fd56f4cdf0ab0ab41786fdf230847809043ecc",
+          "gzip": false
+        },
+        {
+          "name": "parts/jar.blend.005.gz",
+          "bytes": 7160366,
+          "sha256": "5a7d11ebd837bba08b2cb8f948a60fac29d7ff7c0d0c7c19e879ed75234d1341",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.blend.006.gz",
+          "bytes": 7021540,
+          "sha256": "5d0bf234aac51881d0688e2c49b348f51b49c587c3b0b03ad06ab8e8d89870f7",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.blend.007.part",
+          "bytes": 7500000,
+          "sha256": "7abe4628681a6a264aaa3e64021aa8cc825337d458ae6d00808363c697abeae6",
+          "gzip": false
+        },
+        {
+          "name": "parts/jar.blend.008.gz",
+          "bytes": 7268463,
+          "sha256": "84b31c5bb69df15202622db4e517949cd68b7dc98896f3ed36e3d3ab37223942",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.blend.009.part",
+          "bytes": 7479761,
+          "sha256": "3daa28dfb2b5aad246fc6c0903d2c9763d0764b9c08be6430a47828c7f30e12d",
+          "gzip": false
+        }
+      ]
+    },
+    "jar.glb": {
+      "bytes": 53528564,
+      "sha256": "acd025ba84f42710d8ccbc6a75d12876094878210464e8db8f394a20cbf9a7d2",
+      "parts": [
+        {
+          "name": "parts/jar.glb.001.gz",
+          "bytes": 302862,
+          "sha256": "bc4eecc3cad6ac07589fcc30f33642a47336523724678e4f15ebdae823cddd4d",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.glb.002.gz",
+          "bytes": 6329582,
+          "sha256": "02a0df9071ded242d46b773eb23df7aa63844a222bfd55c3d7aa4abbb07c23c0",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.glb.003.gz",
+          "bytes": 6608485,
+          "sha256": "146d42a7792132f34a391f3176d7f829b852489b4f28f859296e28868faaa81a",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.glb.004.gz",
+          "bytes": 3389675,
+          "sha256": "88a6d5f284ce0d1ba41fa4acbe8358e055160ca27c6127e99cb3da3e2573c2cf",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.glb.005.gz",
+          "bytes": 5078704,
+          "sha256": "5ef0875a82940c8db8322e69acaaf58b8e5d3cdbccde2506ddae95cb58912d7c",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.glb.006.gz",
+          "bytes": 2547863,
+          "sha256": "ba95054f319b2262739511059aa3230f926377fde569b401542401d22111fdee",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.glb.007.gz",
+          "bytes": 2376025,
+          "sha256": "922d516e99578c2696573b82b7668db1bfa3847588eea4b9fd4d9b5debd6f720",
+          "gzip": true
+        },
+        {
+          "name": "parts/jar.glb.008.gz",
+          "bytes": 327383,
+          "sha256": "c18262d38dc7e9ddb78ff97c750cd836806984a1d9abfe822304ca4903e2f4ef",
+          "gzip": true
+        }
+      ]
+    },
+    "source/generate_original.py": {
+      "bytes": 49060,
+      "sha256": "344e38fa435626ddc63da5eefcce7cfc28c9d71ad0364ea08f8fb3e8a35ce4ea",
+      "parts": [
+        {
+          "name": "files/source/generate_original.py",
+          "bytes": 49060,
+          "sha256": "344e38fa435626ddc63da5eefcce7cfc28c9d71ad0364ea08f8fb3e8a35ce4ea",
+          "gzip": false
+        }
+      ]
+    },
+    "source/propmesh-intrinsic-state-single-mesh-adapter-private-20261225/B-actual-arrays.npz": {
+      "bytes": 654312,
+      "sha256": "157412d5cc07bbbf3d45f141c404421de68edb6574c42449b5084647e4358005",
+      "parts": [
+        {
+          "name": "files/source/propmesh-intrinsic-state-single-mesh-adapter-private-20261225/B-actual-arrays.npz",
+          "bytes": 654312,
+          "sha256": "157412d5cc07bbbf3d45f141c404421de68edb6574c42449b5084647e4358005",
+          "gzip": false
+        }
+      ]
+    },
+    "source/propmesh-intrinsic-state-single-mesh-adapter-private-20261225/candidate-base.png": {
+      "bytes": 791320,
+      "sha256": "be87d9a95ff748c97902984b03d9736a14d9adf5155fcb96018a28ac07aaeab3",
+      "parts": [
+        {
+          "name": "files/source/propmesh-intrinsic-state-single-mesh-adapter-private-20261225/candidate-base.png",
+          "bytes": 791320,
+          "sha256": "be87d9a95ff748c97902984b03d9736a14d9adf5155fcb96018a28ac07aaeab3",
+          "gzip": false
+        }
+      ]
+    },
+    "source/propmesh-intrinsic-state-single-mesh-adapter-private-20261225/candidate-mr.png": {
+      "bytes": 509202,
+      "sha256": "b184ac926dc035a7474c5485ac404919869f1f231998acc131facf27944b14a6",
+      "parts": [
+        {
+          "name": "files/source/propmesh-intrinsic-state-single-mesh-adapter-private-20261225/candidate-mr.png",
+          "bytes": 509202,
+          "sha256": "b184ac926dc035a7474c5485ac404919869f1f231998acc131facf27944b14a6",
+          "gzip": false
+        }
+      ]
+    },
+    "source/propmesh-light-rig-paired-seed-capture-time-private-20261225/stage_math.py": {
+      "bytes": 2477,
+      "sha256": "e2756209def349154014ed74772fcbee2f1362dc726cf77de02902802a50a9b4",
+      "parts": [
+        {
+          "name": "files/source/propmesh-light-rig-paired-seed-capture-time-private-20261225/stage_math.py",
+          "bytes": 2477,
+          "sha256": "e2756209def349154014ed74772fcbee2f1362dc726cf77de02902802a50a9b4",
+          "gzip": false
+        }
+      ]
+    },
+    "source/propmesh-shoulder-private-20261225/camera.json": {
+      "bytes": 2591,
+      "sha256": "2f548d0a8cbbad8b9053827d894179b5433e66c589bfec7e7a287ac944bb26b8",
+      "parts": [
+        {
+          "name": "files/source/propmesh-shoulder-private-20261225/camera.json",
+          "bytes": 2591,
+          "sha256": "2f548d0a8cbbad8b9053827d894179b5433e66c589bfec7e7a287ac944bb26b8",
+          "gzip": false
+        }
+      ]
+    },
+    "source/propmesh-shoulder-private-20261225/shoulder.glb": {
+      "bytes": 5814628,
+      "sha256": "1ce63031ec96d459b773bd6fb6964687f61707536069a204ca0fb2f3a3eb32ed",
+      "parts": [
+        {
+          "name": "files/source/propmesh-shoulder-private-20261225/shoulder.glb",
+          "bytes": 5814628,
+          "sha256": "1ce63031ec96d459b773bd6fb6964687f61707536069a204ca0fb2f3a3eb32ed",
+          "gzip": false
+        }
+      ]
+    },
+    "textures/inner-basecolor-srgb.png": {
+      "bytes": 319050,
+      "sha256": "da8c505ca454839f9151ecc5eb1dfbfe38266bf1a78e23a8afc0954035260a48",
+      "parts": [
+        {
+          "name": "files/textures/inner-basecolor-srgb.png",
+          "bytes": 319050,
+          "sha256": "da8c505ca454839f9151ecc5eb1dfbfe38266bf1a78e23a8afc0954035260a48",
+          "gzip": false
+        }
+      ]
+    },
+    "textures/inner-clay-rgb-roughness.png": {
+      "bytes": 2392459,
+      "sha256": "b7f121ea9422fce6e4298a27beb46c3ec47e7803fb1912860518f0b6d55eeda6",
+      "parts": [
+        {
+          "name": "files/textures/inner-clay-rgb-roughness.png",
+          "bytes": 2392459,
+          "sha256": "b7f121ea9422fce6e4298a27beb46c3ec47e7803fb1912860518f0b6d55eeda6",
+          "gzip": false
+        }
+      ]
+    },
+    "textures/inner-height.png": {
+      "bytes": 809745,
+      "sha256": "364ccfe3896a7719b48ba2292c40901e0155264833d254cfac1f9dc30c217c96",
+      "parts": [
+        {
+          "name": "files/textures/inner-height.png",
+          "bytes": 809745,
+          "sha256": "364ccfe3896a7719b48ba2292c40901e0155264833d254cfac1f9dc30c217c96",
+          "gzip": false
+        }
+      ]
+    },
+    "textures/outer-basecolor-srgb.png": {
+      "bytes": 5759830,
+      "sha256": "f27156a5944ce8f018a5a7ef2e3d48d25a50b23554ca53e03e7e3be31004b1ab",
+      "parts": [
+        {
+          "name": "files/textures/outer-basecolor-srgb.png",
+          "bytes": 5759830,
+          "sha256": "f27156a5944ce8f018a5a7ef2e3d48d25a50b23554ca53e03e7e3be31004b1ab",
+          "gzip": false
+        }
+      ]
+    },
+    "textures/outer-clay-rgb-roughness.png": {
+      "bytes": 47171867,
+      "sha256": "b0ffb34e88ef1322ed50ea9f52636d1c7951954c44c1e4837e24370313517a71",
+      "parts": [
+        {
+          "name": "parts/textures/outer-clay-rgb-roughness.png.001.part",
+          "bytes": 7500000,
+          "sha256": "02e616b5becb92d2130f814537b3edf33a86002cc2295a120e9018c422553e88",
+          "gzip": false
+        },
+        {
+          "name": "parts/textures/outer-clay-rgb-roughness.png.002.part",
+          "bytes": 7500000,
+          "sha256": "6758c257d45ed79248f96aae6610ea7bbe9cb8ca06cfd46ad5877a6f5ef13353",
+          "gzip": false
+        },
+        {
+          "name": "parts/textures/outer-clay-rgb-roughness.png.003.part",
+          "bytes": 7500000,
+          "sha256": "319a6cdcc588fac9ec2926a760f8a2d89b00d9462d6af490be65a30f34729942",
+          "gzip": false
+        },
+        {
+          "name": "parts/textures/outer-clay-rgb-roughness.png.004.part",
+          "bytes": 7500000,
+          "sha256": "44b949d91440abc48a0d2cdba121f4636768de8fa125a96847280244e3772599",
+          "gzip": false
+        },
+        {
+          "name": "parts/textures/outer-clay-rgb-roughness.png.005.part",
+          "bytes": 7500000,
+          "sha256": "2e40618b36e9b113d8ebc274744e7dd73cb08407f04860cab35eea824991de44",
+          "gzip": false
+        },
+        {
+          "name": "parts/textures/outer-clay-rgb-roughness.png.006.part",
+          "bytes": 7500000,
+          "sha256": "dc0ca00334ac71ebb9f61d28e459f033670eda1628b70c991e2b2a0755fe603c",
+          "gzip": false
+        },
+        {
+          "name": "parts/textures/outer-clay-rgb-roughness.png.007.part",
+          "bytes": 2171867,
+          "sha256": "88ce2c1c4e2c043d347c04008493e4445c7d7985ea189b1ce95f78959686ceaf",
+          "gzip": false
+        }
+      ]
+    },
+    "textures/outer-height.png": {
+      "bytes": 14119447,
+      "sha256": "8c1c71e6b4ef56d70ca4437510985c29b56e5ff25baa94f5adad2e03bde945d6",
+      "parts": [
+        {
+          "name": "parts/textures/outer-height.png.001.part",
+          "bytes": 7500000,
+          "sha256": "65ebdec892631ce359c81da576a60d7da96e6679fdc11a239a8d2a3ded173c76",
+          "gzip": false
+        },
+        {
+          "name": "parts/textures/outer-height.png.002.part",
+          "bytes": 6619447,
+          "sha256": "6fee5791383d0c764bc8fc75fe252921d2198e6f133abdf7339be91e03e8a098",
+          "gzip": false
+        }
+      ]
+    },
+    "verify_delivery.py": {
+      "bytes": 3656,
+      "sha256": "f7c5b66d77e9cb99211d4d4e2778c358542eb2701a0f4db959c4ceb4a3bef07e",
+      "parts": [
+        {
+          "name": "files/verify_delivery.py",
+          "bytes": 3656,
+          "sha256": "f7c5b66d77e9cb99211d4d4e2778c358542eb2701a0f4db959c4ceb4a3bef07e",
+          "gzip": false
+        }
+      ]
+    }
+  }
+}

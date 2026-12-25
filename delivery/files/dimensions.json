@@ -1,0 +1,116 @@
+{
+  "source": "retained visual-midpoint-front-benchmark-20261225 exact generator",
+  "native_vertex_count": 637151,
+  "native_triangles": 1269760,
+  "bounds_min_m": [
+    -0.09288658201694489,
+    -0.09345390647649765,
+    0.0
+  ],
+  "bounds_max_m": [
+    0.09429772198200226,
+    0.0951584205031395,
+    0.23976345360279083
+  ],
+  "dimensions_xyz_m": [
+    0.18718430399894714,
+    0.18861232697963715,
+    0.23976345360279083
+  ],
+  "uv_layers": [
+    "UVMap",
+    "ClaySurfaceGlobalField",
+    "ClayInsideUniqueField"
+  ],
+  "textures": [
+    {
+      "name": "outer-clay-rgb-roughness.png",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "png_bit_depth": 16,
+      "linear": true,
+      "max_normalized_roundtrip_error": 7.68899917602539e-06,
+      "sha256": "b0ffb34e88ef1322ed50ea9f52636d1c7951954c44c1e4837e24370313517a71",
+      "bytes": 47171867
+    },
+    {
+      "name": "outer-height.png",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "png_bit_depth": 16,
+      "linear": true,
+      "max_normalized_roundtrip_error": 7.68899917602539e-06,
+      "sha256": "8c1c71e6b4ef56d70ca4437510985c29b56e5ff25baa94f5adad2e03bde945d6",
+      "bytes": 14119447
+    },
+    {
+      "name": "inner-clay-rgb-roughness.png",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "png_bit_depth": 16,
+      "linear": true,
+      "max_normalized_roundtrip_error": 7.68899917602539e-06,
+      "sha256": "b7f121ea9422fce6e4298a27beb46c3ec47e7803fb1912860518f0b6d55eeda6",
+      "bytes": 2392459
+    },
+    {
+      "name": "inner-height.png",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "png_bit_depth": 16,
+      "linear": true,
+      "max_normalized_roundtrip_error": 7.68899917602539e-06,
+      "sha256": "364ccfe3896a7719b48ba2292c40901e0155264833d254cfac1f9dc30c217c96",
+      "bytes": 809745
+    }
+  ],
+  "shape_units": "meter; glTF +Y up, Blender +Z up",
+  "glb_shading": "geometry with UVs, material slots, custom mask attributes; native Blender scene carries actual mixed material; separate 16-bit PNG linear RGB/roughness A and height maps (h=(v-0.5)*0.002 m)",
+  "geometry_changed": false,
+  "photo_assets_included": false,
+  "material_encoding_only": "16-bit lossless PNG quantization of prior float texture values, actual source generator retained for original float fields",
+  "glb_geometry": {
+    "triangles": 1269760,
+    "dims_xyz_m": [
+      0.18718430399894714,
+      0.23976345360279083,
+      0.18861232697963715
+    ],
+    "primitive_attributes": [
+      [
+        "_CLAYEXTERNALMASK",
+        "_CLAYINNERUPPERMASK",
+        "_UPPEROUTERISOTROPICNORMALS",
+        "POSITION",
+        "NORMAL",
+        "TEXCOORD_0",
+        "TEXCOORD_1",
+        "TEXCOORD_2"
+      ],
+      [
+        "_CLAYEXTERNALMASK",
+        "_CLAYINNERUPPERMASK",
+        "_UPPEROUTERISOTROPICNORMALS",
+        "POSITION",
+        "NORMAL",
+        "TEXCOORD_0",
+        "TEXCOORD_1",
+        "TEXCOORD_2"
+      ]
+    ],
+    "sha256": "acd025ba84f42710d8ccbc6a75d12876094878210464e8db8f394a20cbf9a7d2",
+    "bytes": 53528564
+  },
+  "native_blend": {
+    "sha256": "5510d1193419e96c2f597cfdfaedbf8929173de3fb2fa234e03ab248076c1835",
+    "bytes": 67479761
+  }
+}
