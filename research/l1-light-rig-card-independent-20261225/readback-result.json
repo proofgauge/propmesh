@@ -1,0 +1,115 @@
+{
+  "actual_render_s": 21.119583051011432,
+  "results": {
+    "+1": {
+      "actual_png_sha": [
+        "f272ddac2f40ebbe7538ae70ef3815f5c90783fb28ff5b5cb3753ca560f6af3b",
+        "1929932d046b853e4c693b3a8243b4026bea168c8c5097341368304f4133e09b"
+      ],
+      "bands_ratio": [
+        1.0901886283643123,
+        0.987437505568919,
+        0.9657488029163728,
+        0.882071002824966,
+        0.8787402856810399
+      ],
+      "body_all_on_plateau": true,
+      "card_min_z": 0.011950066313147545,
+      "local_pixels": 12999,
+      "new_stage_ray_t": [
+        0.2847734713626375,
+        1.3407468318612286
+      ],
+      "numeric": {
+        "far_ratio": 1.0945361256812136,
+        "local_ratio": 1.0249544738944318,
+        "lower_gain": 0.11926110792565792,
+        "lower_ratio_A": 0.5431502856840051,
+        "lower_ratio_B": 0.6624113936096631,
+        "mid_ratio": 1.0072301587548977,
+        "spread_ratio": 0.7794683527392542,
+        "upper_mid_B": 1.10722978629245
+      },
+      "old_control_IDAT_count": 17,
+      "old_control_exact_pixel_count": 409600,
+      "old_flat_hit": 100160,
+      "old_flat_missing_rows": [
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319
+      ],
+      "old_numeric_HOLD": true,
+      "prior_loop_same_array_keys": [
+        "P",
+        "L",
+        "UV",
+        "N",
+        "W"
+      ],
+      "stage_hit": 102400,
+      "stage_min_doubled_area": 0.008411743347726191,
+      "stage_power_W_ui": 7.711420059204102,
+      "visible_pixels": 34347
+    },
+    "-1": {
+      "actual_png_sha": [
+        "69d69befc043094894035254ddaeda085bdf5d29237349af7c6ffe71ba44535a",
+        "d318f7b0c3fc0285fe16b74461955a465259fab8915a481aa28901f380d9b917"
+      ],
+      "bands_ratio": [
+        1.040375694842101,
+        0.9671269980167526,
+        0.9453855222672327,
+        0.8781561859087609,
+        0.829109942565378
+      ],
+      "body_all_on_plateau": true,
+      "card_min_z": 0.011950066313147545,
+      "local_pixels": 12732,
+      "new_stage_ray_t": [
+        0.28477313052241643,
+        1.3407467894571878
+      ],
+      "numeric": {
+        "far_ratio": 1.112982787547454,
+        "local_ratio": 0.9914489587278075,
+        "lower_gain": 0.12157702406038717,
+        "lower_ratio_A": 0.500550088029094,
+        "lower_ratio_B": 0.6221271120894811,
+        "mid_ratio": 1.0091000920065383,
+        "spread_ratio": 0.7106860470727977,
+        "upper_mid_B": 1.0377216206568298
+      },
+      "old_control_IDAT_count": 17,
+      "old_control_exact_pixel_count": 409600,
+      "old_flat_hit": 100160,
+      "old_flat_missing_rows": [
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319
+      ],
+      "old_numeric_HOLD": true,
+      "prior_loop_same_array_keys": [
+        "P",
+        "L",
+        "UV",
+        "N",
+        "W"
+      ],
+      "stage_hit": 102400,
+      "stage_min_doubled_area": 0.00841174993392567,
+      "stage_power_W_ui": 7.711420059204102,
+      "visible_pixels": 34488
+    }
+  },
+  "scope": "Saved-only readback; no new render; one seed without replicate no noise-vs-light attribution",
+  "wall_s": 3.5403064699930837
+}
