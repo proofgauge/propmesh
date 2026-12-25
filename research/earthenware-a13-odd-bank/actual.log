@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/b94e5c6ce5d1/propmesh-odd-bank-private-20261225/probe.py", line 237, in <module>
+    render(A,B,F,front,support,vc,width)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/b94e5c6ce5d1/propmesh-odd-bank-private-20261225/probe.py", line 218, in render
+    sc.render.resolution_x=96;sc.render.resolution_y=48;bpy.context.view_layer.update();p=world_to_camera_view(sc,cam,Vector((0,0,0)));qx=world_to_camera_view(sc,cam,Vector((.001016,0,0)));qy=world_to_camera_view(sc,cam,Vector((0,.001016,0)));need(abs((qx.x-p.x)*96-1)<1e-4 and abs((qy.y-p.y)*48-1)<1e-4,'projection scale')
+                                                                                                                                                                                                                                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/b94e5c6ce5d1/propmesh-odd-bank-private-20261225/probe.py", line 20, in need
+    if not bool(v):raise AssertionError(name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: projection scale
+
+Error: script failed, file: 'propmesh-odd-bank-private-20261225/probe.py', exiting.
+Blender 4.3.2
+
+Blender quit

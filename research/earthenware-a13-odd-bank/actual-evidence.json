@@ -1,0 +1,271 @@
+{
+  "plan_sha256": "2e30ace2d63fd74a23e41596b59480f6518785fdd1530570a0894d5456572f35",
+  "source_sha256": "d118366e5a20ee9fd0b775666bac832179d8c5acd380e21a66465f55bfd1019d",
+  "source_A7_sha256": "931406d554f5568b563f34ac5f8adf4b89b6fd55dd071a62dc47639718ebc5a8",
+  "best_shoulder_sha256": "1ce63031ec96d459b773bd6fb6964687f61707536069a204ca0fb2f3a3eb32ed",
+  "A12_unmodified_failed_source_sha256": "14e4b994080d97fc1bd85c702bf7d9e41b7c6293d623e269f25bd2cfe68f4ee8",
+  "Blender": "4.3.2",
+  "renders": [],
+  "gates": {
+    "synthetic": true,
+    "exact_PL_pair_balance": true,
+    "actual_geometry": true,
+    "actual_blender_geometry_readback": true
+  },
+  "synthetic": {
+    "analytic_f64": [
+      {
+        "support_triangles": 6,
+        "projected_support_area": 2.9999999999999997e-06,
+        "support_face_sha256": "8cadf01d88e2efc3eb980653b76623c543b613c4003b18798b337f88d4a7b1f9",
+        "peak": 0.00018,
+        "removed_PL_volume": 1.8e-10,
+        "surface_area_on_support": 3.0640331945020404e-06,
+        "closed_shell_difference": 1.7999999999999896e-10
+      },
+      {
+        "support_triangles": 6,
+        "projected_support_area": 2.9999999999999997e-06,
+        "support_face_sha256": "8cadf01d88e2efc3eb980653b76623c543b613c4003b18798b337f88d4a7b1f9",
+        "peak": 0.00018,
+        "removed_PL_volume": 1.8e-10,
+        "surface_area_on_support": 3.0640331945020404e-06,
+        "closed_shell_difference": 1.7999999999999896e-10
+      }
+    ],
+    "analytic_f32": [
+      {
+        "support_triangles": 6,
+        "projected_support_area": 3.0000002849847146e-06,
+        "support_face_sha256": "8cadf01d88e2efc3eb980653b76623c543b613c4003b18798b337f88d4a7b1f9",
+        "peak": 0.00018000000272877514,
+        "removed_PL_volume": 1.8000001982785827e-10,
+        "surface_area_on_support": 3.064033481476536e-06,
+        "closed_shell_difference": 1.8000001982785574e-10
+      },
+      {
+        "support_triangles": 6,
+        "projected_support_area": 3.0000002849847146e-06,
+        "support_face_sha256": "8cadf01d88e2efc3eb980653b76623c543b613c4003b18798b337f88d4a7b1f9",
+        "peak": 0.00018000000272877514,
+        "removed_PL_volume": 1.8000001982785827e-10,
+        "surface_area_on_support": 3.064033481476536e-06,
+        "closed_shell_difference": 1.8000001982785574e-10
+      }
+    ],
+    "mirror_integer_proof": {
+      "support_face_ids_sha256": "c41ae1618661c81c6d255ecec15d87d9d8b18dc8e9ae2b660dded12fed61b956",
+      "support_faces": 14,
+      "weight_sha256": "a446777219ffe7f51f3050625d97ca1a685a978f8303811c59fba1f5d981e0b9",
+      "weight_pair_max_error": 0,
+      "actual_delta_sha256": "783d382d731e53106598f69f3694ae9b67ca3badcc042cbc5f42e6ec904b378c",
+      "delta_nonzero_vertices": 2,
+      "max_absolute_delta_ticks": 1024,
+      "max_absolute_delta_m": 7.62939453125e-06,
+      "signed_volume_numerator_exact": "0",
+      "area_unit_QX_QY": 3.3881317890172014e-21,
+      "volume_unit_QX_QY_QZ": 8.414516322357459e-30,
+      "exact_projected_area_integer": "2575564800000000",
+      "max_peak_m": 0.0001220703125,
+      "peak_idx": [
+        12
+      ]
+    },
+    "mirror_physical": [
+      {
+        "support_triangles": 14,
+        "projected_support_area": 8.72635297355373e-06,
+        "support_face_sha256": "c41ae1618661c81c6d255ecec15d87d9d8b18dc8e9ae2b660dded12fed61b956",
+        "peak": 0.0001220703125,
+        "removed_PL_volume": 3.040283592011435e-10,
+        "surface_area_on_support": 8.752578232349575e-06,
+        "closed_shell_difference": 3.0402835920115236e-10
+      },
+      {
+        "support_triangles": 14,
+        "projected_support_area": 8.72635297355373e-06,
+        "support_face_sha256": "c41ae1618661c81c6d255ecec15d87d9d8b18dc8e9ae2b660dded12fed61b956",
+        "peak": 0.0001220703125,
+        "removed_PL_volume": 3.0402835920114357e-10,
+        "surface_area_on_support": 8.752833577558506e-06,
+        "closed_shell_difference": 3.0402835920115236e-10
+      }
+    ],
+    "mirror_relative_errors": {
+      "peak": 0.0,
+      "removed_PL_volume": 1.7004594051820205e-16,
+      "surface_area_on_support": 2.9172862327172475e-05
+    },
+    "mirror_graph": [
+      {
+        "vertices": 50,
+        "faces": 96,
+        "edge_count": 144,
+        "Euler": 2,
+        "max_link_degree": 7,
+        "min_projection_area2": 6.217248937900877e-07,
+        "min_face_area": 3.1086244689504383e-07,
+        "global_gap": 0.005877929739654064,
+        "min_local_gap": 0.005877929739654064,
+        "min_x_spacing": 0.0011823431123048067,
+        "min_y_spacing": 0.00048828125,
+        "shell_volume": 1.3505436397967964e-07
+      },
+      {
+        "vertices": 50,
+        "faces": 96,
+        "edge_count": 144,
+        "Euler": 2,
+        "max_link_degree": 7,
+        "min_projection_area2": 6.217248937900877e-07,
+        "min_face_area": 3.1086244689504383e-07,
+        "global_gap": 0.005877929739654064,
+        "min_local_gap": 0.005877929739654064,
+        "min_x_spacing": 0.0011823431123048067,
+        "min_y_spacing": 0.00048828125,
+        "shell_volume": 1.3505436397967964e-07
+      }
+    ],
+    "negative_rejections": {
+      "wrong_diagonal": "integer paired PL weights",
+      "one_quantum_unpaired": "integer antisymmetric delta ticks",
+      "peak_changed": "integer exact peak",
+      "support_added": "integer same support vertices",
+      "boundary_moved": "boundary/back unchanged",
+      "height_addition": "integer negative-only",
+      "face_reversed": "front projected orientation",
+      "row_duplicate": "row/column injectivity",
+      "negative_gap": "local gap",
+      "positive_but_thin_gap": "local gap",
+      "nonfinite": "finite"
+    }
+  },
+  "wall_s": 6.4353436900055385,
+  "cpu_s": 6.568634579000001,
+  "rss_KiB": 345528,
+  "actual_spec": {
+    "seed_provenance_no_random_draw": 20261225,
+    "max_width_nominal_m": 0.0028,
+    "peak_m_ours": 0.00018,
+    "kappa": 0.75,
+    "gap_to_peak_nominal_A": 1.123439070704012e-06,
+    "gap_to_peak_nominal_B": 1.123439070704012e-06,
+    "qY_qZ": 7.450580596923828e-09,
+    "qX": 9.094947017729282e-13,
+    "base_microheight_range_m": [
+      -7.497378376634612e-06,
+      7.489976276587882e-06
+    ],
+    "source_matrix_sha256": "02d2b37390138708f0b336eacd1949b8452b58e351892dd5331b0f9d16e7a498",
+    "base_sha256": "34e549676f52900a2a99095816f8a65ce66a355f4f4a67b7b6cee26215fdadc2",
+    "A_sha256": "ba5c84db570eec9cb3af3d2ba2466faa4a9f74801a4a135bb55b4b3169c83398",
+    "B_sha256": "107c4b7d6e65cfed7ffd8bf00b330e82f5be91bc54934968128c18a01f24a3de",
+    "carrier_grid": [
+      185,
+      321
+    ],
+    "original_A12_executed_again": false,
+    "global_gap_expected_analytic_m": 0.003947303196741138
+  },
+  "fields_sha256": "6904af67c46357533c1d9ae6cdd63eb6bec375381cca15be3893576efaed04c0",
+  "actual_integer_proof": {
+    "support_face_ids_sha256": "26e63cb1c352bd915343714c7cb4c9ddd5d661fa5a45cbdf40ae25b38720e106",
+    "support_faces": 3070,
+    "weight_sha256": "dcf0fdb0eb94fb67c6eff958325bc38b3a7371fa0d8d1738d3b6caef64db5649",
+    "weight_pair_max_error": 0,
+    "actual_delta_sha256": "3e7ddfc10ce46e9ec6861a41c777216f27116f9fbed58188e5845d3dd46847d3",
+    "delta_nonzero_vertices": 1362,
+    "max_absolute_delta_ticks": 2598,
+    "max_absolute_delta_m": 1.9356608390808105e-05,
+    "signed_volume_numerator_exact": "0",
+    "area_unit_QX_QY": 3.3881317890172014e-21,
+    "volume_unit_QX_QY_QZ": 8.414516322357459e-30,
+    "exact_projected_area_integer": "3658846114831104",
+    "max_peak_m": 0.00018000458277356302,
+    "peak_idx": [
+      29692
+    ]
+  },
+  "actual_stats_pregraph": [
+    {
+      "support_triangles": 3070,
+      "projected_support_area": 1.2396652832781345e-05,
+      "support_face_sha256": "26e63cb1c352bd915343714c7cb4c9ddd5d661fa5a45cbdf40ae25b38720e106",
+      "peak": 0.00018000458277356302,
+      "removed_PL_volume": 6.918120309706599e-10,
+      "surface_area_on_support": 1.2484419215740705e-05,
+      "closed_shell_difference": 6.918120309694272e-10
+    },
+    {
+      "support_triangles": 3070,
+      "projected_support_area": 1.2396652832781345e-05,
+      "support_face_sha256": "26e63cb1c352bd915343714c7cb4c9ddd5d661fa5a45cbdf40ae25b38720e106",
+      "peak": 0.00018000458277356302,
+      "removed_PL_volume": 6.918120309706599e-10,
+      "surface_area_on_support": 1.2488256284762221e-05,
+      "closed_shell_difference": 6.918120309711213e-10
+    }
+  ],
+  "actual_errors_pregraph": {
+    "peak": 0.0,
+    "removed_PL_volume": 0.0,
+    "surface_area_on_support": 0.00030725418617471423
+  },
+  "actual_stats": [
+    {
+      "support_triangles": 3070,
+      "projected_support_area": 1.2396652832781345e-05,
+      "support_face_sha256": "26e63cb1c352bd915343714c7cb4c9ddd5d661fa5a45cbdf40ae25b38720e106",
+      "peak": 0.00018000458277356302,
+      "removed_PL_volume": 6.918120309706599e-10,
+      "surface_area_on_support": 1.2484419215740705e-05,
+      "closed_shell_difference": 6.918120309694272e-10
+    },
+    {
+      "support_triangles": 3070,
+      "projected_support_area": 1.2396652832781345e-05,
+      "support_face_sha256": "26e63cb1c352bd915343714c7cb4c9ddd5d661fa5a45cbdf40ae25b38720e106",
+      "peak": 0.00018000458277356302,
+      "removed_PL_volume": 6.918120309706599e-10,
+      "surface_area_on_support": 1.2488256284762221e-05,
+      "closed_shell_difference": 6.918120309711213e-10
+    }
+  ],
+  "actual_errors": {
+    "peak": 0.0,
+    "removed_PL_volume": 0.0,
+    "surface_area_on_support": 0.00030725418617471423
+  },
+  "actual_geometry": [
+    {
+      "vertices": 118770,
+      "faces": 237536,
+      "edge_count": 356304,
+      "Euler": 2,
+      "max_link_degree": 7,
+      "min_projection_area2": 1.5290161220482545e-09,
+      "min_face_area": 7.764400168515802e-10,
+      "global_gap": 0.003947303164750338,
+      "min_local_gap": 0.005818100180476904,
+      "min_x_spacing": 0.00012237392365932465,
+      "min_y_spacing": 1.249462366104126e-05,
+      "shell_volume": 9.531544716489279e-06
+    },
+    {
+      "vertices": 118770,
+      "faces": 237536,
+      "edge_count": 356304,
+      "Euler": 2,
+      "max_link_degree": 7,
+      "min_projection_area2": 1.5290161220482545e-09,
+      "min_face_area": 7.764400168515802e-10,
+      "global_gap": 0.003947303164750338,
+      "min_local_gap": 0.005818159785121679,
+      "min_x_spacing": 0.00012237392365932465,
+      "min_y_spacing": 1.249462366104126e-05,
+      "shell_volume": 9.531544716489277e-06
+    }
+  ],
+  "fatal": "AssertionError('projection scale')",
+  "technical_all_pass": false
+}
