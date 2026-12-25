@@ -1,0 +1,17 @@
+# Alternate-view structural diagnosis of the held jar (2026-12-25)
+
+**Camera diagnosis only; no object improvement or art pass.** One actual 320 × 320 CPU Blender render of the corrected foot-mask material checkpoint, exactly same physical jar geometry, 4096 × 2048 authored continuous material field, B light, passive white card and stage. Only camera changes to an authored alternate azimuth -35°, elevation +22°, same orthographic scale/distance/target. No material or clay geometry modification. Original asset and main untouched. The right white panel is the unchanged studio card entering the frame under the alternate camera, not part of the jar.
+
+- Actual image `alt-view-320.png` — 160330 bytes, SHA-256 `78d8fa5758ff13812f0ff11a4f1bf50b0d27ddb99e9b9198f034488ceae2e00a`.
+- Exact executed source `render_alt_view.py` — 30433 bytes, SHA-256 `6ae03650df501046ce5d54ea1a8d5f48be48e484b28d003076dd998a5ce9d87a`; 19.57 s actual render, field/geometry creation separate. Requires earlier authored local inputs.
+- Comparison `comparison-320.jpg` — SHA-256 `e49ff2418994e5d55a09e414209f1b81c5054918d69204733966ff114c143893`. Met second photo, old actual front 320 and alternate actual 320 cropped/scaled only for apparent height. The two model views have same object/light but different camera. Museum photo camera/light unknown and second image does NOT show the interior; no comparison to real aperture dimensions or inner material is implied.
+- Previous [foot-mask best front 320/640 and exact source](https://github.com/proofgauge/propmesh/tree/f3aaa9c1269a1bc650b2755458817e51e3cb197f/research/visual-curved-coupon-foot-mask-20261225) preserved.
+
+Direct visual diagnosis: true open aperture and rounded rolled rim are visible, as is the jar's three-dimensional body rather than a flat frontal view. Exterior granular field reads continuous from this camera. The upper inner neck and rolled rim transition, however, appear distinctly smoother and lighter than the outer clay, with an apparent change in material character. That is a practical viewpoint-specific material issue, not evidence that the ancient vessel's interior was exactly this or any other colour/finish. A focused intrinsic inside-clay continuation trial may be useful while maintaining the existing exterior. Do not make further arbitrary millimetre-level rim tweaks to cure a shading/material issue.
+
+Worst remaining observations:
+1. Upper inner mouth wall and exterior clay appearance are not sufficiently continuous to convincingly read as a related clay construction under this alternate view.
+2. Museum second exterior view still shows greater varied colour, grains, pores and workmanship than the authored jar; no calibrated source for real interior.
+3. White studio card is visible at right; this is a diagnostic composition limitation only, not a defect in object geometry. Art, production performance and historical accuracy remain held.
+
+Reference: Metropolitan Museum of Art, Globular necked jar of desert clay 36.1.109, Rogers Fund, 1936, [object](https://www.metmuseum.org/art/collection/search/552612), [second official image](https://collectionapi.metmuseum.org/api/collection/v1/iiif/552612/1218757/main-image), [Open Access/CC0](https://www.metmuseum.org/hubs/open-access), read 2026-12-25. Public Domain image used only in the qualitative picture comparison. No photo data copied into model, texture or lighting.
