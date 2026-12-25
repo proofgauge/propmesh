@@ -1,0 +1,209 @@
+{
+  "status": "GEOMETRY_NUMERICAL_PENDING_FINITE_AUDIT",
+  "source_sha256": {
+    "propmesh/earthenware.py": "59aa308e208d43072081d756b4d72e1240e950ea2dd78e70b04073abaa419940",
+    "propmesh/earthenware_pbr.py": "7f88190bd405810226230b76c23c5769be7ea50d05336ecacd7b9b4e58085289",
+    "propmesh/earthenware_weathering.py": "6d482d6276dacda3d0c5499cbc7efee3c0498119c17c0fa23dd2d8af7dcf57a3"
+  },
+  "base_sha256": "59e72614bbba5702679280845525869614bb5cd48eb61b23468e048b21293814",
+  "input_axial_sha256": "a5a2189a57ec59bc812eb3694377c311a87a62b5a46df634729b95a079a70f16",
+  "output_sha256": "58c339c8c5283220029fd8f1a329e20f4b60009d58a708816e803318c61e4114",
+  "output_file_bytes": 5814628,
+  "welded_vertices": 39682,
+  "chart_vertices": 40252,
+  "triangles": 79360,
+  "edges": 119040,
+  "edge_incidence_two": true,
+  "oriented_edge_balance": true,
+  "euler": 2,
+  "world_map": {
+    "amplitude_m": 0.0105,
+    "cutoff_y_m": 0.105,
+    "radial_inner_transition_m": 0.025,
+    "theoretical_radial_monotonic_derivative_min": 0.58,
+    "upper_source_y_min": 0.12012727558612823,
+    "upper_chart_count": 20863,
+    "upper_position_normal_tangent_exact": true
+  },
+  "old_bbox_m": [
+    [
+      -0.0954383984208107,
+      0.0,
+      -0.09886481612920761
+    ],
+    [
+      0.09664406627416611,
+      0.24025455117225647,
+      0.09772039949893951
+    ]
+  ],
+  "new_bbox_m": [
+    [
+      -0.0950302854180336,
+      0.0,
+      -0.09879495948553085
+    ],
+    [
+      0.09652181714773178,
+      0.24025455117225647,
+      0.09704971313476562
+    ]
+  ],
+  "max_displacement_m": 0.01050000164080245,
+  "changed_source_vertices": 16480,
+  "ground_cap_min_radial_cross_m2": 3.677749713911806e-05,
+  "ground_cap_area_m2_before_after": [
+    0.0058101927936029555,
+    0.003320335291745864
+  ],
+  "volume_m3_before_after": [
+    0.0007403783436291424,
+    0.0006972599446783226
+  ],
+  "volume_centroid_before_after_m": [
+    [
+      7.177120438342884e-05,
+      0.10380958851188483,
+      -0.000755222034037159
+    ],
+    [
+      7.881837888392349e-05,
+      0.10915328031131338,
+      -0.0007959113605239905
+    ]
+  ],
+  "signed_projected_centroid_inside_all_support_edges_min_cross_m2": 3.718254571100094e-05,
+  "face_area_min_m2_before_after": [
+    1.4036487326944946e-08,
+    1.4036487326944946e-08
+  ],
+  "min_face_normal_cos": 0.9901576757921924,
+  "paired_ring_levels_count": 13,
+  "paired_ring_points_count": 2080,
+  "paired_radial_m_before_range": [
+    0.005999083131669192,
+    0.00600000413636749
+  ],
+  "paired_radial_m_after_range": [
+    0.005999083131669192,
+    0.006000006142666499
+  ],
+  "paired_radial_max_change_m": 6.845900471508237e-09,
+  "paired_euclidean_m_before_range": [
+    0.005999993456887044,
+    0.0060000066669498526
+  ],
+  "paired_euclidean_m_after_range": [
+    0.005999962280725912,
+    0.006000008031366019
+  ],
+  "paired_euclidean_max_change_m": 3.410071511104895e-08,
+  "old_basis": {
+    "min_abs_uv_det": 2.1625186441553979e-07,
+    "min_tangent_cos": 0.9978275702231121,
+    "p01_tangent_cos": 0.9993233745248166,
+    "nonpositive_handedness": 0,
+    "max_normal_unit_error": 1.1920928955078125e-07,
+    "max_tangent_unit_error": 5.960464477539063e-08,
+    "max_normal_tangent_dot": 5.960464477539063e-08
+  },
+  "new_basis": {
+    "min_abs_uv_det": 2.1625186441553979e-07,
+    "min_tangent_cos": 0.9964698059422059,
+    "p01_tangent_cos": 0.999295073796409,
+    "nonpositive_handedness": 0,
+    "max_normal_unit_error": 5.960464477539063e-08,
+    "max_tangent_unit_error": 5.960464477539063e-08,
+    "max_normal_tangent_dot": 5.960464477539063e-08
+  },
+  "basis_gate_pass": true,
+  "all_non_position_normal_tangent_binary_bytes_exact": true,
+  "full_index_uv_color_material_image_exact": true,
+  "frozen_uv_material_scale_changes_with_shape": true,
+  "source_profile_samples": [
+    {
+      "fraction": 0.02,
+      "nom_y_m": 0.004326923076923077,
+      "old_width_x_mm": 108.92056274414062,
+      "new_width_x_mm": 88.03988647460938
+    },
+    {
+      "fraction": 0.05,
+      "nom_y_m": 0.012,
+      "old_width_x_mm": 129.6178436279297,
+      "new_width_x_mm": 109.38946533203125
+    },
+    {
+      "fraction": 0.1,
+      "nom_y_m": 0.023798076923076925,
+      "old_width_x_mm": 150.052734375,
+      "new_width_x_mm": 131.80648803710938
+    },
+    {
+      "fraction": 0.2,
+      "nom_y_m": 0.04759615384615385,
+      "old_width_x_mm": 177.00332641601562,
+      "new_width_x_mm": 165.03662109375
+    },
+    {
+      "fraction": 0.3,
+      "nom_y_m": 0.07139423076923078,
+      "old_width_x_mm": 189.00949096679688,
+      "new_width_x_mm": 183.93325805664062
+    },
+    {
+      "fraction": 0.4,
+      "nom_y_m": 0.0951923076923077,
+      "old_width_x_mm": 191.73768615722656,
+      "new_width_x_mm": 191.2222442626953
+    },
+    {
+      "fraction": 0.5,
+      "nom_y_m": 0.12,
+      "old_width_x_mm": 190.1453094482422,
+      "new_width_x_mm": 190.1453094482422
+    },
+    {
+      "fraction": 0.6,
+      "nom_y_m": 0.1449519230769231,
+      "old_width_x_mm": 178.94175720214844,
+      "new_width_x_mm": 178.94175720214844
+    },
+    {
+      "fraction": 0.7,
+      "nom_y_m": 0.16875,
+      "old_width_x_mm": 156.595703125,
+      "new_width_x_mm": 156.595703125
+    },
+    {
+      "fraction": 0.8,
+      "nom_y_m": 0.19254807692307693,
+      "old_width_x_mm": 97.58293914794922,
+      "new_width_x_mm": 97.58293914794922
+    },
+    {
+      "fraction": 0.9,
+      "nom_y_m": 0.21634615384615385,
+      "old_width_x_mm": 80.2839584350586,
+      "new_width_x_mm": 80.2839584350586
+    },
+    {
+      "fraction": 0.95,
+      "nom_y_m": 0.225,
+      "old_width_x_mm": 86.86271667480469,
+      "new_width_x_mm": 86.86271667480469
+    }
+  ],
+  "embedded_image_sha256": [
+    "9d13cd653b31ce0a7e9611908265cf88f3231e8abebf296b64a057964ee8848e",
+    "1c9beae9e77e9d47ec7f73d4ef588ccb0ac8b9d30005b6cfa9476cecbcbc6f65",
+    "7dc3b9695305ac5aa00dfd4979c0b2abd86e690f8053afd894141db35d89d7e6"
+  ],
+  "outer_ring_count": 118,
+  "lip_ring_count": 18,
+  "inner_ring_count": 112,
+  "elapsed_build_s": 2.1835675979964435,
+  "finite_surface_audit": "PENDING; continuous radial injectivity does not prove piecewise triangle nonintersection",
+  "rendered": false,
+  "main_changed": false
+}
