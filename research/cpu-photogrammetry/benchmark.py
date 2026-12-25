@@ -14,6 +14,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--camera-mode", choices=("single", "auto", "per_image", "per_folder"), default="auto")
     parser.add_argument("--high-detail", action="store_true")
+    parser.add_argument("--mask-dir",type=Path,help="optional local directory with exact-name grayscale masks")
     args = parser.parse_args()
     photos, out = args.photos.resolve(strict=True), args.output.resolve()
     if not photos.is_dir() or out.exists():
@@ -32,6 +33,16 @@ def main():
         parser.error("provide 6–64 ordinary JPEG or PNG files, <=25MB each; no nested directories")
     if sum(x.stat().st_size for x in raw) > 300_000_000:
         parser.error("image input exceeds byte budget")
+    reader=pc.ImageReaderOptions()
+    if args.mask_dir is not None:
+        mask_dir=args.mask_dir.resolve(strict=True)
+        if not mask_dir.is_dir():parser.error("mask directory does not exist")
+        for photo in raw:
+            mp=mask_dir/(str(photo.relative_to(photos))+".png")
+            if not mp.is_file() or mp.is_symlink() or not mp.resolve().is_relative_to(mask_dir):
+                parser.error("every input photo must have a local checked mask")
+            if mp.stat().st_size>25_000_000:parser.error("mask exceeds byte budget")
+        reader.mask_path=mask_dir
     out.mkdir()
     sparse = out / "sparse"
     sparse.mkdir()
@@ -56,7 +67,7 @@ def main():
     mapper.triangulation.random_seed = 42
     mapper.max_runtime_seconds = 420
     started = time.perf_counter()
-    pc.extract_features(db, photos, camera_mode=mode, extraction_options=extract, device=pc.Device.cpu)
+    pc.extract_features(db, photos, camera_mode=mode, reader_options=reader, extraction_options=extract, device=pc.Device.cpu)
     extracted = time.perf_counter()
     pc.match_exhaustive(db, matching_options=match, device=pc.Device.cpu)
     matched = time.perf_counter()
@@ -64,7 +75,7 @@ def main():
     mapped = time.perf_counter()
     result = {
         "pycolmap":pc.__version__, "cuda_available":pc.has_cuda, "device":"cpu", "threads":4,
-        "input_count":len(raw), "camera_mode":args.camera_mode, "high_detail":args.high_detail,
+        "input_count":len(raw), "camera_mode":args.camera_mode, "high_detail":args.high_detail,"feature_masks":args.mask_dir is not None,
         "seconds":{"features":extracted-started,"matching":matched-extracted,"mapping":mapped-matched},
         "models":[]
     }
