@@ -1,0 +1,249 @@
+{
+  "source_sha": "c326129052c3018c4327953f336bd38456d45a9f2f729bc3eaa4fb529f72357f",
+  "render_evidence_sha": "c4dfb08eadb7cd39c95d6d6779e39b1a8a1821112f5af87fc734b0426d5927cf",
+  "immutable_asset_sha": "1ce63031ec96d459b773bd6fb6964687f61707536069a204ca0fb2f3a3eb32ed",
+  "camera_sha": "2f548d0a8cbbad8b9053827d894179b5433e66c589bfec7e7a287ac944bb26b8",
+  "mask_sha": "24f54aa38a9dd553bf8cb03726915c65fd11e40879c1ae266929ba4bcdd582fa",
+  "views": {
+    "+1": {
+      "old_corrected_control_exact": true,
+      "mask_pixels": 34347,
+      "broad_A": {
+        "0.12-0.24": {
+          "median": 0.2733294117647059,
+          "pixels": 1747
+        },
+        "0.3-0.42": {
+          "median": 0.4211443137254902,
+          "pixels": 2170
+        },
+        "0.48-0.6": {
+          "median": 0.5032298039215686,
+          "pixels": 2068
+        },
+        "0.7-0.8": {
+          "median": 0.6110988235294117,
+          "pixels": 1240
+        }
+      },
+      "broad_B": {
+        "0.12-0.24": {
+          "median": 0.33575529411764704,
+          "pixels": 1747
+        },
+        "0.3-0.42": {
+          "median": 0.45603960784313724,
+          "pixels": 2170
+        },
+        "0.48-0.6": {
+          "median": 0.5068682352941176,
+          "pixels": 2068
+        },
+        "0.7-0.8": {
+          "median": 0.5612196078431372,
+          "pixels": 1240
+        }
+      },
+      "lower_ratio_A": 0.5431502856840051,
+      "lower_ratio_B": 0.6624113936096631,
+      "lower_gain": 0.11926110792565792,
+      "mid_ratio": 1.0072301587548977,
+      "upper_mid_B": 1.10722978629245,
+      "far_p10_mid_A": 0.5971372374216434,
+      "far_p10_mid_B": 0.6535882783474686,
+      "far_ratio": 1.0945361256812136,
+      "spread_A": 0.5302557534083869,
+      "spread_B": 0.41331757863974755,
+      "spread_ratio": 0.7794683527392542,
+      "stats_A": {
+        "height_px": 230,
+        "width_px": 182,
+        "pixels": 12999,
+        "local_RMS": 0.0219727024244653,
+        "bands": [
+          0.01247869518178745,
+          0.007441747118580452,
+          0.007918158242255832,
+          0.008422755441881846,
+          0.01016524511697639
+        ],
+        "percentiles": [
+          -0.06224565241638694,
+          -0.036715231022430246,
+          -8.35345640517321e-05,
+          0.034306779543275885,
+          0.05406428427389075
+        ]
+      },
+      "stats_B": {
+        "height_px": 230,
+        "width_px": 182,
+        "pixels": 12999,
+        "local_RMS": 0.022521019653506738,
+        "bands": [
+          0.013604131584009213,
+          0.0073482602118457715,
+          0.007646951843760979,
+          0.007429468339170159,
+          0.00893261039810963
+        ],
+        "percentiles": [
+          -0.06366570093489815,
+          -0.036559449617676654,
+          -0.0001766868751821235,
+          0.03540913231994876,
+          0.061173854916634456
+        ]
+      },
+      "local_ratio": 1.0249544738944318,
+      "bands_ratio": [
+        1.0901886283643123,
+        0.987437505568919,
+        0.9657488029163728,
+        0.882071002824966,
+        0.8787402856810399
+      ],
+      "background_proxy_A": 0.0012170268407661116,
+      "background_proxy_B": 0.006070346062510849,
+      "rgb_difference_body_RMS": 0.0570864454477605,
+      "gates": {
+        "lower_ratio_gain": true,
+        "not_flat_lower": true,
+        "mid_exposure_guard": true,
+        "upper_mid_guard": true,
+        "far_side_not_collapse": true,
+        "spread_not_flat": true,
+        "local_texture": true,
+        "bands_4_8_8_16": true,
+        "source_and_pixels": true
+      }
+    },
+    "-1": {
+      "old_corrected_control_exact": true,
+      "mask_pixels": 34488,
+      "broad_A": {
+        "0.12-0.24": {
+          "median": 0.2615647058823529,
+          "pixels": 1816
+        },
+        "0.3-0.42": {
+          "median": 0.40310627450980385,
+          "pixels": 2174
+        },
+        "0.48-0.6": {
+          "median": 0.5225545098039215,
+          "pixels": 2131
+        },
+        "0.7-0.8": {
+          "median": 0.5956956862745098,
+          "pixels": 1238
+        }
+      },
+      "broad_B": {
+        "0.12-0.24": {
+          "median": 0.32805372549019607,
+          "pixels": 1816
+        },
+        "0.3-0.42": {
+          "median": 0.444673725490196,
+          "pixels": 2174
+        },
+        "0.48-0.6": {
+          "median": 0.5273098039215687,
+          "pixels": 2131
+        },
+        "0.7-0.8": {
+          "median": 0.5472007843137254,
+          "pixels": 1238
+        }
+      },
+      "lower_ratio_A": 0.500550088029094,
+      "lower_ratio_B": 0.6221271120894811,
+      "lower_gain": 0.12157702406038717,
+      "mid_ratio": 1.0091000920065383,
+      "upper_mid_B": 1.0377216206568298,
+      "far_p10_mid_A": 0.5916590745012811,
+      "far_p10_mid_B": 0.6585063660161826,
+      "far_ratio": 1.112982787547454,
+      "spread_A": 0.5487427569492002,
+      "spread_B": 0.38998382079605604,
+      "spread_ratio": 0.7106860470727977,
+      "stats_A": {
+        "height_px": 230,
+        "width_px": 180,
+        "pixels": 12732,
+        "local_RMS": 0.022649222693766215,
+        "bands": [
+          0.01257301768971156,
+          0.007654219936864303,
+          0.008561829958587206,
+          0.010631829788022405,
+          0.010873010177516502
+        ],
+        "percentiles": [
+          -0.06362623441539104,
+          -0.036892010153440735,
+          5.137342927179385e-05,
+          0.03571118641603991,
+          0.056970853686513556
+        ]
+      },
+      "stats_B": {
+        "height_px": 230,
+        "width_px": 180,
+        "pixels": 12732,
+        "local_RMS": 0.02245554825572874,
+        "bands": [
+          0.013080662015195692,
+          0.007402602749699551,
+          0.008094230086962206,
+          0.009336407095880905,
+          0.009014920843793477
+        ],
+        "percentiles": [
+          -0.0625259283174895,
+          -0.03605929214807644,
+          -2.1407534104945364e-05,
+          0.03451895779391803,
+          0.0589302102417122
+        ]
+      },
+      "local_ratio": 0.9914489587278075,
+      "bands_ratio": [
+        1.040375694842101,
+        0.9671269980167526,
+        0.9453855222672327,
+        0.8781561859087609,
+        0.829109942565378
+      ],
+      "background_proxy_A": 0.0012170268407661116,
+      "background_proxy_B": 0.005953100396383326,
+      "rgb_difference_body_RMS": 0.05611396557652153,
+      "gates": {
+        "lower_ratio_gain": true,
+        "not_flat_lower": true,
+        "mid_exposure_guard": true,
+        "upper_mid_guard": true,
+        "far_side_not_collapse": true,
+        "spread_not_flat": true,
+        "local_texture": true,
+        "bands_4_8_8_16": false,
+        "source_and_pixels": true
+      }
+    }
+  },
+  "gates": {
+    "lower_ratio_gain": true,
+    "not_flat_lower": true,
+    "mid_exposure_guard": true,
+    "upper_mid_guard": true,
+    "far_side_not_collapse": true,
+    "spread_not_flat": true,
+    "local_texture": true,
+    "bands_4_8_8_16": false,
+    "source_and_pixels": true
+  },
+  "all_numeric": false,
+  "evaluation_wall_s": 0.3576355849945685,
+  "render_count": 0
+}
