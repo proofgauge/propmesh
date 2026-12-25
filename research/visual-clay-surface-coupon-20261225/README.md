@@ -1,0 +1,17 @@
+# Independent 50 mm authored clay surface coupon (2026-12-25)
+
+**Promising independent surface coupon; jar art HOLD / not integrated.** One actual 320 × 320 CPU Blender close-up of one newly authored 60 mm mildly curved tile through a 50 mm camera window. Its 0.125 mm grid comprises real relief from clay matrix variation, exposed grain inclusions, true recesses and short interrupted tool rubs. Intrinsic vertex colours and roughness are tied to those authored materials. None of these dimensions, concentrations or colours are measured from the museum object. No photographic texture, projected or baked lighting, AO, copied geometry, painted cavity shadow or model input. The earlier jar and main are untouched. This coupon is not a complete 3D jar or production pass.
+
+- Actual image `clay-coupon-320.png` — 175557 bytes, SHA-256 `db1e6a226a0a345c581aac5e0edbbcbd9753d256b000ab3a248ba32521dda677`.
+- Exact source rendered once `render_clay_coupon.py` — 9963 bytes, SHA-256 `00af4c5dfc035f872bc527bcec503da3af324767ba1e7ca1d317a1455ae0ddb5`; render 5.24 s (not end-to-end benchmark).
+- Comparison `comparison-320.jpg` — SHA-256 `0dac699740d26df03dd6b2a0cba232ba95df24037a5b4846ba7698fbde1f5e96`. Museum photograph crop (300,420,435,555) from the 800 × 1000 reference, upscaled from 135 × 135 to 320 for qualitative comparison. Enlarging does not create new detail; photograph scale and illumination unknown. Coupon inspection width is authored 50 mm, not a claim of equal physical dimensions or a calibrated photo match.
+- Prior full jar visual shape checkpoint [320 and 640 images/source/review](https://github.com/proofgauge/propmesh/tree/dcd09116d52ef6c63ea2b91da05666566416508c/research/visual-physical-incisions-20261225) unchanged.
+
+Direct visual judgement: this independent candle-sized clay surface shows individually visible minerals, natural nonuniform fine relief, small actual pores and interrupted scratches without the previously rejected white islands. The result is more promising as a material recipe than another whole-pot texture tweak. It is still too smooth and too low contrast in parts, pore silhouettes and rubbed edges remain shallow, and it reads paler/less reddish than the reference. Colour difference is not a measured material error since the lighting and photo are uncalibrated. Keep only as independent evidence for further curved-surface work; no new full-object claim, no second render.
+
+Worst remaining flaws, worst first:
+1. Image of real clay shows denser granular irregularity and tangible shallow pore edges than the coupon, with more variation at medium and fine scale.
+2. Tiny dark and pale minerals plus short tool rubs in the coupon are too sparse/subtle compared qualitatively with the reference crop.
+3. The overall colour/lighting differs and is uncalibrated. A future curved jar application must be nonrepeating and physically scaled, preserving the best existing physical marks, and efficient at shot distance.
+
+Reference: The Metropolitan Museum of Art, Globular necked jar of desert clay 36.1.109, Rogers Fund, 1936. [Object](https://www.metmuseum.org/art/collection/search/552612), [image](https://collectionapi.metmuseum.org/api/collection/v1/iiif/552612/1218756/main-image), [Open Access/CC0](https://www.metmuseum.org/hubs/open-access), read 2026-12-25. Image marked Public Domain; public record lacks the object dimensions on its page. Used only for visual comparison, never as copied source material, geometry, texture, lighting, or spatial feature input.
