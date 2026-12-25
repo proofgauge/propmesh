@@ -1,0 +1,160 @@
+{
+  "raw_sha": "64f11aca583f56bcc3bf14905f3e658b68b8fae4bd44d208bdb2e7a4a7230a76",
+  "gates": {
+    "lower_ratio_gain": true,
+    "not_flat_lower": true,
+    "mid_exposure_guard": true,
+    "upper_mid_guard": true,
+    "far_side_not_collapse": true,
+    "spread_not_flat": true,
+    "local_texture": true,
+    "bands_4_8_8_16": false,
+    "source_and_pixels": true
+  },
+  "all_numeric": false,
+  "views_per_seed": {
+    "+1": {
+      "17": {
+        "lower_ratio_A": 0.5373165517101569,
+        "lower_ratio_B": 0.6666588867571938,
+        "lower_gain": 0.12934233504703685,
+        "mid_ratio": 1.0022206385271428,
+        "upper_mid_B": 1.1133906245866922,
+        "far_ratio": 1.1224472402110013,
+        "spread_ratio": 0.7841182402022314,
+        "local_ratio": 1.021306668461333,
+        "bands_ratio": [
+          1.0860470399139803,
+          1.0033832180987248,
+          0.97713960863586,
+          0.8903990773720342,
+          0.8656420982063001
+        ],
+        "gates": {
+          "lower_ratio_gain": true,
+          "not_flat_lower": true,
+          "mid_exposure_guard": true,
+          "upper_mid_guard": true,
+          "far_side_not_collapse": true,
+          "spread_not_flat": true,
+          "local_texture": true,
+          "bands_4_8_8_16": true,
+          "source_and_pixels": true
+        }
+      },
+      "20261225": {
+        "lower_ratio_A": 0.5373165517101569,
+        "lower_ratio_B": 0.6670335658238884,
+        "lower_gain": 0.1297170141137315,
+        "mid_ratio": 1.0016576817095175,
+        "upper_mid_B": 1.1140163781292811,
+        "far_ratio": 1.1119443662839208,
+        "spread_ratio": 0.7817281396544534,
+        "local_ratio": 1.0055130283363882,
+        "bands_ratio": [
+          1.0642687741163732,
+          0.9809209997162164,
+          0.9766934075691545,
+          0.8926764324146758,
+          0.864761236556073
+        ],
+        "gates": {
+          "lower_ratio_gain": true,
+          "not_flat_lower": true,
+          "mid_exposure_guard": true,
+          "upper_mid_guard": true,
+          "far_side_not_collapse": true,
+          "spread_not_flat": true,
+          "local_texture": true,
+          "bands_4_8_8_16": true,
+          "source_and_pixels": true
+        }
+      }
+    },
+    "-1": {
+      "17": {
+        "lower_ratio_A": 0.499496713260068,
+        "lower_ratio_B": 0.6223955854355068,
+        "lower_gain": 0.12289887217543877,
+        "mid_ratio": 1.0085536244145823,
+        "upper_mid_B": 1.0419963707758209,
+        "far_ratio": 1.129844528779191,
+        "spread_ratio": 0.7036872446838324,
+        "local_ratio": 0.9540607627453761,
+        "bands_ratio": [
+          1.0191627483641787,
+          0.9326745263398449,
+          0.9195936972526099,
+          0.8606935057691766,
+          0.8169884553828616
+        ],
+        "gates": {
+          "lower_ratio_gain": true,
+          "not_flat_lower": true,
+          "mid_exposure_guard": true,
+          "upper_mid_guard": true,
+          "far_side_not_collapse": true,
+          "spread_not_flat": true,
+          "local_texture": true,
+          "bands_4_8_8_16": false,
+          "source_and_pixels": true
+        }
+      },
+      "20261225": {
+        "lower_ratio_A": 0.5000382735190776,
+        "lower_ratio_B": 0.6239766777724892,
+        "lower_gain": 0.12393840425341163,
+        "mid_ratio": 1.0091000920065383,
+        "upper_mid_B": 1.0414594240837693,
+        "far_ratio": 1.1243973301731007,
+        "spread_ratio": 0.7023875850048559,
+        "local_ratio": 0.9647920485975842,
+        "bands_ratio": [
+          1.036452619539248,
+          0.936361432960772,
+          0.9363262024091368,
+          0.8656376973391158,
+          0.8103170103877014
+        ],
+        "gates": {
+          "lower_ratio_gain": true,
+          "not_flat_lower": true,
+          "mid_exposure_guard": true,
+          "upper_mid_guard": true,
+          "far_side_not_collapse": true,
+          "spread_not_flat": true,
+          "local_texture": true,
+          "bands_4_8_8_16": false,
+          "source_and_pixels": true
+        }
+      }
+    }
+  },
+  "sampling_diagnostic": {
+    "+1": {
+      "blank_B_32mean_16ratio": 0.6312250988875314,
+      "blank_decrease": true,
+      "broad_32_16_max_abs_displayY": 0.003087843137254853,
+      "broad_stable": true,
+      "old_reverse_band_ratio_16": 0.8787402856810399,
+      "new_32_band_ratios_per_seed": {
+        "17": 0.8656420982063001,
+        "20261225": 0.864761236556073
+      },
+      "stage_8_16_noise_ratio": 0.02464816692053968
+    },
+    "-1": {
+      "blank_B_32mean_16ratio": 0.6845786139276575,
+      "blank_decrease": true,
+      "broad_32_16_max_abs_displayY": 0.003087843137254853,
+      "broad_stable": true,
+      "old_reverse_band_ratio_16": 0.829109942565378,
+      "new_32_band_ratios_per_seed": {
+        "17": 0.8169884553828616,
+        "20261225": 0.8103170103877014
+      },
+      "stage_8_16_noise_ratio": 0.02179316924160466
+    }
+  },
+  "art": "HOLD pending eight independent native body-only views; no average art, no 640 or production adoption"
+}
