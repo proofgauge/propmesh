@@ -109,9 +109,11 @@ for name,item in sorted(results.items()):
  for other,b in results.items():
   if other==name:continue
   pu,pv,pz=project(cams[other],world)
-  finite=(pz>0)&np.isfinite(pu+pv)&(pu>=0)&(pv>=0)&(pu<W-1)&(pv<H-1)
-  xi=np.clip(np.rint(np.nan_to_num(pu)).astype(np.int32),0,W-1)
-  yi=np.clip(np.rint(np.nan_to_num(pv)).astype(np.int32),0,H-1)
+  finite=(pz>0)&np.isfinite(pz)&np.isfinite(pu)&np.isfinite(pv)&(pu>=0)&(pv>=0)&(pu<W-1)&(pv<H-1)
+  # Invalid or huge projected coordinates are never cast to integer; their
+  # sentinel lookups cannot pass the finite mask in the later agreement test.
+  xi=np.clip(np.rint(np.where(finite,pu,0.)).astype(np.int32),0,W-1)
+  yi=np.clip(np.rint(np.where(finite,pv,0.)).astype(np.int32),0,H-1)
   target=b['depth'][yi,xi]
   # Relative inverse-depth agreement no more than two depth discretization steps.
   band=abs(1/b['depths'][0]-1/b['depths'][1])*2
@@ -119,7 +121,7 @@ for name,item in sorted(results.items()):
   target_world=backproject(cams[other],target_ray,np.nan_to_num(target,nan=1.0))
   ru,rv,rz=project(c,target_world)
   pixel_roundtrip=np.hypot(ru-u,rv-v)
-  agree=finite&np.isfinite(target)&(np.abs(1/np.maximum(pz,1e-9)-1/target)<=band)&(rz>0)&(pixel_roundtrip<=1.5)
+  agree=finite&np.isfinite(target)&(np.abs(1/np.maximum(pz,1e-9)-1/target)<=band)&np.isfinite(rz)&(rz>0)&(pixel_roundtrip<=1.5)
   count+=agree
  verified=valid&(count>=2)
  pts=world[verified];cols=c[-2][verified]
