@@ -1,0 +1,79 @@
+{
+  "source_sha256": "58c339c8c5283220029fd8f1a329e20f4b60009d58a708816e803318c61e4114",
+  "coordinate": {
+    "amplitude_m": 0.003,
+    "start_y_m": 0.183,
+    "peak_y_m": 0.196,
+    "end_y_m": 0.21
+  },
+  "vertices": 39682,
+  "chart_vertices": 40252,
+  "faces": 79360,
+  "changed_source": 4946,
+  "affected_source": 5593,
+  "below_cut_position_exact": true,
+  "below_cut_count": 29328,
+  "normal_changed": 5627,
+  "tangent_changed": 5627,
+  "lower_basis_changes_neighborhood_only": 311,
+  "max_displacement_m": 0.0030000018096376325,
+  "outside_support_positions_exact": true,
+  "outside_chart_count": 35253,
+  "radial_increment_error_m": 3.671849421067188e-09,
+  "bounds_exact": true,
+  "volume_m3": [
+    0.0006972599446783226,
+    0.000698781824823798
+  ],
+  "volume_relative_error": 0.0021826582138996685,
+  "centroid_m": [
+    [
+      7.881837888392349e-05,
+      0.10915328031131338,
+      -0.0007959113605239905
+    ],
+    [
+      7.943693350293126e-05,
+      0.10934303443426688,
+      -0.0007941614486259262
+    ]
+  ],
+  "support_min_cross_m2": 3.7182553543743825e-05,
+  "foot_area_m2": 0.003320335291745864,
+  "min_face_area": [
+    1.4036487326944946e-08,
+    1.4036487326944946e-08
+  ],
+  "min_face_cos": 0.942294391670641,
+  "basis_old": {
+    "min_abs_uv_det": 2.1625186441553979e-07,
+    "min_tangent_cos": 0.9964698059422059,
+    "p01_tangent_cos": 0.999295073796409,
+    "nonpositive_handedness": 0,
+    "max_normal_unit_error": 5.960464477539063e-08,
+    "max_tangent_unit_error": 5.960464477539063e-08,
+    "max_normal_tangent_dot": 5.960464477539063e-08
+  },
+  "basis_new": {
+    "min_abs_uv_det": 2.1625186441553979e-07,
+    "min_tangent_cos": 0.9964698059422059,
+    "p01_tangent_cos": 0.9993300852696914,
+    "nonpositive_handedness": 0,
+    "max_normal_unit_error": 5.960464477539063e-08,
+    "max_tangent_unit_error": 5.960464477539063e-08,
+    "max_normal_tangent_dot": 5.960464477539063e-08
+  },
+  "gates": {
+    "volume": true,
+    "orientation": true,
+    "ground": true,
+    "basis": true
+  },
+  "preliminary_pass": true,
+  "rendered": false,
+  "candidate_sha256": "1ce63031ec96d459b773bd6fb6964687f61707536069a204ca0fb2f3a3eb32ed",
+  "non_PNT_binary_exact": true,
+  "attributes_and_materials_exact": true,
+  "build_s": 2.089369003995671,
+  "finite_audit": "pending"
+}
