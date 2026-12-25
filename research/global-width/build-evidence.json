@@ -1,0 +1,129 @@
+{
+  "status": "GEOMETRY_NUMERICAL_PENDING_EXACT_FINITE_AUDIT",
+  "source_sha256": {
+    "propmesh/earthenware.py": "59aa308e208d43072081d756b4d72e1240e950ea2dd78e70b04073abaa419940",
+    "propmesh/earthenware_pbr.py": "7f88190bd405810226230b76c23c5769be7ea50d05336ecacd7b9b4e58085289",
+    "propmesh/earthenware_weathering.py": "6d482d6276dacda3d0c5499cbc7efee3c0498119c17c0fa23dd2d8af7dcf57a3"
+  },
+  "input_lower_sha256": "58c339c8c5283220029fd8f1a329e20f4b60009d58a708816e803318c61e4114",
+  "output_sha256": "d55926c82f5dfae4f9a42850ae5b2f8c4137a69f5f2beaee59b5acb7e77363bb",
+  "output_file_bytes": 5814628,
+  "horizontal_scale": 0.965,
+  "ideal_determinant": 0.931225,
+  "min_ideal_singular": 0.965,
+  "float32_max_rounding_error_m": 3.725290298461914e-09,
+  "all_y_exact": true,
+  "old_bbox_m": [
+    [
+      -0.0950302854180336,
+      0.0,
+      -0.09879495948553085
+    ],
+    [
+      0.09652181714773178,
+      0.24025455117225647,
+      0.09704971313476562
+    ]
+  ],
+  "new_bbox_m": [
+    [
+      -0.09170422703027725,
+      0.0,
+      -0.09533713757991791
+    ],
+    [
+      0.09314355254173279,
+      0.24025455117225647,
+      0.09365297108888626
+    ]
+  ],
+  "old_W_over_H_xz": [
+    0.7972881330702757,
+    0.8151548916127743
+  ],
+  "new_W_over_H_xz": [
+    0.7693830508937116,
+    0.7866244687007116
+  ],
+  "all_ring_normalized_section_width_max_residual": 4.027652256155534e-08,
+  "ring_width_scaled_max_residual_m": 7.115304484495155e-09,
+  "ring_xz_circumference_scaled_max_residual_m": 2.884518401913283e-09,
+  "max_displacement_m": 0.003501148927312239,
+  "welded_vertices": 39682,
+  "chart_vertices": 40252,
+  "triangles": 79360,
+  "edges": 119040,
+  "edge_incidence_two": true,
+  "oriented_edge_balance": true,
+  "euler": 2,
+  "volume_m3_before_after": [
+    0.0006972599446783226,
+    0.0006493058920619919
+  ],
+  "volume_ratio": 0.9312250001131871,
+  "planar_support_area_m2_before_after": [
+    0.003320335291745864,
+    0.003091979228219658
+  ],
+  "support_ratio": 0.9312249988445793,
+  "ground_y_zero": true,
+  "projected_centroid_inside_support_min_cross_m2": 3.462533122148522e-05,
+  "centroid_affine_max_residual_m": 1.7057245898935772e-10,
+  "min_face_normal_cos": 0.9998413325875593,
+  "min_face_area_m2_before_after": [
+    1.4036487326944946e-08,
+    1.3543379037084893e-08
+  ],
+  "normal_inverse_transpose_actual_max_component_diff": 3.4476327140479934e-06,
+  "paired_levels": 13,
+  "paired_points": 2080,
+  "radial_m_before_range": [
+    0.005999083131669192,
+    0.006000006142666499
+  ],
+  "radial_m_after_range": [
+    0.005789111847600184,
+    0.005790007990850318
+  ],
+  "radial_scaled_max_residual_m": 6.920235958059184e-09,
+  "euclidean_xz_m_before_range": [
+    0.005999962280725912,
+    0.006000008031366019
+  ],
+  "euclidean_xz_m_after_range": [
+    0.005789964399231868,
+    0.005790010094642639
+  ],
+  "euclidean_xz_scaled_max_residual_m": 6.92252177369318e-09,
+  "old_basis": {
+    "min_abs_uv_det": 2.1625186441553979e-07,
+    "min_tangent_cos": 0.9964698059422059,
+    "p01_tangent_cos": 0.999295073796409,
+    "nonpositive_handedness": 0,
+    "max_normal_unit_error": 5.960464477539063e-08,
+    "max_tangent_unit_error": 5.960464477539063e-08,
+    "max_normal_tangent_dot": 5.960464477539063e-08
+  },
+  "new_basis": {
+    "min_abs_uv_det": 2.1625186441553979e-07,
+    "min_tangent_cos": 0.9964959491355256,
+    "p01_tangent_cos": 0.9993067219698496,
+    "nonpositive_handedness": 0,
+    "max_normal_unit_error": 5.960464477539063e-08,
+    "max_tangent_unit_error": 5.960464477539063e-08,
+    "max_normal_tangent_dot": 5.960464477539063e-08
+  },
+  "basis_gate_pass": true,
+  "all_non_position_normal_tangent_binary_bytes_exact": true,
+  "full_index_uv_color_material_image_exact": true,
+  "frozen_uv_material_scale_changes_with_shape": true,
+  "embedded_image_sha256": [
+    "9d13cd653b31ce0a7e9611908265cf88f3231e8abebf296b64a057964ee8848e",
+    "1c9beae9e77e9d47ec7f73d4ef588ccb0ac8b9d30005b6cfa9476cecbcbc6f65",
+    "7dc3b9695305ac5aa00dfd4979c0b2abd86e690f8053afd894141db35d89d7e6"
+  ],
+  "exact_finite_audit": "PENDING; exact ideal affine injectivity and old .5mm gap do not certify stored float32 result",
+  "elapsed_build_s": 2.241676669997105,
+  "rendered": false,
+  "main_changed": false
+}
