@@ -1,0 +1,74 @@
+{
+  "raw_sha": "dd93b25777901dca00ec1087780e332881aef41d0101e0c0d214ba7a1e8c0352",
+  "gates": {
+    "lower_ratio_gain": true,
+    "not_flat_lower": true,
+    "mid_exposure_guard": true,
+    "upper_mid_guard": true,
+    "far_side_not_collapse": true,
+    "spread_not_flat": true,
+    "local_texture": true,
+    "bands_4_8_8_16": false,
+    "source_and_pixels": true
+  },
+  "all_numeric": false,
+  "views": {
+    "+1": {
+      "lower_ratio_A": 0.5431502856840051,
+      "lower_ratio_B": 0.6624113936096631,
+      "lower_gain": 0.11926110792565792,
+      "mid_ratio": 1.0072301587548977,
+      "upper_mid_B": 1.10722978629245,
+      "far_ratio": 1.0945361256812136,
+      "spread_ratio": 0.7794683527392542,
+      "local_ratio": 1.0249544738944318,
+      "bands_ratio": [
+        1.0901886283643123,
+        0.987437505568919,
+        0.9657488029163728,
+        0.882071002824966,
+        0.8787402856810399
+      ],
+      "gates": {
+        "lower_ratio_gain": true,
+        "not_flat_lower": true,
+        "mid_exposure_guard": true,
+        "upper_mid_guard": true,
+        "far_side_not_collapse": true,
+        "spread_not_flat": true,
+        "local_texture": true,
+        "bands_4_8_8_16": true,
+        "source_and_pixels": true
+      }
+    },
+    "-1": {
+      "lower_ratio_A": 0.500550088029094,
+      "lower_ratio_B": 0.6221271120894811,
+      "lower_gain": 0.12157702406038717,
+      "mid_ratio": 1.0091000920065383,
+      "upper_mid_B": 1.0377216206568298,
+      "far_ratio": 1.112982787547454,
+      "spread_ratio": 0.7106860470727977,
+      "local_ratio": 0.9914489587278075,
+      "bands_ratio": [
+        1.040375694842101,
+        0.9671269980167526,
+        0.9453855222672327,
+        0.8781561859087609,
+        0.829109942565378
+      ],
+      "gates": {
+        "lower_ratio_gain": true,
+        "not_flat_lower": true,
+        "mid_exposure_guard": true,
+        "upper_mid_guard": true,
+        "far_side_not_collapse": true,
+        "spread_not_flat": true,
+        "local_texture": true,
+        "bands_4_8_8_16": false,
+        "source_and_pixels": true
+      }
+    }
+  },
+  "art": "HOLD pending native body-only bilateral review; background does not count; no 640 or production adoption"
+}
