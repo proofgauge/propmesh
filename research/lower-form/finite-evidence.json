@@ -1,0 +1,101 @@
+{
+  "status": "NUMERICAL_FINITE_GUARD_PASS_RESEARCH_HOLD_STRICT_COPLANAR_UNPROVEN",
+  "source_sha256": "d87110f48bd57c3bafb5d1aa0d621ccdb01624e5db9cd24b71f33a2d6d9da1e7",
+  "blender_version": "4.3.2",
+  "baseline": {
+    "vertex_count": 39682,
+    "outer_triangles": 37600,
+    "inner_triangles": 35680,
+    "finite_overlap_candidate_pairs": 90,
+    "pairs_by_shared_vertex_count": {
+      "0": 0,
+      "1": 90,
+      "2": 0,
+      "3": 0
+    },
+    "shared_one_ray": {
+      "no_common_ray": 90
+    },
+    "min_normal_cross_for_shared_one": 1.488195908950874e-07,
+    "candidate_face_index_range": [
+      79041,
+      79359
+    ],
+    "cap_angle_minmax_rad": [
+      0.03926986211648398,
+      0.03926995547632617
+    ],
+    "cap_outer_y_zero": true,
+    "outer_inner_bvh_cross_overlaps": 0,
+    "min_vertex_nearest_outer_inner_mm": 2.8190729208290577,
+    "min_vertex_nearest_inner_outer_mm": 2.816706895828247,
+    "distance_upper_target_m": 0.0005,
+    "assumed_query_rounding_guard_m": 5e-06,
+    "outer_triangle_distance_queries": 45560,
+    "accepted_subtriangles": 43570,
+    "max_subdivision_depth": 3,
+    "unresolved": [],
+    "unresolved_count": 0,
+    "min_accepted_lower_bound_m": 0.0005002255036242107,
+    "min_centroid_nearest_query_m": 0.0028251237235963345
+  },
+  "candidate": {
+    "vertex_count": 39682,
+    "outer_triangles": 37600,
+    "inner_triangles": 35680,
+    "finite_overlap_candidate_pairs": 58,
+    "pairs_by_shared_vertex_count": {
+      "0": 0,
+      "1": 58,
+      "2": 0,
+      "3": 0
+    },
+    "shared_one_ray": {
+      "no_common_ray": 58
+    },
+    "min_normal_cross_for_shared_one": 2.1813366295858595e-07,
+    "candidate_face_index_range": [
+      79041,
+      79357
+    ],
+    "cap_angle_minmax_rad": [
+      0.0392698367274541,
+      0.03926998104859969
+    ],
+    "cap_outer_y_zero": true,
+    "outer_inner_bvh_cross_overlaps": 0,
+    "min_vertex_nearest_outer_inner_mm": 2.8190729208290577,
+    "min_vertex_nearest_inner_outer_mm": 2.816706895828247,
+    "distance_upper_target_m": 0.0005,
+    "assumed_query_rounding_guard_m": 5e-06,
+    "outer_triangle_distance_queries": 45452,
+    "accepted_subtriangles": 43489,
+    "max_subdivision_depth": 2,
+    "unresolved": [],
+    "unresolved_count": 0,
+    "min_accepted_lower_bound_m": 0.0005002255036242107,
+    "min_centroid_nearest_query_m": 0.0028251237235963345
+  },
+  "synthetic_bvh_limit": {
+    "noncoplanar_pierce_hits": 1,
+    "coplanar_contained_overlap_hits": 0
+  },
+  "overlap_pairs_added": 57,
+  "overlap_pairs_removed": 89,
+  "candidate_pairs_including_changed_source_triangle": 58,
+  "parallel_shared_pairs": 0,
+  "parallel_not_planar_outer_cap_pairs": [],
+  "finite_numerical_guard_pass": true,
+  "input_sha256": "a5a2189a57ec59bc812eb3694377c311a87a62b5a46df634729b95a079a70f16",
+  "output_sha256": "58c339c8c5283220029fd8f1a329e20f4b60009d58a708816e803318c61e4114",
+  "elapsed_s": 7.93736252799863,
+  "visibility": {
+    "new_render": false
+  },
+  "limitations": [
+    "BVH same-executable coplanar fixture may miss overlapping triangles, so full all-triangle absence not certified.",
+    "Numerical nearest query guard 5um is assumed; accepted centroid-Lipschitz bounds depend on it.",
+    "Outer/inner distance intentionally excludes rounded continuous lip join.",
+    "Static actual surface only, no trajectory/physical collision or archaeological dimensions claimed."
+  ]
+}
