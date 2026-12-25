@@ -1,0 +1,117 @@
+{
+  "source": "own fixed sine-spectrum smoothing proxy",
+  "seed": 20261225,
+  "n": 513,
+  "active_n": 449,
+  "dx_m": 3.90625e-05,
+  "width_m": 0.02,
+  "thickness_m": 0.004,
+  "active_width_m": 0.0175,
+  "border_cells": 32,
+  "sigma_ours_m": [
+    0.0006,
+    0.00015
+  ],
+  "shared_calibration": 0.0003898154226195265,
+  "vertices": 265218,
+  "faces": 530432,
+  "fields_sha256": "e27d8582fd4c3f0970151d9f30f418e986af0b4ff9f3052c9dce97a29a85eba1",
+  "stats": [
+    {
+      "name": "A",
+      "min_face_area_m2": 7.629379979341711e-10,
+      "min_front_proj_double_area_m2": 1.5258759958683421e-09,
+      "min_gap_m": 0.003956294618546963,
+      "positive_volume_m3": 1.6000000044703527e-06,
+      "front_xy_area_m2": 0.00039999998211860677,
+      "mean_m": 1.5955547325527845e-17,
+      "Sq_m": 1.0414472671625255e-05,
+      "grad_mean": [
+        0.0,
+        -1.9893694621217758e-18
+      ],
+      "grad_cov": [
+        [
+          0.0013429886044871383,
+          -1.7514088182354416e-05
+        ],
+        [
+          -1.751408818235442e-05,
+          0.0013429887222335887
+        ]
+      ],
+      "grad_eig_ratio": 1.026426894201426,
+      "grad_sq": 0.002685977326720723,
+      "depth": {
+        "count": 7580,
+        "mean": 1.4008979267367561e-05,
+        "p10": 3.794678013946396e-06,
+        "p90": 2.6689795356560355e-05
+      },
+      "full_xy_partition": true,
+      "zero_boundary": true,
+      "pos_sha256": "67f519a78678c978db323092bb0195cc397122da1659b5838bda227baf8c8ac1"
+    },
+    {
+      "name": "B",
+      "min_face_area_m2": 7.629379979341711e-10,
+      "min_front_proj_double_area_m2": 1.5258759958683421e-09,
+      "min_gap_m": 0.003947719465941191,
+      "positive_volume_m3": 1.6000000044703086e-06,
+      "front_xy_area_m2": 0.00039999998211860677,
+      "mean_m": -9.350909095620413e-17,
+      "Sq_m": 1.0414078042789767e-05,
+      "grad_mean": [
+        0.0,
+        1.844612848453871e-18
+      ],
+      "grad_cov": [
+        [
+          0.00016857908110626642,
+          1.7344022500870116e-05
+        ],
+        [
+          1.7344022500870127e-05,
+          0.002514850035414697
+        ]
+      ],
+      "grad_eig_ratio": 14.930039336617751,
+      "grad_sq": 0.002683429116520963,
+      "depth": {
+        "count": 8332,
+        "mean": 1.7500000001850508e-05,
+        "p10": 4.977703983755078e-06,
+        "p90": 3.22087069207555e-05
+      },
+      "full_xy_partition": true,
+      "zero_boundary": true,
+      "pos_sha256": "9152ad8c82d88febfb936e01ac4356fd32c9754ec1dd8c383e371ef7389b6f56"
+    }
+  ],
+  "errors": {
+    "Sq": 3.789234922692489e-05,
+    "gradient_sq": 0.0009487087528288286,
+    "powerL1": 2.569545400903792e-09,
+    "high_powerL1": 1.9780026449573253e-08,
+    "volume": 2.752857070885075e-14
+  },
+  "gates": {
+    "topology": true,
+    "all_area": true,
+    "graph": true,
+    "thickness": true,
+    "volume": true,
+    "same_back_boundary": true,
+    "Sq": true,
+    "grad_sq": true,
+    "power": true,
+    "highpower": true,
+    "depth": false,
+    "orient_A": true,
+    "orient_B": true
+  },
+  "pass_all": false,
+  "cpu_s": 6.181314176,
+  "wall_s": 5.573612013999082,
+  "rss_KiB": 289932
+}
