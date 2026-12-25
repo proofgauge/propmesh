@@ -1,0 +1,16 @@
+# 640 follow-up of the corrected foot-material mask (2026-12-25)
+
+**Relative best current material checkpoint, local correction supported; overall art HOLD.** One actual 640 × 640 CPU Blender full B follow-up. Source is exactly the previous 320 foot-mask diagnostic script (SHA-256 `cca3a0c913025764819422c974f7d27a538bbfe36c981a8fb9155be51ea076e8`, stored beside this review); only output size argument changes. The single lower height-guard line relative to the old curved-field model remains the only object change. Same generated material field, exterior orientation mask, geometry and coarse marks, old inner wall, B light, entire original asset untouched. No photo material or baked light/AO.
+
+- Actual `foot-mask-fix-640.png` — 567397 bytes, SHA-256 `17b18f38b8bf65ebad7a3cc7c89394d37884e97f92045e19d31f2267a092c3cf`. Actual render 34.44 s, excludes field/mesh construction. No production time claim.
+- Comparison `comparison-640.jpg` — SHA-256 `34f26f29749996e1bf23e79555861d47514bdb4421d71f3764bc2575eec1a09b`. Public-domain Met photograph and two actual 640 renders at equal apparent pot height; model shape, field, camera and B light identical, only material height guard changes. Real photo's camera/light/physical scale uncalibrated. Crop/scale only, no colour edits.
+- Previous [320 lower-body diagnostic and source](https://github.com/proofgauge/propmesh/tree/50cf40e184f267902968a708e8eeeae68ed3860e/research/visual-curved-coupon-foot-mask-20261225) unchanged; prior curved [material checkpoint full 640](https://github.com/proofgauge/propmesh/blob/d79e3e4d20674139aca03e66ae145692a2a7411d/research/visual-curved-coupon-full-b-20261225/curved-coupon-full-640.png) preserved.
+
+Direct matched visual judgement: formerly warmer, smoother bottom band is materially weaker; the new granular surface extends more naturally toward the true foot. Ground contact shadow and physical jar profile remain. Both independent image sizes support that our high height mask created a substantial contribution to the artificial band. This does not mean all real bottom colour variability is wrong. Keep this as relative current material candidate, not as final or objectively photo-real. Fine grain improvement relative to earlier materials persists; no whole-object artistic pass.
+
+Worst remaining faults, worst first:
+1. Real clay has more heterogeneous reddish-brown and earthen intrinsic surface appearance; model remains relatively homogeneous/dark. Reference photograph colour and lighting are unknown.
+2. Real rim and shoulders show stronger, varied local workmanship, pale grains, small voids and short scratches. More actual visual understanding is needed.
+3. Physical shape and high-density preview/full global field still need production resource and art review; no acceptance or commercial readiness claim.
+
+Reference: Metropolitan Museum of Art, Globular necked jar of desert clay 36.1.109, Rogers Fund, 1936. [Object](https://www.metmuseum.org/art/collection/search/552612), [image](https://collectionapi.metmuseum.org/api/collection/v1/iiif/552612/1218756/main-image), [Open Access/CC0](https://www.metmuseum.org/hubs/open-access), read 2026-12-25. Photo marked Public Domain, used solely as side-by-side visual reference, not copied data.
