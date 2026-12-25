@@ -1,0 +1,62 @@
+{
+  "controls": [
+    true,
+    true
+  ],
+  "lower_error_mean": [
+    0.006171819878964559,
+    0.006171819878964559
+  ],
+  "cases": [
+    {
+      "sign": "+1",
+      "threshold": 24,
+      "old_W_H": 0.8050847457627118,
+      "new_W_H": 0.8050847457627118,
+      "aspect_nonregression": true,
+      "all_lower_closer": true
+    },
+    {
+      "sign": "+1",
+      "threshold": 30,
+      "old_W_H": 0.8008474576271186,
+      "new_W_H": 0.8008474576271186,
+      "aspect_nonregression": true,
+      "all_lower_closer": true
+    },
+    {
+      "sign": "+1",
+      "threshold": 36,
+      "old_W_H": 0.8042553191489362,
+      "new_W_H": 0.8042553191489362,
+      "aspect_nonregression": true,
+      "all_lower_closer": true
+    },
+    {
+      "sign": "-1",
+      "threshold": 24,
+      "old_W_H": 0.7983193277310925,
+      "new_W_H": 0.7983193277310925,
+      "aspect_nonregression": true,
+      "all_lower_closer": true
+    },
+    {
+      "sign": "-1",
+      "threshold": 30,
+      "old_W_H": 0.8016877637130801,
+      "new_W_H": 0.8016877637130801,
+      "aspect_nonregression": true,
+      "all_lower_closer": true
+    },
+    {
+      "sign": "-1",
+      "threshold": 36,
+      "old_W_H": 0.7974683544303798,
+      "new_W_H": 0.7974683544303798,
+      "aspect_nonregression": true,
+      "all_lower_closer": true
+    }
+  ],
+  "pass_all": true,
+  "art": "unreviewed"
+}
