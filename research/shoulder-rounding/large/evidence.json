@@ -1,0 +1,42 @@
+{
+  "bounds_frozen_from_base": [
+    [
+      -0.0954383984208107,
+      -0.09772039949893951,
+      0.0
+    ],
+    [
+      0.09664406627416611,
+      0.09886481612920761,
+      0.2390013188123703
+    ]
+  ],
+  "ortho_scale": 0.32504179358482366,
+  "inputs": {
+    "lower": "58c339c8c5283220029fd8f1a329e20f4b60009d58a708816e803318c61e4114",
+    "shoulder": "1ce63031ec96d459b773bd6fb6964687f61707536069a204ca0fb2f3a3eb32ed"
+  },
+  "renders": [
+    {
+      "file": "lower-+1.png",
+      "seconds": 11.64168349600368,
+      "sha256": "8621ad7b981e1b14c93b53a9007f962316eb28fc2f86bf1f45a2621076d0be40"
+    },
+    {
+      "file": "shoulder-+1.png",
+      "seconds": 12.678283332999854,
+      "sha256": "8fafc9037bd5f5e73d8af81d479c47e84e05acfe89ef62fbe012165203bf1b17"
+    },
+    {
+      "file": "lower--1.png",
+      "seconds": 9.549283443993772,
+      "sha256": "049e6816345a04bc32a52dedf5137114b799f89bddef05378f6dd9aa7065fd68"
+    },
+    {
+      "file": "shoulder--1.png",
+      "seconds": 10.375655802999972,
+      "sha256": "fcb52acf28137e063eac5e96673b98f977c011b1bc93977f7d6ebdd1eb345ad6"
+    }
+  ],
+  "wall_s": 46.078909351999755
+}
