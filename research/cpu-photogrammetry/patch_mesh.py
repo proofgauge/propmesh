@@ -40,7 +40,13 @@ for name,c in sorted(scene['cameras'].items()):
  edge=np.linalg.norm(pv-np.roll(pv,1,axis=1),axis=-1)
  bound=3*np.min(dep,axis=1)/min(fx,fy)
  good=np.max(edge,axis=1)<=bound
- tri=tri[good]
+ tri=tri[good][:,[0,2,1]]
+ # +x right, +y down, +z forward: face the originating camera.
+ q=world.reshape(-1,3)[tri]
+ normal=np.cross(q[:,1]-q[:,0],q[:,2]-q[:,0])
+ camera_center=-(r.T@t)
+ toward=np.einsum('ij,ij->i',normal,camera_center-q.mean(axis=1))
+ tri=tri[(np.linalg.norm(normal,axis=1)>1e-15)&(toward>0)]
  # Do not emit any unconnected points as fabricated triangles.
  unique=np.unique(tri.ravel())
  remap=np.full(H*W,-1,dtype=np.int32);remap[unique]=np.arange(len(unique),dtype=np.int32)+offset
