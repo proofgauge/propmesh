@@ -1,0 +1,109 @@
+{
+  "plan_sha256": "0e28dff3a65a5baa22326500001fc74d1c57612d54788f345e3d2056a612f8bf",
+  "plan2_sha256": "888cad16ef298069592d8431dfca3bdde3285b90cf72ed7c1961ae465c78b030",
+  "original_plan_analytic_HOLD": {
+    "sag_m": 0.002052696803258862,
+    "global_gap_m": 0.003947303196741138,
+    "original_source_executed": false,
+    "nominal_min_local_gap_m": 0.0058125
+  },
+  "source_sha256": "14e4b994080d97fc1bd85c702bf7d9e41b7c6293d623e269f25bd2cfe68f4ee8",
+  "source_A7_sha256": "931406d554f5568b563f34ac5f8adf4b89b6fd55dd071a62dc47639718ebc5a8",
+  "best_shoulder_sha256": "1ce63031ec96d459b773bd6fb6964687f61707536069a204ca0fb2f3a3eb32ed",
+  "Blender": "4.3.2",
+  "renders": [],
+  "gates": {
+    "synthetic": true
+  },
+  "synthetic": {
+    "analytic_f64": [
+      {
+        "support_triangles": 6,
+        "projected_support_area": 2.9999999999999997e-06,
+        "support_face_sha256": "8cadf01d88e2efc3eb980653b76623c543b613c4003b18798b337f88d4a7b1f9",
+        "peak": 0.00018,
+        "removed_PL_volume": 1.8e-10,
+        "surface_area_on_support": 3.0640331945020404e-06,
+        "closed_shell_difference": 1.7999999999999896e-10
+      },
+      {
+        "support_triangles": 6,
+        "projected_support_area": 2.9999999999999997e-06,
+        "support_face_sha256": "8cadf01d88e2efc3eb980653b76623c543b613c4003b18798b337f88d4a7b1f9",
+        "peak": 0.00018,
+        "removed_PL_volume": 1.8e-10,
+        "surface_area_on_support": 3.0640331945020404e-06,
+        "closed_shell_difference": 1.7999999999999896e-10
+      }
+    ],
+    "actual_f32": [
+      {
+        "support_triangles": 6,
+        "projected_support_area": 3.0000002849847146e-06,
+        "support_face_sha256": "8cadf01d88e2efc3eb980653b76623c543b613c4003b18798b337f88d4a7b1f9",
+        "peak": 0.00018000000272877514,
+        "removed_PL_volume": 1.8000001982785827e-10,
+        "surface_area_on_support": 3.064033481476536e-06,
+        "closed_shell_difference": 1.8000001982785574e-10
+      },
+      {
+        "support_triangles": 6,
+        "projected_support_area": 3.0000002849847146e-06,
+        "support_face_sha256": "8cadf01d88e2efc3eb980653b76623c543b613c4003b18798b337f88d4a7b1f9",
+        "peak": 0.00018000000272877514,
+        "removed_PL_volume": 1.8000001982785827e-10,
+        "surface_area_on_support": 3.064033481476536e-06,
+        "closed_shell_difference": 1.8000001982785574e-10
+      }
+    ],
+    "q_recovered": 1.9999999999999996,
+    "q_volume": 7.200000000000002e-10,
+    "q_target": 7.2e-10,
+    "negative_pass": {
+      "q_outside_bracket": "q bracket",
+      "boundary_moved": "boundary/back unchanged",
+      "height_addition": "nonnegative material loss",
+      "finite_support_changed": "same actual finite support faces",
+      "face_reversed": "front projected orientation",
+      "row_duplicate": "row/column injectivity",
+      "negative_gap": "local gap",
+      "positive_but_thin_gap": "local gap",
+      "nonfinite": "finite"
+    },
+    "geometry": [
+      {
+        "vertices": 18,
+        "faces": 32,
+        "edge_count": 48,
+        "Euler": 2,
+        "max_link_degree": 6,
+        "min_projection_area2": 1e-06,
+        "min_face_area": 5e-07,
+        "global_gap": 0.0058200000000000005,
+        "min_local_gap": 0.0058200000000000005,
+        "min_x_spacing": 0.001,
+        "min_y_spacing": 0.001,
+        "shell_volume": 2.382e-08
+      },
+      {
+        "vertices": 18,
+        "faces": 32,
+        "edge_count": 48,
+        "Euler": 2,
+        "max_link_degree": 6,
+        "min_projection_area2": 1e-06,
+        "min_face_area": 5e-07,
+        "global_gap": 0.0058200000000000005,
+        "min_local_gap": 0.0058200000000000005,
+        "min_x_spacing": 0.001,
+        "min_y_spacing": 0.001,
+        "shell_volume": 2.382e-08
+      }
+    ]
+  },
+  "wall_s": 0.2932381249993341,
+  "cpu_s": 0.2823760000000002,
+  "rss_KiB": 243988,
+  "fatal": "AssertionError('q bracket')",
+  "technical_all_pass": false
+}

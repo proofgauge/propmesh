@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/b94e5c6ce5d1/propmesh-tool-sweep-private-20261225/probe2.py", line 213, in <module>
+    A,B,F,front,support,vc,width=actual()
+                                 ~~~~~~^^
+  File "/workspace/scratch/b94e5c6ce5d1/propmesh-tool-sweep-private-20261225/probe2.py", line 164, in actual
+    hA,q,VA,br=cal(S,T,P0,front,embed,target,PEAK);A=embed(hA)
+               ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/b94e5c6ce5d1/propmesh-tool-sweep-private-20261225/probe2.py", line 105, in cal
+    lo=.25;hi=4.;vlo=V(lo);vhi=V(hi);need(vlo>=target>=vhi,'q bracket')
+                                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/b94e5c6ce5d1/propmesh-tool-sweep-private-20261225/probe2.py", line 21, in need
+    if not bool(v):raise AssertionError(name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: q bracket
+
+Error: script failed, file: 'propmesh-tool-sweep-private-20261225/probe2.py', exiting.
+Blender 4.3.2
+
+Blender quit
