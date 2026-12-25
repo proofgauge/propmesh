@@ -1,0 +1,1411 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-25",
+  "source_snapshot_count": 522,
+  "filtered_count": 498,
+  "metadata_only": true,
+  "assets": [
+    {
+      "id": "polyhaven:antique_ceramic_vase_01",
+      "provider": "polyhaven",
+      "title": "Antique Ceramic Vase 01",
+      "category": "Decor & Art/Vases & Vessels/Ceramic Vases",
+      "kind": "3d_model",
+      "method": "not_verified",
+      "source_url": "https://polyhaven.com/a/antique_ceramic_vase_01",
+      "creator": "James Ray Cock",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://polyhaven.com/license",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 9408,
+      "formats_verified": [
+        "gltf"
+      ],
+      "file_options": [
+        {
+          "format": "gltf",
+          "texture_resolution": "1k",
+          "total_bytes": 525941,
+          "files": [
+            {
+              "path": "antique_ceramic_vase_01_1k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/antique_ceramic_vase_01/antique_ceramic_vase_01_1k.gltf",
+              "bytes": 2789,
+              "md5": "b5a82c883c3a29b54eccd2f8400bd479"
+            },
+            {
+              "path": "antique_ceramic_vase_01.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/antique_ceramic_vase_01/antique_ceramic_vase_01.bin",
+              "bytes": 217216,
+              "md5": "0758bc04ce9826b1ae61c931aed19715"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_arm_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/antique_ceramic_vase_01/antique_ceramic_vase_01_arm_1k.jpg",
+              "bytes": 80537,
+              "md5": "ca1d7269913774a351bdf10058d7f06f"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_diff_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/antique_ceramic_vase_01/antique_ceramic_vase_01_diff_1k.jpg",
+              "bytes": 192337,
+              "md5": "a3de8212967f9e230364c5948e1581a5"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_nor_gl_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/antique_ceramic_vase_01/antique_ceramic_vase_01_nor_gl_1k.jpg",
+              "bytes": 33062,
+              "md5": "07fef9d384b8e73d1b03604103ed0b65"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/antique_ceramic_vase_01"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "2k",
+          "total_bytes": 1164497,
+          "files": [
+            {
+              "path": "antique_ceramic_vase_01_2k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/antique_ceramic_vase_01/antique_ceramic_vase_01_2k.gltf",
+              "bytes": 2789,
+              "md5": "02bda74aa264975a1c8747380ab4c19a"
+            },
+            {
+              "path": "antique_ceramic_vase_01.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/antique_ceramic_vase_01/antique_ceramic_vase_01.bin",
+              "bytes": 217216,
+              "md5": "0758bc04ce9826b1ae61c931aed19715"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_arm_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/antique_ceramic_vase_01/antique_ceramic_vase_01_arm_2k.jpg",
+              "bytes": 244006,
+              "md5": "271904c99431806da3e6654bd3054e52"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_diff_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/antique_ceramic_vase_01/antique_ceramic_vase_01_diff_2k.jpg",
+              "bytes": 590090,
+              "md5": "f6de0d6c8568277054197d8239c3a6e5"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_nor_gl_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/antique_ceramic_vase_01/antique_ceramic_vase_01_nor_gl_2k.jpg",
+              "bytes": 110396,
+              "md5": "90aee942389fe100570f92b937842f3d"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/antique_ceramic_vase_01"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "4k",
+          "total_bytes": 3129647,
+          "files": [
+            {
+              "path": "antique_ceramic_vase_01_4k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/antique_ceramic_vase_01/antique_ceramic_vase_01_4k.gltf",
+              "bytes": 2789,
+              "md5": "b436f23f88a67621574203105f018af7"
+            },
+            {
+              "path": "antique_ceramic_vase_01.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/antique_ceramic_vase_01/antique_ceramic_vase_01.bin",
+              "bytes": 217216,
+              "md5": "0758bc04ce9826b1ae61c931aed19715"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_arm_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/antique_ceramic_vase_01/antique_ceramic_vase_01_arm_4k.jpg",
+              "bytes": 753763,
+              "md5": "cfa172c1a7128a6606b3bc335d6d00c2"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_diff_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/antique_ceramic_vase_01/antique_ceramic_vase_01_diff_4k.jpg",
+              "bytes": 1767941,
+              "md5": "f649d021151216a00bb6048a655ed80e"
+            },
+            {
+              "path": "textures/antique_ceramic_vase_01_nor_gl_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/antique_ceramic_vase_01/antique_ceramic_vase_01_nor_gl_4k.jpg",
+              "bytes": 387938,
+              "md5": "15af78685bf2408ea8e4e8bba22b77c7"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/antique_ceramic_vase_01"
+        }
+      ],
+      "bible_props": "reference_only",
+      "notes": "Official CC0 asset policy, individual third-party content and exact era/physical scan method not yet checked."
+    },
+    {
+      "id": "polyhaven:ceramic_pot",
+      "provider": "polyhaven",
+      "title": "Ceramic Pot",
+      "category": "Food & Kitchen/Cookware/Pots & Pans",
+      "kind": "3d_model",
+      "method": "not_verified",
+      "source_url": "https://polyhaven.com/a/ceramic_pot",
+      "creator": "Aron Łyczek",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://polyhaven.com/license",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 3592,
+      "formats_verified": [
+        "gltf"
+      ],
+      "file_options": [
+        {
+          "format": "gltf",
+          "texture_resolution": "1k",
+          "total_bytes": 1641542,
+          "files": [
+            {
+              "path": "ceramic_pot_1k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceramic_pot/ceramic_pot_1k.gltf",
+              "bytes": 2990,
+              "md5": "8777fd3f023e6f83371786b195ac665b"
+            },
+            {
+              "path": "ceramic_pot.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/ceramic_pot/ceramic_pot.bin",
+              "bytes": 87952,
+              "md5": "dab3afea04454ad1fbb1108afe764489"
+            },
+            {
+              "path": "textures/ceramic_pot_arm_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_arm_1k.jpg",
+              "bytes": 633246,
+              "md5": "e45cd9ad939172ae7b94fd455bc44c08"
+            },
+            {
+              "path": "textures/ceramic_pot_diff_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_diff_1k.jpg",
+              "bytes": 664480,
+              "md5": "85746a999ed333628143b3ad2c0b7f42"
+            },
+            {
+              "path": "textures/ceramic_pot_nor_gl_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_nor_gl_1k.jpg",
+              "bytes": 252874,
+              "md5": "a40c80e5e4f9fa107d2c2dc8983d2867"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/ceramic_pot"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "2k",
+          "total_bytes": 5628437,
+          "files": [
+            {
+              "path": "ceramic_pot_2k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/ceramic_pot/ceramic_pot_2k.gltf",
+              "bytes": 2990,
+              "md5": "fd28bcd8ef41cdc047f44fa9d3e2a6fc"
+            },
+            {
+              "path": "ceramic_pot.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/ceramic_pot/ceramic_pot.bin",
+              "bytes": 87952,
+              "md5": "dab3afea04454ad1fbb1108afe764489"
+            },
+            {
+              "path": "textures/ceramic_pot_arm_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_pot/ceramic_pot_arm_2k.jpg",
+              "bytes": 2256658,
+              "md5": "21f00039769f6fd3cccdbb1842efc0e2"
+            },
+            {
+              "path": "textures/ceramic_pot_diff_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_pot/ceramic_pot_diff_2k.jpg",
+              "bytes": 2424934,
+              "md5": "511a286f6b85d97a1e243323c4f862a4"
+            },
+            {
+              "path": "textures/ceramic_pot_nor_gl_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_pot/ceramic_pot_nor_gl_2k.jpg",
+              "bytes": 855903,
+              "md5": "c035f66ef6e4b03b8a7ff578712df959"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/ceramic_pot"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "4k",
+          "total_bytes": 20013611,
+          "files": [
+            {
+              "path": "ceramic_pot_4k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/ceramic_pot/ceramic_pot_4k.gltf",
+              "bytes": 2990,
+              "md5": "7b1a164df89ab12ba485ff90975f8aef"
+            },
+            {
+              "path": "ceramic_pot.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/ceramic_pot/ceramic_pot.bin",
+              "bytes": 87952,
+              "md5": "dab3afea04454ad1fbb1108afe764489"
+            },
+            {
+              "path": "textures/ceramic_pot_arm_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/ceramic_pot/ceramic_pot_arm_4k.jpg",
+              "bytes": 7990270,
+              "md5": "9cff62dd409bb261d8366935a1909583"
+            },
+            {
+              "path": "textures/ceramic_pot_diff_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/ceramic_pot/ceramic_pot_diff_4k.jpg",
+              "bytes": 8953348,
+              "md5": "5c8d621a4880295e6d14181bacada72b"
+            },
+            {
+              "path": "textures/ceramic_pot_nor_gl_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/ceramic_pot/ceramic_pot_nor_gl_4k.jpg",
+              "bytes": 2979051,
+              "md5": "ad38158ccf2642b68ab47aeff16abe21"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/ceramic_pot"
+        }
+      ],
+      "bible_props": "reference_only",
+      "notes": "Official CC0 asset policy, individual third-party content and exact era/physical scan method not yet checked."
+    },
+    {
+      "id": "polyhaven:painted_wooden_stool",
+      "provider": "polyhaven",
+      "title": "Painted Wooden Stool",
+      "category": "Furniture/Seating/Stools & Bar Seating",
+      "kind": "3d_model",
+      "method": "not_verified",
+      "source_url": "https://polyhaven.com/a/painted_wooden_stool",
+      "creator": "Kirill Sannikov",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://polyhaven.com/license",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 676,
+      "formats_verified": [
+        "gltf"
+      ],
+      "file_options": [
+        {
+          "format": "gltf",
+          "texture_resolution": "1k",
+          "total_bytes": 1874833,
+          "files": [
+            {
+              "path": "painted_wooden_stool_1k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_stool/painted_wooden_stool_1k.gltf",
+              "bytes": 2848,
+              "md5": "d234ba7a3ce1cc2a68847cea4e405b34"
+            },
+            {
+              "path": "painted_wooden_stool.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_stool/painted_wooden_stool.bin",
+              "bytes": 23384,
+              "md5": "cf312e0df28055cbbf174584a01943c5"
+            },
+            {
+              "path": "textures/painted_wooden_stool_arm_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_arm_1k.jpg",
+              "bytes": 751171,
+              "md5": "9ffee9bb29a95f4ef24efb415b14f0b6"
+            },
+            {
+              "path": "textures/painted_wooden_stool_diff_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_diff_1k.jpg",
+              "bytes": 607519,
+              "md5": "3118c86c770a6907d0347276deebd96c"
+            },
+            {
+              "path": "textures/painted_wooden_stool_nor_gl_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_nor_gl_1k.jpg",
+              "bytes": 489911,
+              "md5": "4518ff0d1d7dbf0c5cc2d06777e92a97"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/painted_wooden_stool"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "2k",
+          "total_bytes": 6704528,
+          "files": [
+            {
+              "path": "painted_wooden_stool_2k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/painted_wooden_stool/painted_wooden_stool_2k.gltf",
+              "bytes": 2848,
+              "md5": "e1a4758462bc9a42678ab2104837112b"
+            },
+            {
+              "path": "painted_wooden_stool.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_stool/painted_wooden_stool.bin",
+              "bytes": 23384,
+              "md5": "cf312e0df28055cbbf174584a01943c5"
+            },
+            {
+              "path": "textures/painted_wooden_stool_arm_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_stool/painted_wooden_stool_arm_2k.jpg",
+              "bytes": 2889731,
+              "md5": "3f98074458913cfdef7243982473a85a"
+            },
+            {
+              "path": "textures/painted_wooden_stool_diff_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_stool/painted_wooden_stool_diff_2k.jpg",
+              "bytes": 2235393,
+              "md5": "7cc0c2ba52b8af76ab09c34b01cac3a3"
+            },
+            {
+              "path": "textures/painted_wooden_stool_nor_gl_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_stool/painted_wooden_stool_nor_gl_2k.jpg",
+              "bytes": 1553172,
+              "md5": "cf3670f5b7aa66aaf16c23c4f7f6650d"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/painted_wooden_stool"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "4k",
+          "total_bytes": 25834919,
+          "files": [
+            {
+              "path": "painted_wooden_stool_4k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_stool/painted_wooden_stool_4k.gltf",
+              "bytes": 2848,
+              "md5": "6831ed32eed0a76918419137d3c302da"
+            },
+            {
+              "path": "painted_wooden_stool.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_stool/painted_wooden_stool.bin",
+              "bytes": 23384,
+              "md5": "cf312e0df28055cbbf174584a01943c5"
+            },
+            {
+              "path": "textures/painted_wooden_stool_arm_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/painted_wooden_stool/painted_wooden_stool_arm_4k.jpg",
+              "bytes": 11828826,
+              "md5": "03913a6477206f20214bd12f6cb80eaa"
+            },
+            {
+              "path": "textures/painted_wooden_stool_diff_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/painted_wooden_stool/painted_wooden_stool_diff_4k.jpg",
+              "bytes": 9009820,
+              "md5": "fc1884ee3858d1cbed36e88840c6ad8d"
+            },
+            {
+              "path": "textures/painted_wooden_stool_nor_gl_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/painted_wooden_stool/painted_wooden_stool_nor_gl_4k.jpg",
+              "bytes": 4970041,
+              "md5": "4d035eb4964de2c6c9dfe6b89381537a"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/painted_wooden_stool"
+        }
+      ],
+      "bible_props": "reference_only",
+      "notes": "Official CC0 asset policy, individual third-party content and exact era/physical scan method not yet checked."
+    },
+    {
+      "id": "polyhaven:rock_07",
+      "provider": "polyhaven",
+      "title": "Rock 07",
+      "category": "Nature/Rocks & Stone/Boulders",
+      "kind": "3d_model",
+      "method": "not_verified",
+      "source_url": "https://polyhaven.com/a/rock_07",
+      "creator": "Jenelle van Heerden",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://polyhaven.com/license",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 27830,
+      "formats_verified": [
+        "gltf"
+      ],
+      "file_options": [
+        {
+          "format": "gltf",
+          "texture_resolution": "1k",
+          "total_bytes": 2184088,
+          "files": [
+            {
+              "path": "rock_07_1k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_07/rock_07_1k.gltf",
+              "bytes": 2979,
+              "md5": "2bdb563c126a9d284e60e94951759e2f"
+            },
+            {
+              "path": "rock_07.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_07/rock_07.bin",
+              "bytes": 468936,
+              "md5": "817b2cfd1626cb06f18a825f87f58ec3"
+            },
+            {
+              "path": "textures/rock_07_arm_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_07/rock_07_arm_1k.jpg",
+              "bytes": 309735,
+              "md5": "530bfd2a510fe6f778bb1198a2395574"
+            },
+            {
+              "path": "textures/rock_07_diff_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_07/rock_07_diff_1k.jpg",
+              "bytes": 635452,
+              "md5": "b68ac1824bb3bd3867641b830ad02099"
+            },
+            {
+              "path": "textures/rock_07_nor_gl_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_07/rock_07_nor_gl_1k.jpg",
+              "bytes": 766986,
+              "md5": "d3a2a0df0db0177c4df8ef644b003652"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/rock_07"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "2k",
+          "total_bytes": 6310908,
+          "files": [
+            {
+              "path": "rock_07_2k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/rock_07/rock_07_2k.gltf",
+              "bytes": 2979,
+              "md5": "903924785f3c43703b77ffd692897814"
+            },
+            {
+              "path": "rock_07.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_07/rock_07.bin",
+              "bytes": 468936,
+              "md5": "817b2cfd1626cb06f18a825f87f58ec3"
+            },
+            {
+              "path": "textures/rock_07_arm_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_07/rock_07_arm_2k.jpg",
+              "bytes": 829879,
+              "md5": "b61dd56e72420bd1e08cc8f63c5e7e0e"
+            },
+            {
+              "path": "textures/rock_07_diff_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_07/rock_07_diff_2k.jpg",
+              "bytes": 2227207,
+              "md5": "21dec6e230e78a4a3758a93f1963e6a1"
+            },
+            {
+              "path": "textures/rock_07_nor_gl_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_07/rock_07_nor_gl_2k.jpg",
+              "bytes": 2781907,
+              "md5": "a0842c476bfbb004d6e1a1f479f4512c"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/rock_07"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "4k",
+          "total_bytes": 20385386,
+          "files": [
+            {
+              "path": "rock_07_4k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rock_07/rock_07_4k.gltf",
+              "bytes": 2979,
+              "md5": "00c41fa453f9644021f5ec4ddf19742e"
+            },
+            {
+              "path": "rock_07.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_07/rock_07.bin",
+              "bytes": 468936,
+              "md5": "817b2cfd1626cb06f18a825f87f58ec3"
+            },
+            {
+              "path": "textures/rock_07_arm_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_arm_4k.jpg",
+              "bytes": 2308060,
+              "md5": "2674759c048370ae200e9573f2dbd426"
+            },
+            {
+              "path": "textures/rock_07_diff_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_diff_4k.jpg",
+              "bytes": 7671132,
+              "md5": "f6ee75f0540e35919406483601b259aa"
+            },
+            {
+              "path": "textures/rock_07_nor_gl_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_nor_gl_4k.jpg",
+              "bytes": 9934279,
+              "md5": "70835832d757ed97293565f573bf68b3"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/rock_07"
+        }
+      ],
+      "bible_props": "reference_only",
+      "notes": "Official CC0 asset policy, individual third-party content and exact era/physical scan method not yet checked."
+    },
+    {
+      "id": "polyhaven:wicker_basket_02",
+      "provider": "polyhaven",
+      "title": "Wicker Basket 02",
+      "category": "Containers & Storage/Baskets & Buckets/Baskets",
+      "kind": "3d_model",
+      "method": "not_verified",
+      "source_url": "https://polyhaven.com/a/wicker_basket_02",
+      "creator": "Kuutti Siitonen",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://polyhaven.com/license",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 17850,
+      "formats_verified": [
+        "gltf"
+      ],
+      "file_options": [
+        {
+          "format": "gltf",
+          "texture_resolution": "1k",
+          "total_bytes": 3064509,
+          "files": [
+            {
+              "path": "wicker_basket_02_1k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wicker_basket_02/wicker_basket_02_1k.gltf",
+              "bytes": 4497,
+              "md5": "aed62a99730dec42ef32e51c36187f37"
+            },
+            {
+              "path": "textures/wicker_basket_02_arm_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_arm_1k.jpg",
+              "bytes": 718943,
+              "md5": "2967de2f99b85ee52d6bab63978c003a"
+            },
+            {
+              "path": "textures/wicker_basket_02_diff_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_diff_1k.jpg",
+              "bytes": 867277,
+              "md5": "61471823114f02ca04197e7e2af13e8f"
+            },
+            {
+              "path": "textures/wicker_basket_02_nor_gl_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_nor_gl_1k.jpg",
+              "bytes": 1041220,
+              "md5": "502447f7dc5687b386f8c417c31feb07"
+            },
+            {
+              "path": "wicker_basket_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_02/wicker_basket_02.bin",
+              "bytes": 432572,
+              "md5": "32a855c75791b16826530611f9199e82"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wicker_basket_02"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "2k",
+          "total_bytes": 10226762,
+          "files": [
+            {
+              "path": "wicker_basket_02_2k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wicker_basket_02/wicker_basket_02_2k.gltf",
+              "bytes": 4497,
+              "md5": "472455fec8d832867200e3dfdd6c133d"
+            },
+            {
+              "path": "textures/wicker_basket_02_arm_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_arm_2k.jpg",
+              "bytes": 2702823,
+              "md5": "8618c42c95ca2c0789dccbd66de37c92"
+            },
+            {
+              "path": "textures/wicker_basket_02_diff_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_diff_2k.jpg",
+              "bytes": 3228747,
+              "md5": "bc5eead4b2380b84adaa2a7b7968472a"
+            },
+            {
+              "path": "textures/wicker_basket_02_nor_gl_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_nor_gl_2k.jpg",
+              "bytes": 3858123,
+              "md5": "1d9df61a9e35722657e84280e8e9f8a5"
+            },
+            {
+              "path": "wicker_basket_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_02/wicker_basket_02.bin",
+              "bytes": 432572,
+              "md5": "32a855c75791b16826530611f9199e82"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wicker_basket_02"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "4k",
+          "total_bytes": 39244840,
+          "files": [
+            {
+              "path": "wicker_basket_02_4k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wicker_basket_02/wicker_basket_02_4k.gltf",
+              "bytes": 4497,
+              "md5": "7d8ca1a228e7b19a8c40f8aec9bf8229"
+            },
+            {
+              "path": "textures/wicker_basket_02_arm_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wicker_basket_02/wicker_basket_02_arm_4k.jpg",
+              "bytes": 10711454,
+              "md5": "dba6058b45a269300c4a668a9365c9b5"
+            },
+            {
+              "path": "textures/wicker_basket_02_diff_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wicker_basket_02/wicker_basket_02_diff_4k.jpg",
+              "bytes": 12968794,
+              "md5": "0a00a307d38fdace995fc040655ebb99"
+            },
+            {
+              "path": "textures/wicker_basket_02_nor_gl_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wicker_basket_02/wicker_basket_02_nor_gl_4k.jpg",
+              "bytes": 15127523,
+              "md5": "7562d37f5010c318214e23848e360d26"
+            },
+            {
+              "path": "wicker_basket_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_02/wicker_basket_02.bin",
+              "bytes": 432572,
+              "md5": "32a855c75791b16826530611f9199e82"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wicker_basket_02"
+        }
+      ],
+      "bible_props": "reference_only",
+      "notes": "Official CC0 asset policy, individual third-party content and exact era/physical scan method not yet checked."
+    },
+    {
+      "id": "polyhaven:wooden_bowl_02",
+      "provider": "polyhaven",
+      "title": "Wooden Bowl 02",
+      "category": "Food & Kitchen/Tableware/Bowls",
+      "kind": "3d_model",
+      "method": "not_verified",
+      "source_url": "https://polyhaven.com/a/wooden_bowl_02",
+      "creator": "Kuutti Siitonen",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://polyhaven.com/license",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 4666,
+      "formats_verified": [
+        "gltf"
+      ],
+      "file_options": [
+        {
+          "format": "gltf",
+          "texture_resolution": "1k",
+          "total_bytes": 2511366,
+          "files": [
+            {
+              "path": "wooden_bowl_02_1k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bowl_02/wooden_bowl_02_1k.gltf",
+              "bytes": 2800,
+              "md5": "7e1269b42d3cf9e96d3a7a43784a9fc5"
+            },
+            {
+              "path": "textures/wooden_bowl_02_arm_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_02/wooden_bowl_02_arm_1k.jpg",
+              "bytes": 770851,
+              "md5": "a416eec6afe81cfc5b2a94cabe241f69"
+            },
+            {
+              "path": "textures/wooden_bowl_02_diff_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_02/wooden_bowl_02_diff_1k.jpg",
+              "bytes": 805338,
+              "md5": "69dfe9fa89f7458fbeb03300267a279d"
+            },
+            {
+              "path": "textures/wooden_bowl_02_nor_gl_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_02/wooden_bowl_02_nor_gl_1k.jpg",
+              "bytes": 816221,
+              "md5": "76dedcb76919daaed23a3d7510c43257"
+            },
+            {
+              "path": "wooden_bowl_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bowl_02/wooden_bowl_02.bin",
+              "bytes": 116156,
+              "md5": "92850bb8ba7e6dfd53f4b157276a8536"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_bowl_02"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "2k",
+          "total_bytes": 8462032,
+          "files": [
+            {
+              "path": "wooden_bowl_02_2k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_bowl_02/wooden_bowl_02_2k.gltf",
+              "bytes": 2800,
+              "md5": "dd7fc5724ee8691e05edff0e73d11b72"
+            },
+            {
+              "path": "textures/wooden_bowl_02_arm_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bowl_02/wooden_bowl_02_arm_2k.jpg",
+              "bytes": 2660467,
+              "md5": "59a8910db4e34a013d2e2c6111325150"
+            },
+            {
+              "path": "textures/wooden_bowl_02_diff_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bowl_02/wooden_bowl_02_diff_2k.jpg",
+              "bytes": 2854102,
+              "md5": "1723a07c9892ec9f16c0cc4479972d07"
+            },
+            {
+              "path": "textures/wooden_bowl_02_nor_gl_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bowl_02/wooden_bowl_02_nor_gl_2k.jpg",
+              "bytes": 2828507,
+              "md5": "49edb4402571affbee105ee2f8707cdc"
+            },
+            {
+              "path": "wooden_bowl_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bowl_02/wooden_bowl_02.bin",
+              "bytes": 116156,
+              "md5": "92850bb8ba7e6dfd53f4b157276a8536"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_bowl_02"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "4k",
+          "total_bytes": 31203147,
+          "files": [
+            {
+              "path": "wooden_bowl_02_4k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_bowl_02/wooden_bowl_02_4k.gltf",
+              "bytes": 2800,
+              "md5": "d1cb3b5770b14ddad8bad327a1a276a9"
+            },
+            {
+              "path": "textures/wooden_bowl_02_arm_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_bowl_02/wooden_bowl_02_arm_4k.jpg",
+              "bytes": 10363712,
+              "md5": "f531c6298d9a3907cd4066c32a969ee6"
+            },
+            {
+              "path": "textures/wooden_bowl_02_diff_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_bowl_02/wooden_bowl_02_diff_4k.jpg",
+              "bytes": 10528100,
+              "md5": "abc1b6f6f8bfd90ddab6e109b84f3a7b"
+            },
+            {
+              "path": "textures/wooden_bowl_02_nor_gl_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_bowl_02/wooden_bowl_02_nor_gl_4k.jpg",
+              "bytes": 10192379,
+              "md5": "6653f817f801bc76e7b8f62871c7d655"
+            },
+            {
+              "path": "wooden_bowl_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bowl_02/wooden_bowl_02.bin",
+              "bytes": 116156,
+              "md5": "92850bb8ba7e6dfd53f4b157276a8536"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_bowl_02"
+        }
+      ],
+      "bible_props": "reference_only",
+      "notes": "Official CC0 asset policy, individual third-party content and exact era/physical scan method not yet checked."
+    },
+    {
+      "id": "polyhaven:wooden_crate_01",
+      "provider": "polyhaven",
+      "title": "Wooden Crate 01",
+      "category": "Containers & Storage/Boxes & Crates/Wooden Crates",
+      "kind": "3d_model",
+      "method": "not_verified",
+      "source_url": "https://polyhaven.com/a/wooden_crate_01",
+      "creator": "James Ray Cock",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://polyhaven.com/license",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 6576,
+      "formats_verified": [
+        "gltf"
+      ],
+      "file_options": [
+        {
+          "format": "gltf",
+          "texture_resolution": "1k",
+          "total_bytes": 2277087,
+          "files": [
+            {
+              "path": "wooden_crate_01_1k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+              "bytes": 5612,
+              "md5": "33df4d2ae00186d4b64e878466c9e22e"
+            },
+            {
+              "path": "textures/wooden_crate_01_arm_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_arm_1k.jpg",
+              "bytes": 776699,
+              "md5": "67c4aeb1154af98f95516b21ef62291c"
+            },
+            {
+              "path": "textures/wooden_crate_01_diff_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_diff_1k.jpg",
+              "bytes": 711292,
+              "md5": "266e0462d06e77c5745f66e89820544f"
+            },
+            {
+              "path": "textures/wooden_crate_01_nor_gl_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_nor_gl_1k.jpg",
+              "bytes": 594076,
+              "md5": "e31626a1fcf6f7062c2ffd9fc982b942"
+            },
+            {
+              "path": "wooden_crate_01.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+              "bytes": 189408,
+              "md5": "8318f76b0c24b5538ce23051dbcb79a0"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_crate_01"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "2k",
+          "total_bytes": 8285970,
+          "files": [
+            {
+              "path": "wooden_crate_01_2k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_crate_01/wooden_crate_01_2k.gltf",
+              "bytes": 5612,
+              "md5": "0fcc2eefac2c31d293152daf68667afe"
+            },
+            {
+              "path": "textures/wooden_crate_01_arm_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_arm_2k.jpg",
+              "bytes": 2808807,
+              "md5": "cab0dc371ff6d90a091737d4b6f92d0f"
+            },
+            {
+              "path": "textures/wooden_crate_01_diff_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_diff_2k.jpg",
+              "bytes": 2728494,
+              "md5": "d4e0552359a0e8fddcb15827f9781cef"
+            },
+            {
+              "path": "textures/wooden_crate_01_nor_gl_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_nor_gl_2k.jpg",
+              "bytes": 2553649,
+              "md5": "2d693bd47dd55fc02c2ff8b6195a9181"
+            },
+            {
+              "path": "wooden_crate_01.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+              "bytes": 189408,
+              "md5": "8318f76b0c24b5538ce23051dbcb79a0"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_crate_01"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "4k",
+          "total_bytes": 31717266,
+          "files": [
+            {
+              "path": "wooden_crate_01_4k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_crate_01/wooden_crate_01_4k.gltf",
+              "bytes": 5612,
+              "md5": "5b46a40df0c512010bbd5a3fe460880a"
+            },
+            {
+              "path": "textures/wooden_crate_01_arm_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_crate_01/wooden_crate_01_arm_4k.jpg",
+              "bytes": 9820044,
+              "md5": "bb63b2e882ea58d1244cae96f90c9c99"
+            },
+            {
+              "path": "textures/wooden_crate_01_diff_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_crate_01/wooden_crate_01_diff_4k.jpg",
+              "bytes": 10325623,
+              "md5": "130f7625c4f5a8f3545cff53e6624649"
+            },
+            {
+              "path": "textures/wooden_crate_01_nor_gl_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_crate_01/wooden_crate_01_nor_gl_4k.jpg",
+              "bytes": 11376579,
+              "md5": "d87f63d0f88c7f9aa1a2b32ffc51ad3c"
+            },
+            {
+              "path": "wooden_crate_01.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+              "bytes": 189408,
+              "md5": "8318f76b0c24b5538ce23051dbcb79a0"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_crate_01"
+        }
+      ],
+      "bible_props": "reference_only",
+      "notes": "Official CC0 asset policy, individual third-party content and exact era/physical scan method not yet checked."
+    },
+    {
+      "id": "polyhaven:wooden_table_02",
+      "provider": "polyhaven",
+      "title": "Wooden Table 02",
+      "category": "Furniture/Tables/Dining Tables",
+      "kind": "3d_model",
+      "method": "not_verified",
+      "source_url": "https://polyhaven.com/a/wooden_table_02",
+      "creator": "Serhii Khromov",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://polyhaven.com/license",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 196,
+      "formats_verified": [
+        "gltf"
+      ],
+      "file_options": [
+        {
+          "format": "gltf",
+          "texture_resolution": "1k",
+          "total_bytes": 485316,
+          "files": [
+            {
+              "path": "wooden_table_02_1k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_table_02/wooden_table_02_1k.gltf",
+              "bytes": 2687,
+              "md5": "957c5d94784eed976cb4c6f0256a85e7"
+            },
+            {
+              "path": "textures/wooden_table_02_arm_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_arm_1k.jpg",
+              "bytes": 174545,
+              "md5": "8ee06c71a226e7f53b2ba53da79a55be"
+            },
+            {
+              "path": "textures/wooden_table_02_diff_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_diff_1k.jpg",
+              "bytes": 178379,
+              "md5": "07075a87918208594260c86c727e4396"
+            },
+            {
+              "path": "textures/wooden_table_02_nor_gl_1k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_nor_gl_1k.jpg",
+              "bytes": 122129,
+              "md5": "63ac7819b624149e77ae9459472ded6d"
+            },
+            {
+              "path": "wooden_table_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_table_02/wooden_table_02.bin",
+              "bytes": 7576,
+              "md5": "a17c24e5366a0f7ad5522b88a4a9ea85"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_table_02"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "2k",
+          "total_bytes": 1947931,
+          "files": [
+            {
+              "path": "wooden_table_02_2k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_table_02/wooden_table_02_2k.gltf",
+              "bytes": 2687,
+              "md5": "5bf0f5462b03210cb352d81c074b9a5f"
+            },
+            {
+              "path": "textures/wooden_table_02_arm_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_table_02/wooden_table_02_arm_2k.jpg",
+              "bytes": 681917,
+              "md5": "740c00078718bdcf8660e17851e62c8e"
+            },
+            {
+              "path": "textures/wooden_table_02_diff_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_table_02/wooden_table_02_diff_2k.jpg",
+              "bytes": 711929,
+              "md5": "2a346503ce15e4df59c0fd4ed1891047"
+            },
+            {
+              "path": "textures/wooden_table_02_nor_gl_2k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_table_02/wooden_table_02_nor_gl_2k.jpg",
+              "bytes": 543822,
+              "md5": "f3bbfc11f954c5799f24b6b8f23cc3db"
+            },
+            {
+              "path": "wooden_table_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_table_02/wooden_table_02.bin",
+              "bytes": 7576,
+              "md5": "a17c24e5366a0f7ad5522b88a4a9ea85"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_table_02"
+        },
+        {
+          "format": "gltf",
+          "texture_resolution": "4k",
+          "total_bytes": 8484519,
+          "files": [
+            {
+              "path": "wooden_table_02_4k.gltf",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_table_02/wooden_table_02_4k.gltf",
+              "bytes": 2687,
+              "md5": "e94564b0ef39d1f991379d19f4295150"
+            },
+            {
+              "path": "textures/wooden_table_02_arm_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_table_02/wooden_table_02_arm_4k.jpg",
+              "bytes": 3083864,
+              "md5": "42bdeabeeb17a6fdf611b56d656a2e9e"
+            },
+            {
+              "path": "textures/wooden_table_02_diff_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_table_02/wooden_table_02_diff_4k.jpg",
+              "bytes": 3181514,
+              "md5": "989a7281a0d4adb2d20bfa6e4fec2df5"
+            },
+            {
+              "path": "textures/wooden_table_02_nor_gl_4k.jpg",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wooden_table_02/wooden_table_02_nor_gl_4k.jpg",
+              "bytes": 2208878,
+              "md5": "320194a673baa9063863a005bd636f38"
+            },
+            {
+              "path": "wooden_table_02.bin",
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_table_02/wooden_table_02.bin",
+              "bytes": 7576,
+              "md5": "a17c24e5366a0f7ad5522b88a4a9ea85"
+            }
+          ],
+          "source": "https://api.polyhaven.com/files/wooden_table_02"
+        }
+      ],
+      "bible_props": "reference_only",
+      "notes": "Official CC0 asset policy, individual third-party content and exact era/physical scan method not yet checked."
+    },
+    {
+      "id": "smithsonian:2011.61",
+      "provider": "smithsonian",
+      "title": "Stoneware jug, 1797–1819",
+      "category": "Cultural heritage/Ceramics",
+      "kind": "3d_model",
+      "method": "unknown_or_as_documented",
+      "source_url": "https://3d.si.edu/object/3d/82adf5d6-5ec4-46cc-9e68-6a4d7c5ea824",
+      "creator": "Thomas Commeraw / Smithsonian institution",
+      "license_id": "PD-media",
+      "license_url": "https://www.si.edu/openaccess/faq",
+      "license_evidence": "https://3d.si.edu/object/3d/82adf5d6-5ec4-46cc-9e68-6a4d7c5ea824",
+      "license_scope": "media_individual",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": null,
+      "formats_verified": [],
+      "file_options": [],
+      "bible_props": "reference_only",
+      "notes": "Official 3D media PD and permitted copy/modify/distribute; physical download/file formats not confirmed."
+    },
+    {
+      "id": "nabunken:6235A",
+      "provider": "nabunken",
+      "title": "東大寺式軒丸瓦 6235A（低解像度版）",
+      "category": "Cultural heritage/Architecture/Tile",
+      "kind": "3d_model",
+      "method": "unknown_or_as_documented",
+      "source_url": "https://sketchfab.com/3d-models/6235a-8ac2c0dc500f4477ad31ccfd82a106f3",
+      "creator": "奈良文化財研究所（nabunken）",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://api.sketchfab.com/v3/models/8ac2c0dc500f4477ad31ccfd82a106f3",
+      "license_scope": "media_individual",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed_with_credit",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": 46000,
+      "formats_verified": [],
+      "file_options": [],
+      "bible_props": "reference_only",
+      "notes": "Actual official Data API CC BY4.0, downloadable, 23,409 vertices / 46,000 faces, catalog https://jmapps.ne.jp/nabunken/det.html?data_id=194880. Download API account/OAuth may be needed; no actual file."
+    },
+    {
+      "id": "fab:378f57ef-1450-4c1d-b96f-2e2cc6f10b27",
+      "provider": "fab-quixel",
+      "title": "Icelandic Rock",
+      "category": "Nature/Rocks",
+      "kind": "3d_model",
+      "method": "unknown_or_as_documented",
+      "source_url": "https://www.fab.com/listings/378f57ef-1450-4c1d-b96f-2e2cc6f10b27",
+      "creator": "Quixel Megascans",
+      "license_id": "FAB-STANDARD",
+      "license_url": "https://www.fab.com/eula",
+      "license_evidence": "https://www.fab.com/p/agents/listings/378f57ef-1450-4c1d-b96f-2e2cc6f10b27",
+      "license_scope": "media_individual",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "conditional_eula",
+      "raw_redistribution_license": "standalone_not_allowed",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": true,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": null,
+      "formats_verified": [
+        "fbx",
+        "gltf",
+        "glb"
+      ],
+      "file_options": [],
+      "bible_props": "reference_only",
+      "notes": "Official public detail: standard Personal/Professional both free; UEFN Reference excluded from Blender, AI permitted; actual mesh byte/polygon counts unknown. No EULA consent or signed download."
+    },
+    {
+      "id": "ambientcg:PavingStones036",
+      "provider": "ambientcg",
+      "title": "Paving Stones 036",
+      "category": "Materials/Stone/Paving",
+      "kind": "pbr_texture",
+      "method": "unknown_or_as_documented",
+      "source_url": "https://ambientcg.com/a/PavingStones036",
+      "creator": "ambientCG",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_evidence": "https://docs.ambientcg.com/license/",
+      "license_scope": "provider_original_assets",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "allowed",
+      "raw_redistribution_license": "allowed_on_copyright_terms",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": null,
+      "formats_verified": [],
+      "file_options": [],
+      "bible_props": "reference_only",
+      "notes": "Official v3 metadata surface-photogrammetry; 1K-JPG ZIP 9,354,813 B; 1K-PNG ZIP 18,049,015 B; eight variants, no file acquired. Dimension0 unknown."
+    },
+    {
+      "id": "met:327555",
+      "provider": "met",
+      "title": "Alanic cosmetic wooden box, 7th–9th century",
+      "category": "Cultural heritage/Wooden box",
+      "kind": "reference_photos",
+      "method": "unknown_or_as_documented",
+      "source_url": "https://www.metmuseum.org/art/collection/search/327555",
+      "creator": "The Metropolitan Museum of Art",
+      "license_id": "PDM",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "license_evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327555",
+      "license_scope": "media_individual",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "reference_only",
+      "raw_redistribution_license": "not_applicable",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": null,
+      "formats_verified": [],
+      "file_options": [],
+      "bible_props": "reference_only",
+      "notes": "7 official PD JPEGs, 14,372,497 bytes HEAD; catalog angle overlap/pose not proven. No image stored."
+    },
+    {
+      "id": "met:545762",
+      "provider": "met",
+      "title": "Roman-period basket",
+      "category": "Cultural heritage/Basket",
+      "kind": "reference_photos",
+      "method": "unknown_or_as_documented",
+      "source_url": "https://www.metmuseum.org/art/collection/search/545762",
+      "creator": "The Metropolitan Museum of Art",
+      "license_id": "PDM",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "license_evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545762",
+      "license_scope": "media_individual",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "reference_only",
+      "raw_redistribution_license": "not_applicable",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": null,
+      "formats_verified": [],
+      "file_options": [],
+      "bible_props": "reference_only",
+      "notes": "5 official PD JPEGs,7,470,614 bytes HEAD. Not existing 3D scan."
+    },
+    {
+      "id": "met:473394",
+      "provider": "met",
+      "title": "Byzantine wooden scale-storage box",
+      "category": "Cultural heritage/Wooden box",
+      "kind": "reference_photos",
+      "method": "unknown_or_as_documented",
+      "source_url": "https://www.metmuseum.org/art/collection/search/473394",
+      "creator": "The Metropolitan Museum of Art",
+      "license_id": "PDM",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "license_evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/473394",
+      "license_scope": "media_individual",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "reference_only",
+      "raw_redistribution_license": "not_applicable",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": null,
+      "formats_verified": [],
+      "file_options": [],
+      "bible_props": "reference_only",
+      "notes": "10 official PD JPEGs,10,574,445 bytes HEAD, view consistency unverified."
+    },
+    {
+      "id": "met:552612",
+      "provider": "met",
+      "title": "Desert clay globular necked jar 36.1.109",
+      "category": "Cultural heritage/Ceramics",
+      "kind": "reference_photos",
+      "method": "unknown_or_as_documented",
+      "source_url": "https://www.metmuseum.org/art/collection/search/552612",
+      "creator": "The Metropolitan Museum of Art",
+      "license_id": "PDM",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "license_evidence": "https://www.metmuseum.org/art/collection/search/552612",
+      "license_scope": "media_individual",
+      "verified_on": "2026-12-25",
+      "price_status": "free_verified",
+      "commercial_license": "reference_only",
+      "raw_redistribution_license": "not_applicable",
+      "acquisition_state": "metadata_only",
+      "requires_user_eula_acceptance": false,
+      "third_party_rights": "review_required",
+      "security_review": "not_downloaded",
+      "polycount_provider": null,
+      "formats_verified": [],
+      "file_options": [],
+      "bible_props": "reference_only",
+      "notes": "Two real PD photos visually observed, no external model. Predynastic, ca.3850–2960 BCE."
+    }
+  ],
+  "quarantine": [
+    {
+      "id": "smithsonian:coiled-sweetgrass-basket",
+      "provider": "smithsonian",
+      "source_url": "https://3d.si.edu/object/3d/a5ff50ac-5914-4816-a63e-c9b13123eeb1",
+      "reason": "3D media NC, object-level no known copyright warning does not override it",
+      "license_id": "NC-RESTRICTED"
+    },
+    {
+      "id": "openheritage3d:hy2g-vw29",
+      "provider": "openheritage3d",
+      "source_url": "https://openheritage3d.org/project.php?id=hy2g-vw29",
+      "reason": "Individual dataset CC BY-NC-SA; reject commercial",
+      "license_id": "CC-BY-NC-SA"
+    },
+    {
+      "id": "openheritage3d:mepm-ww89",
+      "provider": "openheritage3d",
+      "source_url": "https://openheritage3d.org/project.php?id=mepm-ww89",
+      "reason": "BY-SA and access conditions; not default production-ready",
+      "license_id": "CC-BY-SA"
+    },
+    {
+      "id": "unknown:SceauxCastle",
+      "provider": null,
+      "source_url": "https://github.com/openMVG/ImageDataset_SceauxCastle",
+      "reason": "Author copyright notice, explicit reuse license not verified; do not acquire",
+      "license_id": "UNKNOWN"
+    }
+  ]
+}
