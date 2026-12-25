@@ -1,0 +1,18 @@
+# Local isotropic object-space normal replacement on the upper rim (2026-12-25)
+
+**Clearly promising local visual normal-shading improvement; whole-object art HOLD.** Actual 320 × 320 CPU Blender close view of the retained inner-clay candidate, exact previous -35° azimuth, +22° elevation and 125 mm diagnostic camera, B lighting. Only the outer rolled rim and upper neck normal construction changes: locally blend existing custom normals toward the smooth response of the actual unchanged mesh; replace old UV-derived normal construction there with restrained object-space 3D isotropic microgrit/noise and small pore response in physical scales. Existing geometry, base colour, roughness, UV/global field values, prior body normals and upper-inner clay are retained. No photo/AO/light copying. Original GLB/main unchanged.
+
+- A (previous normal-complete) `normal-complete-320.png`: exact prior image SHA-256 `cf0c15f7c111361db320c24d9a937348a41cbad61fd832dd041011163e021cb2`.
+- B (previous automatic geometric normals) `geometry-normals-320.png`: exact prior image SHA-256 `ced43917ae54a1c96fd1fcdd04e577dfe7abff1ef17f5bc202e04f891792dfc0`.
+- New actual C `isotropic-normal-320.png` — 160932 bytes, SHA-256 `9e73db2c5093ddf40bde295dee5ef0027d1f3bbb9661a16dfc31bba3996fda7d`. Actual C render 27.56 s; initial reconstruction and field creation separate, not an end-to-end speed claim.
+- C source `render_isotropic_normals.py` — 43661 bytes, SHA-256 `95897158e72f757660088f0715259332b0610d0287bd3fca6429100a4fe33f9d`. Previously generated research inputs required. A/B exact source and images in [diagnostic branch](https://github.com/proofgauge/propmesh/tree/e650f2c8ee39ece545ecda9045fd99c955a197c3/research/visual-geometry-normal-isolation-20261225).
+- Actual three-view `comparison-320.jpg` — SHA-256 `2a37c15c0c8d8b3fab5545b4193c9136aea62c06ed2a75d872d70ec2ab2d0c78`. All images 320, same camera/physical mesh/intrinsic colour/roughness/B light. No pixel modifications or changing scale between pictures. A/B exact blobs retained in this folder for direct inspection; both also preserved in prior diagnostic.
+
+Direct visual judgement: C materially reduces the conspicuous regular radial and longitudinal striations from A. Unlike B, which cleared all shader/custom normals and made parts of the surface overly smooth, C retains granular body/inner clay and modest local microrelief. This is a genuine local visual improvement in the normal construction, not an asserted historical replica or final material. The long actual neck joining groove remains, and more irregular, tangible wear is still needed. The lower neck transition still exhibits some streaks. A matched whole-jar 640 alternate view is warranted once only; the prior inner-clay full object best remains held until that direct comparison.
+
+Worst remaining faults, worst first:
+1. The real neck seam is nearly continuous and too neat in this invented model; the new normal construction does not change geometry or solve actual workmanship character.
+2. C still reads smooth in parts of the rim/neck; lower neck transition has some residual stretched detail. Avoid endless micro-normal tuning.
+3. Whole-object and commercial viewing-scale/production resource validation remain open. No art pass or real historical interior finish claim.
+
+Reference for earlier exterior comparisons: Metropolitan Museum of Art, Globular necked jar of desert clay 36.1.109, Rogers Fund, 1936, [object](https://www.metmuseum.org/art/collection/search/552612), [Open Access/CC0](https://www.metmuseum.org/hubs/open-access), read 2026-12-25. Public Domain photos do not show its interior, and are not inputs to this trial. All microrelief scales are authored visual choices.
