@@ -1,0 +1,17 @@
+# Rim/upper-neck geometry versus normal-shading isolation (2026-12-25)
+
+**One actual A/B diagnosis; no object improvement and art HOLD.** Both 320 × 320 CPU Blender mouth/upper-neck views use the exact same previously retained physical jar mesh, created clay field, intrinsic colour, roughness, B illumination and stage. Same -35° azimuth, +22° elevation, 125 mm orthographic frame moved up to inspect the mouth. A retains the complete authored normal shader and custom normals. B removes BSDF normal links and requests automatic smooth geometric vertex normals via zero custom normals. No object coordinate, material intrinsic colour, roughness, texture field value, geometry, illumination or camera change between A/B. It removes BOTH supplied custom vertex normals and shader/bump together; it does not independently identify which of those contributions caused the stripes. Original GLB/main untouched.
+
+- Actual A `normal-complete-320.png` — 163124 bytes, SHA-256 `cf0c15f7c111361db320c24d9a937348a41cbad61fd832dd041011163e021cb2`; actual 23.10 s render.
+- Actual B `geometry-normals-320.png` — 159485 bytes, SHA-256 `ced43917ae54a1c96fd1fcdd04e577dfe7abff1ef17f5bc202e04f891792dfc0`; actual 13.30 s render after A, not a production speed comparison.
+- Same-process executed source `render_normal_isolation.py` — 40057 bytes, SHA-256 `3eba771be21ef7e4fe2ddbe662708ce20e3a4eb83afa6996e88041da84ec2bfb`. Requires earlier authored local assets.
+- Exact `diagnostic-comparison-320.jpg` — SHA-256 `7c9909a2408123959cd405d43e8cffc4385c498eb3a686bc9cef59e437086749`. The actual native 320 images are placed side by side, no pixel colour, scaling or light modification. Prior [inner clay best views/source](https://github.com/proofgauge/propmesh/tree/e0cfb4ce21ab2a5adad190a5ab608f9259aeed53/research/visual-inner-clay-field-20261225) preserved.
+
+Direct visual judgement: the regular radial streaks on the rolled lip and axial streaks on the neck in A largely vanish in B, while the real formed neck incision, aperture, rolled geometry, and many intrinsic colour specks remain legible. B looks too smooth in places and is not adopted as a new material. This supports a normal/shading-system cause for the visually dominant stretched striations, not a need for more arbitrary mesh deformation. It does not certify the precise individual origin of custom vertex normals versus shader normal/bump patterns. The next sensible isolated experiment is a smooth transition to local physically scaled isotropic object-space microrelief over the actual geometry normal on the lip/upper exterior neck, retaining the body, inner clay and coarse features; not a new photo-based shape or UV patching loop.
+
+Worst remaining issues:
+1. A has overt linear/radial striping; B removes it but surface becomes too smooth. Neither is a solved clay finish.
+2. The actual long forming join line remains but feels overly neat/regular under this inspection angle. That is now separable from the stretched normal issue.
+3. Museum exterior reference still differs in material character; its interior and lighting unknown, normal isolation does not demonstrate production performance or art acceptance.
+
+Reference for earlier comparisons: Metropolitan Museum of Art, Globular necked jar of desert clay 36.1.109, Rogers Fund, 1936, [object](https://www.metmuseum.org/art/collection/search/552612), [Open Access/CC0](https://www.metmuseum.org/hubs/open-access), read 2026-12-25. Public Domain reference not used as a texture, light or model input, and not needed in this A/B diagnostic.
