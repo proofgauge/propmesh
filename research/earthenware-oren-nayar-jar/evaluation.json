@@ -1,0 +1,125 @@
+{
+  "render_evidence_sha256": "0839b47c140ae4bb9a2343da552e84e1c25b5a42a3dd4a2631ea775c4268c5b7",
+  "plan_sha256": "bc81b8ffce8785ab72bc00ed2c8c2d5944958530e3963be6363a157c9c1b537e",
+  "roi_boxes_xy": {
+    "body": [
+      105,
+      215,
+      120,
+      230
+    ],
+    "upper": [
+      135,
+      185,
+      125,
+      145
+    ],
+    "lower": [
+      135,
+      185,
+      230,
+      250
+    ],
+    "under_lip": [
+      135,
+      185,
+      57,
+      65
+    ],
+    "neck": [
+      135,
+      185,
+      70,
+      79
+    ]
+  },
+  "per_view": {
+    "+1": {
+      "A": {
+        "mean": {
+          "body": 0.18753085760390645,
+          "upper": 0.2546902119403192,
+          "lower": 0.06331634127253286,
+          "under_lip": 0.09948281124898184,
+          "neck": 0.2819113973133785
+        },
+        "q90_minus_q10": 0.18293048921604907,
+        "box5_highpass_rms": 0.010046806964267558,
+        "clip_fraction": 0.0,
+        "lower_to_upper": 0.24860139221749747,
+        "band_to_neck": 0.3528868013037256
+      },
+      "B": {
+        "mean": {
+          "body": 0.1643246813170869,
+          "upper": 0.21722717945524936,
+          "lower": 0.05406661575947136,
+          "under_lip": 0.08761934682575857,
+          "neck": 0.2494473583523471
+        },
+        "q90_minus_q10": 0.1552075572080323,
+        "box5_highpass_rms": 0.00913059839475751,
+        "clip_fraction": 0.0,
+        "lower_to_upper": 0.24889434137595817,
+        "band_to_neck": 0.3512538573449044
+      },
+      "MAE_body_rgb_8bit": 6.821349862258953,
+      "ratios": {
+        "q90_minus_q10": 0.8484510038385414,
+        "box5_highpass_rms": 0.9088059945046587,
+        "lower_to_upper": 1.0011783890502286,
+        "band_to_neck": 0.9953726125409385
+      },
+      "gates": {
+        "A_exact_pixels": true,
+        "body_tone_noncollapse": true,
+        "highpass_preserved": true,
+        "no_clipping_regression": true
+      }
+    },
+    "-1": {
+      "A": {
+        "mean": {
+          "body": 0.18350253189286944,
+          "upper": 0.27659016897057664,
+          "lower": 0.05668888051196604,
+          "under_lip": 0.0877569103778966,
+          "neck": 0.28704207824414957
+        },
+        "q90_minus_q10": 0.2003423434244808,
+        "box5_highpass_rms": 0.009883323335946418,
+        "clip_fraction": 0.0,
+        "lower_to_upper": 0.20495623804328542,
+        "band_to_neck": 0.3057283828026536
+      },
+      "B": {
+        "mean": {
+          "body": 0.16097322772354034,
+          "upper": 0.2370459597124394,
+          "lower": 0.048090402380507,
+          "under_lip": 0.0774252118248569,
+          "neck": 0.25401151153473467
+        },
+        "q90_minus_q10": 0.1708903163455145,
+        "box5_highpass_rms": 0.008925026199985519,
+        "clip_fraction": 0.0,
+        "lower_to_upper": 0.20287374836021457,
+        "band_to_neck": 0.3048098543135098
+      },
+      "MAE_body_rgb_8bit": 6.619917355371901,
+      "ratios": {
+        "q90_minus_q10": 0.8529915015690717,
+        "box5_highpass_rms": 0.9030389775395188,
+        "lower_to_upper": 0.989839344715963,
+        "band_to_neck": 0.996995606097401
+      },
+      "gates": {
+        "A_exact_pixels": true,
+        "body_tone_noncollapse": true,
+        "highpass_preserved": true,
+        "no_clipping_regression": true
+      }
+    }
+  },
+  "numeric_all_pass": true
+}
