@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Put a glass of cold water on the table.",
+    "aim": "説明",
+    "important": [],
+    "paragraph": 1,
+    "kind": "line",
+    "wav": "01.wav"
+  },
+  {
+    "text": "Wait a minute.",
+    "aim": "手順",
+    "important": [],
+    "paragraph": 1,
+    "kind": "line",
+    "wav": "02.wav"
+  },
+  {
+    "text": "Can you see a drop of water on the outside?",
+    "aim": "問い",
+    "important": [
+      "drop"
+    ],
+    "paragraph": 1,
+    "kind": "question",
+    "wav": "03.wav"
+  },
+  {
+    "text": "Did it come through the glass?",
+    "aim": "問い",
+    "important": [
+      "glass"
+    ],
+    "paragraph": 1,
+    "kind": "question",
+    "wav": "04.wav"
+  },
+  {
+    "text": "The answer is in the air.",
+    "aim": "転換",
+    "important": [
+      "air"
+    ],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "05.wav"
+  },
+  {
+    "text": "Water in the air cools down when it touches the cold surface.",
+    "aim": "説明",
+    "important": [],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "06.wav"
+  },
+  {
+    "text": "Soon you can see hundreds of little drops.",
+    "aim": "発見",
+    "important": [
+      "drops"
+    ],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "07.wav"
+  },
+  {
+    "text": "Try the same thing with a warm glass of water.",
+    "aim": "結び",
+    "important": [],
+    "paragraph": 3,
+    "kind": "line",
+    "wav": "08.wav"
+  }
+]

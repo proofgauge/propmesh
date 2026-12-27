@@ -1,0 +1,59 @@
+{
+  "shore": {
+    "gated_lufs": {
+      "before": -16.021,
+      "after": -16.017
+    },
+    "peak_dbtp": {
+      "before": -1.35,
+      "after": -1.35
+    },
+    "min_rate": 0.95906,
+    "max_rate": 1.037176,
+    "voiced": 700,
+    "paired": 682,
+    "median_cents": 0.0,
+    "absolute_cents_p50_p95": [
+      2.19,
+      18.072
+    ]
+  },
+  "glass": {
+    "gated_lufs": {
+      "before": -16.015,
+      "after": -16.01
+    },
+    "peak_dbtp": {
+      "before": -1.35,
+      "after": -1.35
+    },
+    "min_rate": 0.94966,
+    "max_rate": 1.018212,
+    "voiced": 749,
+    "paired": 731,
+    "median_cents": -0.144,
+    "absolute_cents_p50_p95": [
+      2.567,
+      19.43
+    ]
+  },
+  "window": {
+    "gated_lufs": {
+      "before": -16.022,
+      "after": -16.019
+    },
+    "peak_dbtp": {
+      "before": -1.35,
+      "after": -1.35
+    },
+    "min_rate": 0.946058,
+    "max_rate": 1.039184,
+    "voiced": 605,
+    "paired": 594,
+    "median_cents": 0.138,
+    "absolute_cents_p50_p95": [
+      2.768,
+      25.349
+    ]
+  }
+}

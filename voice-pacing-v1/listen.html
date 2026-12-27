@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声と間の聴き比べ</title>
+<style>
+:root{color-scheme:light;background:#faf7f0;color:#172f36;font-family:system-ui,sans-serif;border-top:8px solid #016b69}
+body{margin:7vh auto;padding:3vw;max-width:42em}h1{font:500 clamp(1.7rem,6vw,2.8rem) serif}p{line-height:1.8}button{cursor:pointer;min-height:3.8em;padding:.9em 1.4em;font:inherit;border:1px solid #016b69;color:#016b69;background:transparent;border-radius:.38em}button:focus-visible{outline:4px solid #ac5430}button:disabled{opacity:.5;cursor:auto}fieldset{border:0;margin:1.4em 0;padding:0}div{display:flex;gap:10px;flex-wrap:wrap;margin-top:1em}button{flex:1}button.on{color:white;background:#016b69}progress{width:100%;height:10px;accent-color:#016b69}small{font-weight:700;letter-spacing:2px;color:#016b69}output{display:block;min-height:2em;margin-top:1em;color:#923d19}#finish{line-height:2}h2{font-weight:500}
+</style>
+<main>
+<small>VOICE &amp; TIMING</small>
+<h1>声と間の聴き比べ</h1>
+<p>同じ文を二度聴いて、話の流れを追いやすいほうを選んでください。順番は毎回変わります。どちらも何度でも聴けます。声の高さや音割れも気に留めてください。</p>
+<section id="game">
+<p id="count"></p><progress id="progress" value="0" max="10"></progress>
+<div><button id="a">A を聴く</button><button id="b">B を聴く</button></div>
+<output id="feedback" aria-live="polite"></output>
+<fieldset disabled id="answers"><legend>どちらが自然に聞こえましたか</legend><div>
+<button id="aa">A</button><button id="bb">B</button><button id="even">同じくらい</button></div></fieldset>
+</section><section hidden id="finish"><h2>結果</h2><p id="result"></p><button onclick="location.reload()">最初から</button></section>
+<p>全10組。自作の3つの短文集を区切って使用しています。名前は不要です。結果はこの画面だけに表示され、再読み込みで消えます。</p>
+</main>
+<script>
+const trials=[[["examples/shore/before.wav", 0.2212, 5.6752], ["examples/shore/after.wav", 0.137, 5.2933]], [["examples/shore/before.wav", 6.2409, 9.6005], ["examples/shore/after.wav", 5.5763, 9.24]], [["examples/shore/before.wav", 10.1132, 14.9242], ["examples/shore/after.wav", 9.432, 13.6434]], [["examples/shore/before.wav", 15.4927, 19.6178], ["examples/shore/after.wav", 13.9804, 18.2703]], [["examples/glass/before.wav", 0.2331, 6.8309], ["examples/glass/after.wav", 0.137, 6.4801]], [["examples/glass/before.wav", 7.4093, 10.8765], ["examples/glass/after.wav", 7.1511, 10.8564]], [["examples/glass/before.wav", 11.4973, 20.9367], ["examples/glass/after.wav", 11.0824, 20.3802]], [["examples/window/before.wav", 0.2188, 7.0125], ["examples/window/after.wav", 0.137, 6.5398]], [["examples/window/before.wav", 7.5675, 11.1678], ["examples/window/after.wav", 7.2798, 10.9702]], [["examples/window/before.wav", 11.7159, 17.5627], ["examples/window/after.wav", 11.3072, 16.8968]]];
+for(let i=9;i>0;i--){let j=Math.floor(Math.random()*(i+1));[trials[i],trials[j]]=[trials[j],trials[i]]}
+const el=id=>document.getElementById(id),buttons=[el("a"),el("b")];
+let i=0,flip=0,current=null,heard,score=[0,0,0];
+function fresh(){
+ flip=Math.random()<.5?0:1;heard=[false,false];el("answers").disabled=true;
+ el("count").textContent="第 "+(i+1)+" 組　／　10 組";
+ el("progress").value=i;el("feedback").textContent="A と B の両方を最後まで聴いてください。";
+}
+function stop(){if(current)current.pause();current=null;buttons.forEach(b=>b.classList.remove("on"))}
+function play(which){
+ stop();el("answers").disabled=true;
+ let [file,from,to]=trials[i][which^flip];let p=new Audio(file);current=p;
+ buttons[which].classList.add("on");
+ const fail=()=>{if(p===current){stop();el("feedback").textContent="フォルダ全体を展開し、音声を読み込めるか確認してください。"}};
+ function done(){
+  if(p!==current)return;
+  stop();heard[which]=true;el("answers").disabled=!heard.every(Boolean);
+  el("feedback").textContent=heard.every(Boolean)?"選択するか、もう一度聴けます。":(which?"A":"B")+" も聴いてください。"
+ }
+ p.onerror=fail;p.onended=done;
+ p.onloadedmetadata=()=>{if(p===current)p.currentTime=from};
+ p.ontimeupdate=()=>{if(p===current&&p.currentTime>=to)done()};
+ function update(){if(p!==current)return;if(p.currentTime>=to)done();else requestAnimationFrame(update)}
+ el("feedback").textContent=(which?"B":"A")+" を再生中";
+ p.play().then(()=>requestAnimationFrame(update)).catch(fail)
+}
+function vote(v){
+ if(!heard.every(Boolean)||current)return;
+ score[v===2?2:v^flip]++;i++;
+ if(i<10)fresh();else{
+  el("game").hidden=true;el("finish").hidden=false;
+  el("result").textContent="調整後 "+score[1]+" 回 ／ 元の間 "+score[0]+" 回 ／ 同じくらい "+score[2]+" 回。"
+ }
+}
+buttons.forEach((b,j)=>b.onclick=()=>play(j));
+["aa","bb","even"].forEach((id,j)=>el(id).onclick=()=>vote(j));fresh()
+</script></html>

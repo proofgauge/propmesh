@@ -1,0 +1,13 @@
+{
+  "total": 56,
+  "before": {
+    "words": 56,
+    "text": "The tide was still low when we reached the beach. A line of small stones ran across the sand. Who put those stones there? We walked a little farther. Then the line began to move. One by one, the stones slipped into the water. They were tiny crabs. We stood very still and watched them go.",
+    "diff": []
+  },
+  "after": {
+    "words": 56,
+    "text": "The tide was still low when we reached the beach. A line of small stones ran across the sand. Who put those stones there? We walked a little farther. Then the line began to move. One by one, the stones slipped into the water. They were tiny crabs. We stood very still and watched them go.",
+    "diff": []
+  }
+}

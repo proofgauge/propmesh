@@ -1,0 +1,9 @@
+line,text,aim,important,kind,paragraph,before_start,before_end,desired,realized,base_rate,base_gap_ms,rule,after_start,after_end,level_db,before_gap_ms,after_gap_ms,breath
+1,There was a small note on the kitchen table.,静かな導入,,line,1,6835,60970,0.98,0.982498,0.98,325,line,4872,59991,-0.112,734.83,325,False
+2,It was written in blue ink.,説明,,line,1,78606,110911,1.021,1.014053,1.021,585,line+quote_in,67791,99633,-0.02,664.04,585,False
+3,Leave the light on by the window.,引用,light,quote,1,126848,166691,0.953,0.957175,0.953,873,line+paragraph+quote_out,113673,155348,0.308,688.0,873,True
+4,How long should I wait?,問い,,question,2,183203,213370,0.978,0.978871,0.978,770,line+question,176300,207142,-0.204,647.46,770,False
+5,The last bus had already gone.,緊張,,line,2,228909,266419,1.041,1.039184,1.041,470,line+turn,225622,261676,0.448,681.08,470,False
+6,Then I heard a bicycle bell.,転換,bell,line,2,282765,319674,0.972,0.973245,0.972,359,line,272956,310910,0.118,693.46,359,False
+7,I ran to the door.,急いで,,line,2,336317,362419,1.041,1.033584,1.041,680,line+paragraph,319526,344744,-0.826,708.25,680,True
+8,The light stayed on until morning.,余韻,light,line,3,379417,419897,0.943,0.946058,0.943,390,end,361064,403915,0.02,429.29,390,False

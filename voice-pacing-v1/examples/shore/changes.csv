@@ -1,0 +1,9 @@
+line,text,aim,important,kind,paragraph,before_start,before_end,desired,realized,base_rate,base_gap_ms,rule,after_start,after_end,level_db,before_gap_ms,after_gap_ms,breath
+1,The tide was still low when we reached the beach.,静かな導入,tide,line,1,6892,59414,0.967,0.968888,0.967,359,line,4872,59116,0.178,728.5,359,False
+2,A line of small stones ran across the sand.,観察,,line,1,76898,134597,1.0,1.0,1.0,416,line+ask,67732,125431,0.569,698.67,416,False
+3,Who put those stones there?,問い,stones,question,1,151365,183811,0.965,0.970775,0.965,848,line+paragraph+question+turn,135415,168871,-0.458,599.96,848,False
+4,We walked a little farther.,転換,,line,2,198210,228805,0.985,0.989573,0.985,325,line,189223,220152,-0.444,645.67,325,False
+5,Then the line began to move.,緊張,line,line,2,244301,280213,1.028,1.021723,1.028,231,quick,227952,263077,0.018,707.42,231,False
+6,One by one the stones slipped into the water.,急いで,,line,2,297191,356572,1.041,1.037176,1.041,470,line+turn,268621,325834,0.355,701.58,470,False
+7,They were tiny crabs.,発見,crabs,line,2,373410,401738,0.972,0.977093,0.972,714,line+paragraph,337114,366132,-0.303,671.25,714,False
+8,We stood very still and watched them go.,余韻,,line,3,417848,469218,0.956,0.95906,0.956,390,end,383268,436878,-0.018,449.25,390,False

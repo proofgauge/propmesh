@@ -1,0 +1,13 @@
+{
+  "total": 64,
+  "before": {
+    "words": 64,
+    "text": "Put a glass of cold water on the table. Wait a minute. Can you see a drop of water on the outside? Did it come through the glass? The answer is in the air. Water in the air cools down when it touches the cold surface. Soon you can see hundreds of little drops. Try the same thing with a warm glass of water.",
+    "diff": []
+  },
+  "after": {
+    "words": 64,
+    "text": "Put a glass of cold water on the table. Wait a minute. Can you see a drop of water on the outside? Did it come through the glass? The answer is in the air. Water in the air cools down when it touches the cold surface. Soon you can see hundreds of little drops. Try the same thing with a warm glass of water.",
+    "diff": []
+  }
+}

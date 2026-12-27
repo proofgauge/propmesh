@@ -1,0 +1,72 @@
+[
+  {
+    "text": "There was a small note on the kitchen table.",
+    "aim": "静かな導入",
+    "important": [],
+    "paragraph": 1,
+    "kind": "line",
+    "wav": "01.wav"
+  },
+  {
+    "text": "It was written in blue ink.",
+    "aim": "説明",
+    "important": [],
+    "paragraph": 1,
+    "kind": "line",
+    "wav": "02.wav"
+  },
+  {
+    "text": "Leave the light on by the window.",
+    "aim": "引用",
+    "important": [
+      "light"
+    ],
+    "paragraph": 1,
+    "kind": "quote",
+    "wav": "03.wav"
+  },
+  {
+    "text": "How long should I wait?",
+    "aim": "問い",
+    "important": [],
+    "paragraph": 2,
+    "kind": "question",
+    "wav": "04.wav"
+  },
+  {
+    "text": "The last bus had already gone.",
+    "aim": "緊張",
+    "important": [],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "05.wav"
+  },
+  {
+    "text": "Then I heard a bicycle bell.",
+    "aim": "転換",
+    "important": [
+      "bell"
+    ],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "06.wav"
+  },
+  {
+    "text": "I ran to the door.",
+    "aim": "急いで",
+    "important": [],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "07.wav"
+  },
+  {
+    "text": "The light stayed on until morning.",
+    "aim": "余韻",
+    "important": [
+      "light"
+    ],
+    "paragraph": 3,
+    "kind": "line",
+    "wav": "08.wav"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "text": "The tide was still low when we reached the beach.",
+    "aim": "静かな導入",
+    "important": [
+      "tide"
+    ],
+    "paragraph": 1,
+    "kind": "line",
+    "wav": "01.wav"
+  },
+  {
+    "text": "A line of small stones ran across the sand.",
+    "aim": "観察",
+    "important": [],
+    "paragraph": 1,
+    "kind": "line",
+    "wav": "02.wav"
+  },
+  {
+    "text": "Who put those stones there?",
+    "aim": "問い",
+    "important": [
+      "stones"
+    ],
+    "paragraph": 1,
+    "kind": "question",
+    "wav": "03.wav"
+  },
+  {
+    "text": "We walked a little farther.",
+    "aim": "転換",
+    "important": [],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "04.wav"
+  },
+  {
+    "text": "Then the line began to move.",
+    "aim": "緊張",
+    "important": [
+      "line"
+    ],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "05.wav"
+  },
+  {
+    "text": "One by one the stones slipped into the water.",
+    "aim": "急いで",
+    "important": [],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "06.wav"
+  },
+  {
+    "text": "They were tiny crabs.",
+    "aim": "発見",
+    "important": [
+      "crabs"
+    ],
+    "paragraph": 2,
+    "kind": "line",
+    "wav": "07.wav"
+  },
+  {
+    "text": "We stood very still and watched them go.",
+    "aim": "余韻",
+    "important": [],
+    "paragraph": 3,
+    "kind": "line",
+    "wav": "08.wav"
+  }
+]

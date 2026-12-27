@@ -1,0 +1,13 @@
+{
+  "total": 50,
+  "before": {
+    "words": 50,
+    "text": "There was a small note on the kitchen table. It was written in blue ink. Leave the light on by the window. How long should I wait? The last bus had already gone. Then I heard a bicycle bell. I ran to the door. The light stayed on until morning.",
+    "diff": []
+  },
+  "after": {
+    "words": 50,
+    "text": "There was a small note on the kitchen table. It was written in blue ink. Leave the light on by the window. How long should I wait? The last bus had already gone. Then I heard a bicycle bell. I ran to the door. The light stayed on until morning.",
+    "diff": []
+  }
+}

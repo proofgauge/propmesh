@@ -1,0 +1,31 @@
+{
+  "rate_hz": 24000,
+  "lines": 8,
+  "target": -16.0,
+  "before": {
+    "input_lufs": -22.252,
+    "lufs": -16.022,
+    "peak_dbtp": -1.35,
+    "gain_db": 6.424,
+    "limiting_db": 5.05
+  },
+  "after": {
+    "input_lufs": -22.262,
+    "lufs": -16.019,
+    "peak_dbtp": -1.35,
+    "gain_db": 6.409,
+    "limiting_db": 4.209
+  },
+  "before_sec": 17.925,
+  "after_sec": 17.219791666666666,
+  "breaths": 2,
+  "equal_pauses_25ms": [
+    3,
+    0
+  ],
+  "equal_speeds_0_005": [
+    7,
+    0
+  ],
+  "cpu_wall_sec": 0.5043
+}

@@ -1,0 +1,9 @@
+line,text,aim,important,kind,paragraph,before_start,before_end,desired,realized,base_rate,base_gap_ms,rule,after_start,after_end,level_db,before_gap_ms,after_gap_ms,breath
+1,Put a glass of cold water on the table.,説明,,line,1,7178,55814,1.021,1.01774,1.021,325,line,4872,52641,0.094,806.21,325,False
+2,Wait a minute.,手順,,line,1,75163,95011,1.006,1.0,1.021,869,line+ask+hold,60441,80289,-1.288,677.62,869,False
+3,Can you see a drop of water on the outside?,問い,drop,question,1,111274,162333,0.965,0.968259,0.965,804,line+question,101145,153914,0.161,711.38,804,False
+4,Did it come through the glass?,問い,glass,question,1,179406,210938,0.95,0.94966,0.965,848,line+paragraph+question+turn,173210,206472,-0.36,710.08,848,False
+5,The answer is in the air.,転換,air,line,2,227980,259427,0.972,0.979714,0.972,359,line,226824,258945,-0.309,753.83,359,False
+6,Water in the air cools down when it touches the cold surface.,説明,,line,2,277519,358711,1.021,1.018212,1.021,470,line+turn,267561,347281,0.485,713.62,470,False
+7,Soon you can see hundreds of little drops.,発見,drops,line,2,375838,425414,0.972,0.97338,0.972,714,line+paragraph,358561,409523,-0.094,725.96,714,False
+8,Try the same thing with a warm glass of water.,結び,,line,3,442837,500874,0.952,0.954472,0.967,390,end,426659,487517,0.304,455.25,390,False
