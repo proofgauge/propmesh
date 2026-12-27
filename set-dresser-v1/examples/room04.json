@@ -1,0 +1,142 @@
+{
+  "room": {
+    "size": [
+      5.31,
+      5.57,
+      3.15
+    ],
+    "door": [
+      1.646,
+      0.98
+    ],
+    "theme": "store"
+  },
+  "row": {
+    "shot": "close",
+    "actors": [
+      {
+        "id": "A",
+        "action": "器を見る",
+        "pose": "stand",
+        "height": 1.65,
+        "look": "front",
+        "hold": {
+          "L": "focus"
+        },
+        "use": "focus"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "focus",
+      "kind": "jar",
+      "size": [
+        0.148,
+        0.148,
+        0.159
+      ],
+      "on": "A.L",
+      "yaw": 0
+    },
+    {
+      "id": "piece0",
+      "kind": "amphora",
+      "size": [
+        0.45,
+        0.45,
+        0.84
+      ],
+      "on": "floor",
+      "yaw": 270
+    },
+    {
+      "id": "piece1",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 0
+    },
+    {
+      "id": "vase1",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece1",
+      "yaw": 0
+    },
+    {
+      "id": "piece2",
+      "kind": "bench",
+      "size": [
+        1.47,
+        0.4,
+        0.43
+      ],
+      "on": "floor",
+      "yaw": 90
+    },
+    {
+      "id": "piece3",
+      "kind": "shelf",
+      "size": [
+        1.35,
+        0.36,
+        1.88
+      ],
+      "on": "floor",
+      "yaw": 180
+    },
+    {
+      "id": "piece4",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 270
+    },
+    {
+      "id": "vase4",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece4",
+      "yaw": 0
+    },
+    {
+      "id": "piece5",
+      "kind": "plinth",
+      "size": [
+        0.49,
+        0.48,
+        0.93
+      ],
+      "on": "floor",
+      "yaw": 0
+    },
+    {
+      "id": "vase5",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece5",
+      "yaw": 0
+    }
+  ]
+}

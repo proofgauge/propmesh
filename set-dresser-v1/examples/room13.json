@@ -1,0 +1,123 @@
+{
+  "room": {
+    "size": [
+      7.29,
+      6.66,
+      3.15
+    ],
+    "door": [
+      2.26,
+      0.98
+    ],
+    "theme": "court"
+  },
+  "row": {
+    "shot": "wide",
+    "actors": [
+      {
+        "id": "A",
+        "action": "話を聞く",
+        "pose": "stand",
+        "height": 1.81,
+        "look": "B",
+        "talk": "B",
+        "hold": {
+          "R": "focus"
+        },
+        "use": "focus"
+      },
+      {
+        "id": "B",
+        "action": "聞く",
+        "pose": "stand",
+        "height": 1.75,
+        "look": "A",
+        "talk": "A"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "focus",
+      "kind": "jar",
+      "size": [
+        0.148,
+        0.148,
+        0.159
+      ],
+      "on": "A.R",
+      "yaw": 0
+    },
+    {
+      "id": "piece0",
+      "kind": "shelf",
+      "size": [
+        1.35,
+        0.36,
+        1.88
+      ],
+      "on": "floor",
+      "yaw": 0
+    },
+    {
+      "id": "piece1",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 90
+    },
+    {
+      "id": "vase1",
+      "kind": "jar",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece1",
+      "yaw": 0
+    },
+    {
+      "id": "piece2",
+      "kind": "plinth",
+      "size": [
+        0.49,
+        0.48,
+        0.93
+      ],
+      "on": "floor",
+      "yaw": 180
+    },
+    {
+      "id": "vase2",
+      "kind": "jar",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece2",
+      "yaw": 0
+    },
+    {
+      "id": "pier",
+      "kind": "pier",
+      "size": [
+        0.55,
+        0.55,
+        3.15
+      ],
+      "on": "floor",
+      "yaw": 0,
+      "at": [
+        0.84,
+        5.8100000000000005,
+        0
+      ]
+    }
+  ]
+}

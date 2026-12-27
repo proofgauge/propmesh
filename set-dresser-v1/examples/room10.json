@@ -1,0 +1,105 @@
+{
+  "room": {
+    "size": [
+      7.48,
+      7.27,
+      3.15
+    ],
+    "door": [
+      2.319,
+      0.98
+    ],
+    "theme": "hall"
+  },
+  "row": {
+    "shot": "wide",
+    "actors": [
+      {
+        "id": "A",
+        "action": "迎える",
+        "pose": "stand",
+        "height": 1.75,
+        "look": "front",
+        "hold": {
+          "L": "focus"
+        },
+        "use": "focus"
+      },
+      {
+        "id": "B",
+        "action": "聞く",
+        "pose": "stand",
+        "height": 1.56,
+        "look": "front"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "focus",
+      "kind": "jug",
+      "size": [
+        0.133,
+        0.134,
+        0.19
+      ],
+      "on": "A.L",
+      "yaw": 0
+    },
+    {
+      "id": "piece0",
+      "kind": "amphora",
+      "size": [
+        0.45,
+        0.45,
+        0.84
+      ],
+      "on": "floor",
+      "yaw": 90
+    },
+    {
+      "id": "piece1",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 180
+    },
+    {
+      "id": "vase1",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece1",
+      "yaw": 0
+    },
+    {
+      "id": "piece2",
+      "kind": "bench",
+      "size": [
+        1.47,
+        0.4,
+        0.43
+      ],
+      "on": "floor",
+      "yaw": 270
+    },
+    {
+      "id": "piece3",
+      "kind": "shelf",
+      "size": [
+        1.35,
+        0.36,
+        1.88
+      ],
+      "on": "floor",
+      "yaw": 0
+    }
+  ]
+}

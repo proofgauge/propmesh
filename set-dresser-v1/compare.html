@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二つの構図を比べる</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4ec;color:#213b3f;font:18px/1.65 system-ui,sans-serif}
+main{padding:3vw}header,nav{display:flex;align-items:center;gap:1em;flex-wrap:wrap}
+h1{font-size:1.45em}header{justify-content:space-between;border-bottom:2px solid}
+section{display:grid;grid-template-columns:1fr 1fr;gap:1.5vw;margin:2em 0}
+button{border:2px solid #a1acaa;padding:.55em 1em;font:inherit;color:inherit;background:white;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button[aria-pressed=true]{border-color:#9c452a;background:#9c452a;color:white}
+section button{padding:.45em;min-width:0}
+img{width:100%;height:auto;display:block;aspect-ratio:16/9}small{display:block;margin-top:1em}
+output{display:block;font:bold 1.25em monospace;margin-top:2em;overflow-wrap:anywhere;user-select:all}
+@media(max-width:730px){section{grid-template-columns:1fr}body{font-size:15px}main{padding:1em}}
+</style>
+<main>
+<header><h1>二つの構図を比べる</h1><b id="progress"></b></header>
+<p>人物のしぐさと周りの様子が自然に伝わるのは、どちらですか。左右から一つ選んでください。</p>
+<section><button id="A"><img alt="左の構図">A</button><button id="B"><img alt="右の構図">B</button></section>
+<nav><button id="prev">一つ戻る</button><button id="next">次へ</button><span id="count" aria-live="polite"></span></nav>
+<output id="answers"></output>
+<small>20問すべてを選ぶと、回答が20文字で表示されます。回答はこのページを開いている間だけ残ります。送信はしません。</small>
+</main>
+<script>
+"use strict";
+const answers=Array(20).fill(""), get=id=>document.getElementById(id);
+let i=0;
+function show(){
+ const n=String(i+1).padStart(2,"0");
+ get("progress").textContent=n+" / 20";
+ for(const side of ["A","B"]){
+  const button=get(side);
+  button.firstElementChild.src=n+side+".jpg";
+  button.setAttribute("aria-pressed",answers[i]===side);
+ }
+ get("count").textContent=answers.filter(Boolean).length+"問を選択";
+ get("prev").disabled=i===0;
+ get("next").disabled=!answers[i]||i===19;
+ get("answers").textContent=answers.every(Boolean)?answers.join(""):"";
+}
+for(const side of ["A","B"])get(side).onclick=()=>{answers[i]=side;show()};
+get("prev").onclick=()=>{if(i>0)i--;show()};
+get("next").onclick=()=>{if(i<19&&answers[i])i++;show()};
+show();
+</script></html>

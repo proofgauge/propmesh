@@ -1,0 +1,129 @@
+{
+  "room": {
+    "size": [
+      6.97,
+      6.84,
+      3.4299999999999997
+    ],
+    "door": [
+      3.415,
+      1.07
+    ],
+    "theme": "court"
+  },
+  "row": {
+    "shot": "wide",
+    "actors": [
+      {
+        "id": "A",
+        "action": "器を渡す",
+        "pose": "stand",
+        "height": 1.56,
+        "look": "B",
+        "talk": "B",
+        "hold": {
+          "L": "focus"
+        },
+        "use": "focus"
+      },
+      {
+        "id": "B",
+        "action": "聞く",
+        "pose": "stand",
+        "height": 1.65,
+        "look": "A",
+        "talk": "A"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "focus",
+      "kind": "bowl",
+      "size": [
+        0.183,
+        0.183,
+        0.089
+      ],
+      "on": "A.L",
+      "yaw": 0
+    },
+    {
+      "id": "piece0",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 90
+    },
+    {
+      "id": "vase0",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece0",
+      "yaw": 0
+    },
+    {
+      "id": "piece1",
+      "kind": "plinth",
+      "size": [
+        0.49,
+        0.48,
+        0.93
+      ],
+      "on": "floor",
+      "yaw": 180
+    },
+    {
+      "id": "vase1",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece1",
+      "yaw": 0
+    },
+    {
+      "id": "piece2",
+      "kind": "amphora",
+      "size": [
+        0.45,
+        0.45,
+        0.84
+      ],
+      "on": "floor",
+      "yaw": 270
+    },
+    {
+      "id": "piece3",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 0
+    },
+    {
+      "id": "vase3",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece3",
+      "yaw": 0
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "room": {
+    "size": [
+      5.2,
+      5.1,
+      3.15
+    ],
+    "door": [
+      1.612,
+      0.55
+    ],
+    "theme": "study"
+  },
+  "row": {
+    "shot": "medium",
+    "actors": [
+      {
+        "id": "A",
+        "action": "読む",
+        "pose": "sit",
+        "height": 1.71,
+        "look": "focus",
+        "desk": "A_desk",
+        "use": "focus"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "A_desk",
+      "kind": "desk",
+      "size": [
+        1.06,
+        0.63,
+        0.745
+      ],
+      "on": "floor",
+      "yaw": 0
+    },
+    {
+      "id": "tray0",
+      "kind": "plate",
+      "size": [
+        0.268,
+        0.23,
+        0.032
+      ],
+      "on": "A_desk",
+      "yaw": 0,
+      "offset": [
+        -0.29,
+        0.145
+      ]
+    },
+    {
+      "id": "urn0",
+      "kind": "jug",
+      "size": [
+        0.143,
+        0.147,
+        0.211
+      ],
+      "on": "A_desk",
+      "yaw": 0,
+      "offset": [
+        0.346,
+        0.105
+      ]
+    },
+    {
+      "id": "focus",
+      "kind": "book",
+      "size": [
+        0.274,
+        0.196,
+        0.052
+      ],
+      "on": "A_desk",
+      "yaw": 0
+    },
+    {
+      "id": "piece0",
+      "kind": "shelf",
+      "size": [
+        1.35,
+        0.36,
+        1.88
+      ],
+      "on": "floor",
+      "yaw": 0
+    },
+    {
+      "id": "piece1",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 90
+    },
+    {
+      "id": "vase1",
+      "kind": "jar",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece1",
+      "yaw": 0
+    },
+    {
+      "id": "piece2",
+      "kind": "plinth",
+      "size": [
+        0.49,
+        0.48,
+        0.93
+      ],
+      "on": "floor",
+      "yaw": 180
+    },
+    {
+      "id": "vase2",
+      "kind": "jar",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece2",
+      "yaw": 0
+    },
+    {
+      "id": "pier",
+      "kind": "pier",
+      "size": [
+        0.55,
+        0.55,
+        3.15
+      ],
+      "on": "floor",
+      "yaw": 0,
+      "at": [
+        0.84,
+        4.25,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+[
+  {
+    "case": "conflict01",
+    "seconds": 0.05318,
+    "seed": 1,
+    "issues": [
+      {
+        "rule": "clearance",
+        "reason": "入口の幅が不足",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "case": "conflict02",
+    "seconds": 0.05426,
+    "seed": 2,
+    "issues": [
+      {
+        "rule": "collision",
+        "reason": "床置きの合計面積が部屋より大きい",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "case": "conflict03",
+    "seconds": 0.09052,
+    "seed": 3,
+    "issues": [
+      {
+        "rule": "clearance",
+        "reason": "入口から到達できない A",
+        "count": 64
+      }
+    ]
+  },
+  {
+    "case": "conflict04",
+    "seconds": 0.05258,
+    "seed": 4,
+    "issues": [
+      {
+        "rule": "support",
+        "reason": "focus が台より大きい",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "case": "conflict05",
+    "seconds": 0.06775,
+    "seed": 5,
+    "issues": [
+      {
+        "rule": "reach",
+        "reason": "focus の上面に届かない",
+        "count": 64
+      }
+    ]
+  },
+  {
+    "case": "room01",
+    "seconds": 0.10425,
+    "seed": 1,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 47,
+    "score": [
+      1.5490235,
+      1.490931,
+      1.4806941
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 430
+  },
+  {
+    "case": "room02",
+    "seconds": 0.20245,
+    "seed": 2,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 160,
+    "score": [
+      0.5675117,
+      0.5629991,
+      0.5572792
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 168
+  },
+  {
+    "case": "room03",
+    "seconds": 0.21907,
+    "seed": 3,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 158,
+    "score": [
+      1.5729665,
+      1.4913096,
+      1.4661385
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 410
+  },
+  {
+    "case": "room04",
+    "seconds": 0.12607,
+    "seed": 4,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 55,
+    "score": [
+      1.975802,
+      1.9232373,
+      1.9141357
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 1028
+  },
+  {
+    "case": "room05",
+    "seconds": 0.20625,
+    "seed": 5,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 129,
+    "score": [
+      1.565451,
+      1.3939548,
+      1.3668813
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 168
+  },
+  {
+    "case": "room06",
+    "seconds": 0.12674,
+    "seed": 6,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 167,
+    "score": [
+      0.701995,
+      0.6053808,
+      0.5994224
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 447
+  },
+  {
+    "case": "room07",
+    "seconds": 0.3044,
+    "seed": 7,
+    "plans": 3,
+    "visible_points": 93,
+    "clear_segments": 264,
+    "score": [
+      1.0928634,
+      1.0876464,
+      1.0692601
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 177
+  },
+  {
+    "case": "room08",
+    "seconds": 0.15558,
+    "seed": 8,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 73,
+    "score": [
+      2.1127516,
+      2.0772075,
+      2.0694095
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 386
+  },
+  {
+    "case": "room09",
+    "seconds": 0.14165,
+    "seed": 9,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 81,
+    "score": [
+      1.8013675,
+      1.7224113,
+      1.6988374
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 1192
+  },
+  {
+    "case": "room10",
+    "seconds": 0.28082,
+    "seed": 10,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 171,
+    "score": [
+      2.0684607,
+      1.884501,
+      1.8536995
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 165
+  },
+  {
+    "case": "room11",
+    "seconds": 0.29836,
+    "seed": 11,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 140,
+    "score": [
+      1.5362945,
+      1.511256,
+      1.4438629
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 454
+  },
+  {
+    "case": "room12",
+    "seconds": 0.1986,
+    "seed": 12,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 98,
+    "score": [
+      2.125641,
+      2.0971778,
+      2.0864744
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 402
+  },
+  {
+    "case": "room13",
+    "seconds": 0.16191,
+    "seed": 13,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 217,
+    "score": [
+      0.6689593,
+      0.5554435,
+      0.3653503
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 173
+  },
+  {
+    "case": "room14",
+    "seconds": 0.14456,
+    "seed": 14,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 80,
+    "score": [
+      1.8120552,
+      1.7244316,
+      1.6345218
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 1140
+  },
+  {
+    "case": "room15",
+    "seconds": 0.23279,
+    "seed": 15,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 216,
+    "score": [
+      0.7148358,
+      0.6477517,
+      0.6161728
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 183
+  },
+  {
+    "case": "room16",
+    "seconds": 0.12463,
+    "seed": 16,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 83,
+    "score": [
+      2.0532957,
+      2.0262996,
+      1.9405824
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 393
+  },
+  {
+    "case": "room17",
+    "seconds": 0.16505,
+    "seed": 17,
+    "plans": 3,
+    "visible_points": 93,
+    "clear_segments": 274,
+    "score": [
+      1.5912484,
+      1.5787849,
+      1.570369
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 157
+  },
+  {
+    "case": "room18",
+    "seconds": 0.18728,
+    "seed": 18,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 100,
+    "score": [
+      1.5458289,
+      1.4631412,
+      1.4594776
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 391
+  },
+  {
+    "case": "room19",
+    "seconds": 0.18465,
+    "seed": 19,
+    "plans": 3,
+    "visible_points": 51,
+    "clear_segments": 80,
+    "score": [
+      1.808723,
+      1.7095316,
+      1.6044112
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 952
+  },
+  {
+    "case": "room20",
+    "seconds": 0.19543,
+    "seed": 20,
+    "plans": 3,
+    "visible_points": 72,
+    "clear_segments": 191,
+    "score": [
+      0.6948549,
+      0.6641879,
+      0.6607757
+    ],
+    "lost_px": [
+      0,
+      0,
+      0
+    ],
+    "smallest_mask_px": 194
+  }
+]

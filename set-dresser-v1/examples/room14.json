@@ -1,0 +1,159 @@
+{
+  "room": {
+    "size": [
+      6.51,
+      6.37,
+      3.4299999999999997
+    ],
+    "door": [
+      3.19,
+      1.07
+    ],
+    "theme": "study"
+  },
+  "row": {
+    "shot": "close",
+    "actors": [
+      {
+        "id": "A",
+        "action": "包みを調べる",
+        "pose": "sit",
+        "height": 1.65,
+        "look": "focus",
+        "desk": "A_desk",
+        "use": "focus"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "A_desk",
+      "kind": "desk",
+      "size": [
+        1.1300000000000001,
+        0.63,
+        0.745
+      ],
+      "on": "floor",
+      "yaw": 0
+    },
+    {
+      "id": "tray0",
+      "kind": "plate",
+      "size": [
+        0.268,
+        0.23,
+        0.032
+      ],
+      "on": "A_desk",
+      "yaw": 0,
+      "offset": [
+        -0.29,
+        0.145
+      ]
+    },
+    {
+      "id": "urn0",
+      "kind": "jug",
+      "size": [
+        0.143,
+        0.147,
+        0.211
+      ],
+      "on": "A_desk",
+      "yaw": 0,
+      "offset": [
+        0.346,
+        0.105
+      ]
+    },
+    {
+      "id": "focus",
+      "kind": "box",
+      "size": [
+        0.187,
+        0.149,
+        0.085
+      ],
+      "on": "A_desk",
+      "yaw": 0
+    },
+    {
+      "id": "piece0",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 90
+    },
+    {
+      "id": "vase0",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece0",
+      "yaw": 0
+    },
+    {
+      "id": "piece1",
+      "kind": "plinth",
+      "size": [
+        0.49,
+        0.48,
+        0.93
+      ],
+      "on": "floor",
+      "yaw": 180
+    },
+    {
+      "id": "vase1",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece1",
+      "yaw": 0
+    },
+    {
+      "id": "piece2",
+      "kind": "amphora",
+      "size": [
+        0.45,
+        0.45,
+        0.84
+      ],
+      "on": "floor",
+      "yaw": 270
+    },
+    {
+      "id": "piece3",
+      "kind": "chest",
+      "size": [
+        1.01,
+        0.54,
+        0.63
+      ],
+      "on": "floor",
+      "yaw": 0
+    },
+    {
+      "id": "vase3",
+      "kind": "jug",
+      "size": [
+        0.226,
+        0.226,
+        0.32
+      ],
+      "on": "piece3",
+      "yaw": 0
+    }
+  ]
+}
