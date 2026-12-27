@@ -1,0 +1,66 @@
+{
+  "tri_before": 9838880,
+  "tri_after": 2775887,
+  "objects_before": 732,
+  "objects_after": 312,
+  "meshes_before": 59,
+  "distinct_source_shapes": 23,
+  "meshes_after": 41,
+  "removed_offscreen": 5730320,
+  "backfaces": 400927,
+  "lod": 931746,
+  "instances": 271,
+  "objects_by_status": {
+    "outside": 420,
+    "shadow": 64,
+    "visible": 248
+  },
+  "original_bytes": 14060208,
+  "final_bytes": 13305612,
+  "resized_images": 0,
+  "material_flags": {
+    "transparent": {
+      "triangles": 0,
+      "objects": 0,
+      "advice": "遠景で抜きの重なりを減らし、葉の輪郭は小さな面で作る。透過と影は再比較する。"
+    },
+    "hair": {
+      "triangles": 0,
+      "objects": 0,
+      "advice": "遠い房は束で表し、輪郭の細い毛は寄りの絵だけに残す。"
+    },
+    "nap": {
+      "triangles": 0,
+      "objects": 0,
+      "advice": "遠い布の毛羽を粗さと法線に置き換え、縁の逆光を確認する。"
+    },
+    "two_sided": {
+      "triangles": 0,
+      "objects": 0,
+      "advice": "閉じた面で表裏が正しい場合だけ片面に切り替える。薄い葉や帆は両面を保つ。"
+    }
+  },
+  "read_s": 0.17032498799926543,
+  "classify_s": 0.39722654999968654,
+  "reduce_s": 0.9073774720000074,
+  "tex_s": 0.0021838789998582797,
+  "save_verify_s": 0.09633499899973685,
+  "seconds": 3.105392239998764,
+  "bake_s": 1.5319027389996336,
+  "shadow_bytes": 7232994,
+  "total_s": 3.1506218270005775,
+  "map_read_s": 0.09433739400083141,
+  "before_total": 1.051075788500384,
+  "before_shadow": 0.4923657645,
+  "before_camera": 0.5380320884999998,
+  "after_total": 0.7064655525000489,
+  "after_shadow": 0.2764963095,
+  "after_camera": 0.3859521145,
+  "baked_total": 0.37132510950050346,
+  "baked_shadow": 0.0,
+  "baked_camera": 0.3510494105000002,
+  "saving": 0.6467189963244332,
+  "plain_saving": 0.32786430795062427,
+  "both_warm_saving": 0.2826596726302876,
+  "including_setup": 0.6145598895103335
+}
