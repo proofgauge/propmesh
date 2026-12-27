@@ -1,0 +1,5 @@
+numpy==2.3.5
+Pillow==13.0.0
+av==16.0.1
+vosk==0.3.45
+playwright==1.62.0

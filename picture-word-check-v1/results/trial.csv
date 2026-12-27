@@ -1,0 +1,6 @@
+video,seconds,frames,scan_s,match,different,unreadable,review
+clean1,48.0,1152,1.171,12,0,0,0
+clean2,40.0,960,1.028,10,0,0,0
+clean3,32.0,768,6.045,8,0,0,0
+faults,160.0,3840,9.955,0,38,2,0
+letters,24.0,576,0.624,0,0,0,6
