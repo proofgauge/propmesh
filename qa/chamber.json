@@ -1,0 +1,18 @@
+{
+  "frames": 96,
+  "mean_post_s": 7.249264604864436,
+  "max_mean_delta": 0.15235519409179688,
+  "peaks": [],
+  "flashes": [],
+  "uncovered": 1045350,
+  "stale": 0,
+  "unmasked_change_including_walker": 4.334529399871826,
+  "wall_pixels": 2781,
+  "wall_mean_std": 0.0707303136587143,
+  "wall_pixel_std_mean": 0.13759608566761017,
+  "wall_pixel_std_p95": 0.39533731341362,
+  "upper_pixels": 276480,
+  "upper_mean_std": 0.016130998730659485,
+  "upper_pixel_std_mean": 0.0720619484782219,
+  "upper_pixel_std_p95": 0.34808439016342163
+}
