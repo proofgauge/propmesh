@@ -1,0 +1,72 @@
+<!doctype html><html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>耳で選ぶ ｜ 10の音</title>
+<style>
+*{box-sizing:border-box}body{background:#f0ede3;color:#163441;margin:0;font:16px/1.7 system-ui,sans-serif}
+main{margin:4vh auto;max-width:700px;padding:0 20px}h1{font:600 2rem serif;letter-spacing:.08em;margin:0 0 12px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #aec0be;margin-bottom:20px;color:#15655d;font-size:.9rem;font-weight:bold}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid #90aaa9;background:#fffdf7;border-radius:7px;padding:9px 12px;text-align:left}
+button:hover,button:focus-visible{outline:2px solid #276f74;background:#d8ebe6}
+#play,#again{background:#134e51;color:white;font-weight:600;padding:12px 24px}
+#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:7px}
+#status{min-height:1.8em;font-size:.92rem}td,th{padding:6px;text-align:left;border-bottom:1px solid #b4cac5}
+table{border-collapse:collapse;width:100%;margin:1rem 0}progress{width:100%;height:7px;accent-color:#176861}
+</style><main>
+<header><p>10 の音　/　聞き分け</p><span id="step"></span></header>
+<section id="trial">
+<h1>何が聞こえますか</h1>
+<progress value="0" max="10" id="meter"></progress>
+<p>最初は小さな音で。何回でも聞き直せます。いちばん近い答えを選ぶと次へ進みます。</p>
+<button id="play">▶　聞く</button>
+<p role="status" id="status"></p><div id="choices"></div>
+</section>
+<section id="result" hidden><h1 id="score"></h1><p>聞いた音と答え</p>
+<table><thead><tr><th>問</th><th>選んだ音</th><th>正解</th></tr></thead><tbody></tbody></table>
+<button id="again">もう一度</button></section></main>
+<script>
+const get=x=>document.querySelector(x);
+const labels=['ひづめ','水くみ','犬','4人','12人','40人','150人','屋根の雨','地面の雨','水たまりの雨','木づち','戸','石うす','子どもの声','分からない'];
+const items=[[2,.34,3.73],[2,7.98,11.17],[2,15,18.38],[4,.59,6.96],[4,8,14.48],[4,15.51,21.92],[4,23,29.49],[6,.49,8.6],[6,10.57,18.92],[6,20.69,29.14]];
+const order=items.map((q,i)=>i), replies=[];
+for(let i=9;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+const embedded=/* AUDIO */{},buffers={};
+let player=null,ctx=null,ticket=0;
+function stop(){
+ ticket++;
+ if(player){player.onended=null;player.stop();player.disconnect();player=null}
+}
+get('#play').onclick=async()=>{
+ stop();const key=ticket,[f,t,end]=items[order[replies.length]];
+ try{
+   ctx=ctx||new AudioContext();
+   await ctx.resume();
+   if(!buffers[f]){
+     const bytes=embedded[f]?Uint8Array.from(atob(embedded[f]),c=>c.charCodeAt(0)).buffer:await (await fetch('0'+f+'.mp3')).arrayBuffer();
+     buffers[f]=await ctx.decodeAudioData(bytes);
+   }
+   if(key!==ticket)return;
+   let p=player=ctx.createBufferSource(),g=ctx.createGain();
+   p.buffer=buffers[f];p.connect(g);g.connect(ctx.destination);
+   const now=ctx.currentTime+.03;
+   g.gain.setValueAtTime(0,now).linearRampToValueAtTime(1,now+.036)
+      .setValueAtTime(1,now+end-t-.061).linearRampToValueAtTime(0,now+end-t);
+   p.onended=()=>{g.disconnect();if(key===ticket){player=null;get('#status').textContent='もう一度聞くか、答えを選んでください。'}};
+   p.start(now,t,end-t);
+   get('#status').textContent='再生中';get('#choices').inert=false;
+ }catch(e){if(key===ticket)get('#status').textContent='展開したフォルダの index.html を開いてください。'}
+};
+function advance(){
+ stop();get('#status').textContent='';get('#meter').value=replies.length;
+ if(replies.length<10){
+ get('#choices').inert=true;get('#step').textContent=(replies.length+1)+' / 10';
+ get('#play').focus({preventScroll:true});return;}
+ get('#step').textContent='10 / 10';get('#trial').hidden=true;get('#result').hidden=false;
+ let n=0;replies.forEach((r,i)=>{
+ const correct=order[i]===r;if(correct)n++;
+ let row=get('tbody').insertRow();for(let s of [String(i+1),labels[r],(correct?'○　':'×　')+labels[order[i]]])row.insertCell().textContent=s
+ });
+ get('#score').textContent=n+' / 10 正解';
+}
+labels.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{replies.push(i);advance()};get('#choices').appendChild(b)});
+get('#again').onclick=()=>location.reload();document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});advance();
+</script></html>

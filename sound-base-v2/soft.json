@@ -1,0 +1,14 @@
+{
+  "seconds": 20,
+  "room": null,
+  "seed": 41,
+  "people": {
+    "count": 40,
+    "changes": [
+      {"at": 5, "state": "quiet", "fade": 1.25},
+      {"at": 10, "state": "rise", "fade": 2},
+      {"at": 16, "state": "talk"}
+    ]
+  },
+  "target_lufs": -26
+}
