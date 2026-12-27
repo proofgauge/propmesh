@@ -1,0 +1,16 @@
+{
+ "minute": {
+  "frames": 720,
+  "seconds": 60,
+  "cues": 10,
+  "max_audio_lag_samples": 0,
+  "fps": 12
+ },
+ "long": {
+  "frames": 3600,
+  "seconds": 900,
+  "cues": 200,
+  "max_audio_lag_samples": 0,
+  "fps": 4
+ }
+}
