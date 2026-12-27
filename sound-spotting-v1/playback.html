@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>動きと効果音　接触の時刻を聴く</title>
+<style>
+:root{color-scheme:dark;--line:#464842;--warm:#f4bd76;--jade:#91caba}
+*{box-sizing:border-box}
+body{background:#141917;color:#ebe8df;max-width:1450px;margin:auto;padding:25px clamp(12px,3vw,48px);font:15px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid var(--line)}
+h1{font:500 clamp(23px,3vw,40px) serif;letter-spacing:.064em;margin:5px 0}
+small{color:var(--warm);font-size:11px;font-weight:bold;letter-spacing:.19em}
+a{color:var(--jade);text-underline-offset:4px}
+button{border:1px solid var(--line);border-radius:4px;color:inherit;background:#202621;font:inherit;cursor:pointer;padding:8px 14px}
+button[aria-pressed=true]{background:#ead8ba;color:#181a16;border-color:#ead8ba}
+button:hover{border-color:var(--warm)}
+nav{margin:18px 0;justify-content:flex-start}
+article{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(300px,1fr);gap:24px}
+video{aspect-ratio:16/9;width:100%;display:block;background:#070907}
+h2{margin:0;font-size:18px;letter-spacing:.09em}
+p{color:#c3c6bd;margin:8px 0 15px}
+#strip{margin-top:14px;position:relative;background:#222821;overflow:hidden}
+canvas{display:block;width:100%;height:88px}
+input{width:100%;position:absolute;inset:0;margin:0;opacity:0;cursor:ew-resize;height:100%}
+#strip:focus-within{outline:2px solid var(--warm)}
+#cursor{position:absolute;top:0;bottom:0;left:0;border-right:2px solid white}
+#ticks{display:flex;justify-content:space-between;color:#bfc3b8;font-size:12px;margin:3px 0 13px}
+#events{display:grid;gap:5px;max-height:490px;overflow:auto}
+#events button{display:grid;grid-template-columns:60px 1fr auto;gap:6px;align-items:center;padding:8px 10px;text-align:left}
+#events [data-current=yes]{border-color:var(--warm);color:var(--warm);background:#332e24}
+#events [data-muted=yes]{color:#acaea6}
+#events span:last-child{font-size:13px}
+#clock{font:18px monospace;color:var(--warm)}
+aside .row{border-top:1px solid var(--line);padding-top:13px;margin-top:15px}
+aside em{font-style:normal;color:var(--jade)}
+footer{margin-top:20px;padding-top:15px;border-top:1px solid var(--line)}
+@media(max-width:830px){article{grid-template-columns:auto}body{padding-top:12px}button{padding:6px 10px}nav{margin:13px 0}#events{max-height:none}}
+</style>
+<header><div><small>FOLEY STUDIES　/　24 FPS</small><h1>動きと効果音</h1></div><div class="row"><a href="checks/thirty.csv">30動作の検査</a>　<a href="弱い所.md">弱い所</a></div></header>
+<nav id="tabs" aria-label="場面"></nav>
+<article>
+<main>
+<video id="film" controls playsinline preload="auto"></video>
+<div id="strip"><canvas id="wave" width="1600" height="176"></canvas><div id="cursor"></div><input type="range" min="0" max="7" step=".001" value="0" id="seek" aria-label="秒数"></div>
+<div id="ticks"></div>
+<div class="row"><output id="clock"></output><div class="row"><button id="back">−1 コマ</button><button id="next">＋1 コマ</button><button id="slow" aria-pressed="false">半速</button></div></div>
+<p>波形の上をドラッグして移動できます。金色の線は主音、細い白線は脇の音、緑の帯は声の区間です。</p>
+</main>
+<aside>
+<h2 id="heading"></h2>
+<p id="desc"></p>
+<div id="events"></div>
+<div class="row"><span id="room"></span><a id="csv">CSV</a><a id="json">JSON</a><a id="mp4">MP4</a></div>
+<p>行を押すとその音の直前から再生します。右の値は声に合わせた減衰量です。省いた音も時刻を残しました。</p>
+</aside></article>
+<footer><div class="row"><a href="README.md">使い方</a><a href="直し方.md">直し方</a><a href="SOURCES.md">出どころ</a><a href="LICENSE">LICENSE</a></div><small>48 kHz　/　STEREO</small></footer>
+<script>
+const scenes=__DATA__, $=id=>document.getElementById(id),film=$('film'),canvas=$('wave'),ctx=canvas.getContext("2d")
+let current=0,half=false
+function chart(s){
+ const w=canvas.width,h=canvas.height
+ ctx.clearRect(0,0,w,h)
+ for(const [a,b] of s.voice){ctx.fillStyle='#365444';ctx.fillRect(w*a/7,0,w*(b-a)/7,h)}
+ ctx.fillStyle='#96a498'
+ s.wave.forEach((v,i)=>ctx.fillRect(i*2,(1-v)*h/2,1.8,Math.max(2,h*v)))
+ for(const e of s.rows){
+  if(e.status!=='play')continue
+  ctx.fillStyle=e.focus?'#f4bd76':'#eee9d995'
+  ctx.fillRect(w*e.time_s/7,0,e.focus?4:2,h)
+ }
+}
+function update(){
+ let t=film.currentTime||0
+ $('seek').value=t
+ $('clock').textContent=t.toFixed(3)+' s　/　'+String(Math.min(167,Math.floor(t*24+.0001))).padStart(3,'0')+' f'
+ $('cursor').style.left=(t*100/7)+'%'
+ Array.from($('events').children).forEach((row,j)=>{
+  const e=scenes[current].rows[j]
+  row.dataset.current=t>=e.time_s&&t<e.time_s+Math.min(e.duration_s,.6)?'yes':'no'
+ })
+}
+function choose(i){
+ current=i
+ let s=scenes[i]
+ film.pause()
+ film.src=$('mp4').href=s.file+'.mp4'
+ film.playbackRate=half ? .5 : 1
+ $('heading').textContent=s.title
+ $('desc').textContent=s.note
+ $('events').replaceChildren()
+ $('room').textContent='残響時間　'+s.rt.toFixed(2)+' 秒'
+ $('csv').href='sheets/'+s.file+'/cues.csv'
+ $('json').href='sheets/'+s.file+'/cues.json'
+ s.rows.forEach(e=>{
+  let btn=document.createElement('button')
+  let mute=e.status!=='play'
+  btn.dataset.muted=mute?'yes':'no'
+  for(let value of [e.time_s.toFixed(3),e.ja+(e.focus?'　主音':''),mute?'省略':e.duck_db?e.duck_db.toFixed(1)+' dB':'']){
+   let cell=document.createElement("span");cell.textContent=value;btn.append(cell)
+  }
+  btn.title=e.sound
+  btn.onclick=()=>{film.currentTime=Math.max(0,e.time_s-.28);film.play()}
+  $('events').append(btn)
+ })
+ Array.from($('tabs').children).forEach((btn,j)=>btn.setAttribute("aria-pressed",j===i))
+ chart(s);update()
+}
+scenes.forEach((s,i)=>{
+ let tab=document.createElement('button')
+ tab.textContent='0'+(i+1)+'　'+s.room
+ tab.onclick=()=>choose(i)
+ $('tabs').append(tab)
+})
+for(let j=0;j<8;j++){let t=document.createElement('span');t.textContent=j+' s';$('ticks').append(t)}
+$('seek').oninput=e=>{film.currentTime=Number(e.target.value);update()}
+function step(n){film.pause();film.currentTime=Math.min(167,Math.max(0,Math.floor(film.currentTime*24+.0001)+n))/24;update()}
+$('next').onclick=()=>step(1)
+$('back').onclick=()=>step(-1)
+$('slow').onclick=()=>{half=!half;film.playbackRate=half ? .5 : 1;$('slow').setAttribute('aria-pressed',half)}
+film.ontimeupdate=update
+film.onloadedmetadata=()=>{film.playbackRate=half ? .5 : 1;update()}
+function follow(){if(!film.paused){update();requestAnimationFrame(follow)}}
+film.onplay=follow
+choose(0)
+</script>
+</html>

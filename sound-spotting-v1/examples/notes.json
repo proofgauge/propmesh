@@ -1,0 +1,9 @@
+{
+  "scene":"bench",
+  "fps":24,
+  "frames":168,
+  "room":{"preset":"earth","size_m":[3.3,4.1,2.6],"walls":["earth","wood","earth","earth"]},
+  "camera":{"eye":[0,1.5,2.6],"look":[0,0.8,0]},
+  "voice":[[1.5,2.55,-23.5]],
+  "footsteps":false
+}

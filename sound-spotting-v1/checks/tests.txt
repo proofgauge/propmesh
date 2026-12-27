@@ -1,0 +1,23 @@
+test_camera_pan_distance (test_spot.Tests.test_camera_pan_distance) ... ok
+test_event_boundary (test_spot.Tests.test_event_boundary) ... ok
+test_inputs_not_modified (test_spot.Tests.test_inputs_not_modified) ... ok
+test_invalid_inputs (test_spot.Tests.test_invalid_inputs) ... ok
+test_jitter_hysteresis (test_spot.Tests.test_jitter_hysteresis) ... ok
+test_level_bounds (test_spot.Tests.test_level_bounds) ... ok
+test_no_answer_in_tracks (test_spot.Tests.test_no_answer_in_tracks) ... ok
+test_no_file_fallback (test_spot.Tests.test_no_file_fallback) ... ok
+test_piecewise (test_spot.Tests.test_piecewise) ... ok
+test_quiet_repeats (test_spot.Tests.test_quiet_repeats) ... ok
+test_rebound_across_frames (test_spot.Tests.test_rebound_across_frames) ... ok
+test_room_absorption_and_size (test_spot.Tests.test_room_absorption_and_size) ... ok
+test_step_opt_in_and_missing (test_spot.Tests.test_step_opt_in_and_missing) ... ok
+test_swept_pair_with_hit (test_spot.Tests.test_swept_pair_with_hit) ... ok
+test_swept_pair_without_hit (test_spot.Tests.test_swept_pair_without_hit) ... ok
+test_thirty (test_spot.Tests.test_thirty) ... ok
+test_time_seconds (test_spot.Tests.test_time_seconds) ... ok
+test_voice_file_and_numeric_ducking (test_spot.Tests.test_voice_file_and_numeric_ducking) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.447s
+
+OK
