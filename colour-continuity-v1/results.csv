@@ -1,0 +1,15 @@
+test,value
+cpu_wall_s,8.6229
+shots,190
+changed_found,40
+correct_kept,30
+before_dE76,4.381936575
+after_dE76,0.478121025
+lut_points,19800
+lut_max_error,4.969600286841569e-10
+clip_frames,120
+constant_patch_range,0.0
+clip_peak_code_error,0.49999237060546875
+unmarked_found,40
+unmarked_false,0
+unmarked_dE76,0.8464774500000001
