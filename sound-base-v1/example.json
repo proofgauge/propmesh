@@ -1,0 +1,49 @@
+{
+  "seconds": 8,
+  "fps": 24,
+  "seed": 719,
+  "bed": {
+    "kind": "rain",
+    "wind": 3,
+    "rain": 37,
+    "gain_db": -11
+  },
+  "room": {
+    "size": [
+      4.7,
+      5.1,
+      2.8
+    ],
+    "walls": "lime",
+    "floor": "wood",
+    "ceiling": "cloth"
+  },
+  "cues": [
+    {
+      "kind": "door",
+      "frame": 15,
+      "stop_frame": 43,
+      "mass": 31,
+      "pan": -0.37
+    },
+    {
+      "kind": "cloth",
+      "frame": 68,
+      "speed": 0.87,
+      "pan": 0.12
+    },
+    {
+      "kind": "cup",
+      "frame": 119,
+      "mass": 0.33,
+      "pan": 0.41
+    },
+    {
+      "kind": "pen",
+      "frame": 144,
+      "speed": 0.98
+    }
+  ],
+  "duck_db": 14,
+  "target_lufs": -23
+}
