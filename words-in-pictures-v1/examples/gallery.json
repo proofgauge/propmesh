@@ -1,0 +1,18 @@
+{
+ "1a":{"kind":"quote","bg":"sky","reader":"left","reference":"GENESIS 1:3","lines":["“Let there be light,”","and there was light."],"times":[0,2.375,4.25],"keep":"light"},
+ "1b":{"kind":"quote","bg":"paper","reader":"right","reference":"PSALM 23:1","lines":["I shall","not want."],"times":[0,1.875,3.625]},
+ "2a":{"kind":"parallel","bg":"earth","caption":"GENESIS 1:3","lang":"el","source":["γενηθήτω","φῶς"],"target":["Let there be","light"]},
+ "2b":{"kind":"parallel","bg":"wall","caption":"GENESIS 1:3","lang":"he","source":["יְהִי","אוֹר"],"target":["Let there be","light"]},
+ "3a":{"kind":"timeline","bg":"paper","range":[1450,1550],"events":[[1455,"BIBLE"],[1516,"GREEK NT"],[1534,"BIBLE"]],"caption":"PRINTED EDITIONS"},
+ "3b":{"kind":"timeline","bg":"sky","range":[500,1500],"events":[[537,"DOME"],[1054,"SCHISM"],[1455,"PRINT"]],"caption":"A MILLENNIUM"},
+ "4a":{"kind":"tree","bg":"paper","caption":"THREE GENERATIONS","nodes":["GRANDPARENTS","PARENTS","UNCLE","SISTER","BROTHER"]},
+ "4b":{"kind":"tree","bg":"earth","caption":"A LETTER TRAVELS","nodes":["WRITER","COPYIST","COURIER","READER","ARCHIVE"]},
+ "5a":{"kind":"compare","bg":"wall","caption":"THE WRITTEN WORD","sides":[["quill","BY HAND","One copy"],["press","IN PRINT","Many copies"]]},
+ "5b":{"kind":"compare","bg":"sky","caption":"TWO ROUTES","sides":[["cart","BY LAND","Over hills"],["boat","BY SEA","With wind"]]},
+ "6a":{"kind":"shield","bg":"earth","nodes":["PATER","FILIUS","SPIRITUS","SANCTUS","DEUS"],"yes":"EST","no":"NON EST"},
+ "6b":{"kind":"shield","bg":"paper","nodes":["FATHER","SON","HOLY","SPIRIT","GOD"],"yes":"IS","no":"IS NOT"},
+ "7a":{"kind":"count","bg":"wall","unit":"PEOPLE","icon":"person","count":12,"value":10},
+ "7b":{"kind":"count","bg":"earth","unit":"JARS","icon":"jar","count":18,"value":5},
+ "8a":{"kind":"route","bg":"paper","from":"VALLEY","to":"PORT","via":"RIVER","distance":84,"reverse":false},
+ "8b":{"kind":"route","bg":"sky","from":"HARBOR","to":"PASS","via":"HILLS","distance":120,"reverse":true}
+}
