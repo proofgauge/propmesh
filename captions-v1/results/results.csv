@@ -1,0 +1,5 @@
+case,status,clock,audio_s,spoken_lines,word_count,cues,median_ms,mean_ms,max_ms,wall_s,cpu_s,max_lines,max_chars,max_cps,min_s,max_s,local_checks,variants,issues
+short,PASS,estimated,32.997,8,64,10,6.0,6.625,13,7.139,8.3067,2,34,15.85,1.48,3.85,1,9,0
+names,PASS,provided,145.833,45,231,45,0,0.044,1,17.2624,21.8056,1,38,12.905,1.734,2.972,0,164,0
+long,PASS,estimated,1200.0,321,2910,321,8,8.025,17,63.3445,214.6075,2,42,17.0,2.06,3.75,56,1168,0
+faults,FAIL,estimated,24.233,6,46,7,9.0,9,13,6.3155,7.1304,2,34,24.074,1.08,3.85,0,11,3
