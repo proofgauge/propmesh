@@ -1,0 +1,301 @@
+﻿rank,spelling,check,source_a,ipa_a,source_b,ipa_b,further,root,first
+1,Israel,MATCH,C,ˈɪzɹiəl,M,ˈɪzɹiəl,G ˈɪzɹiəl,G2474,GEN 32:28
+2,Jesus,MATCH,C,ˈdʒizəs,M,ˈdʒizəs,G ˈdʒizəs,G2424,MAT 1:1
+3,David,MATCH+,C,ˈdeɪvɪd,M,ˈdeɪvɪd,G ˈdeɪvəd,H1732,RUT 4:17
+4,Moses,MATCH+,C,ˈmoʊzəs,G,ˈmoʊzəs,M ˈmoʊzɪz,H4872,EXO 2:10
+5,Judah,MATCH,C,ˈdʒudə,M,ˈdʒudə,G ˈdʒudə,H3063,GEN 29:35
+6,Jerusalem,MATCH+,C,dʒəˈɹusələm,G,dʒəˈɹusələm,M dʒɪˈɹusələm,H3389,JOS 10:1
+7,Egypt,MATCH+,C,ˈidʒɪpt,M,ˈidʒɪpt,G ˈidʒəpt,H4714,GEN 12:10
+8,Christ,MATCH,C,ˈkɹaɪst,M,ˈkɹaɪst,G ˈkɹaɪst,G5547,MAT 1:1
+9,Saul,MATCH,C,ˈsɔl,G,ˈsɔl,,G4549,GEN 36:37
+10,Jacob,MATCH+,C,ˈdʒeɪkəb,G,ˈdʒeɪkəb,M ˈjɑkɔp,G2384,GEN 25:26
+11,Aaron,MATCH,C,ˈɛɹən,M,ˈɛɹən,G ˈɛɹən,H0175,EXO 4:14
+12,Solomon,MATCH,C,ˈsɑləmən,M,ˈsɑləmən,G ˈsɑləmən,H8010,2SA 5:14
+13,Israelites,MATCH+,M+Israelite,ˈɪzɹiəˌlaɪts,G+Israelite,ˈɪzɹiəˌlaɪts,C ˈɪzɹəˌlaɪts,H3478,EXO 9:7
+14,Babylon,MATCH+,C,ˈbæbəˌlɑn,G,ˈbæbəˌlɑn,M ˈbæbələn,H0894,2KI 17:24
+15,Pharaoh,MATCH,C,ˈfɛɹoʊ,M,ˈfɛɹoʊ,U ˈfɛɹoʊ,H6547,GEN 12:15
+16,Joseph,DIFFER,C,ˈdʒoʊsəf,M,ˈjoʊzɛf,G ˈdʒoʊzəf | P ˈdʒoʊzɪf,G2501,GEN 30:24
+17,Levites,MATCH,M+Levite,ˈlivaɪts,G+Levite,ˈliˌvaɪts,,H3881,EXO 6:25
+18,Abraham,MATCH,C,ˈeɪbɹəˌhæm,M,ˈeɪbɹəˌhæm,G ˈeɪbɹəˌhæm,H0085,GEN 17:5
+19,Philistines,MATCH+,C,ˈfɪləˌstinz,G+Philistine,ˈfɪləˌstinz,M+Philistine ˈfɪlɪˌstaɪnz | U ˈfɪlɪˌstaɪnz,H6430,GEN 21:32
+20,Jews,MATCH,C,ˈdʒuz,M+Jew,ˈdʒuz,G+Jew ˈdʒuz,G2453,2KI 16:6
+21,Joshua,MATCH+,C,ˈdʒɑˌʃuə,M,ˈdʒɑʃuə,G ˈdʒɑʃəwə,H3091,EXO 17:9
+22,Jordan,MATCH,C,ˈdʒɔɹdən,M,ˈdʒɔɹdən,G ˈdʒɔɹdən,H3383,GEN 13:10
+23,Paul,MATCH,C,ˈpɔl,M,ˈpɔl,,G3972,ACT 13:9
+24,Ephraim,DIFFER,C,ˈifɹəm,M,ˈifɹiəm,P ˈifɹiəm,H0669,GEN 41:52
+25,Peter,MATCH+,C,ˈpitəɹ,M,ˈpitəɹ,G ˈpiɾəɹ | U ˈpitə,G4074,MAT 4:18
+26,Moab,MATCH,C,ˈmoʊæb,G,ˈmoʊæb,,H4124,GEN 19:37
+27,Zion,MATCH,C,ˈzaɪən,M,ˈzaɪən,G ˈzaɪən,H6726,2SA 5:7
+28,Manasseh,MATCH,M,məˈnæsə,G,məˈnæsə,,H4519,GEN 41:51
+29,Jeremiah,MATCH,C,ˌdʒɛɹəˈmaɪə,M,ˌdʒɛɹəˈmaɪə,G ˌdʒɛɹəˈmaɪə,H3414,2KI 23:31
+30,Joab,MATCH,M,ˈdʒoʊæb,W,ˈdʒoʊæb,,H3097,1SA 26:6
+31,Benjamin,MATCH+,C,ˈbɛndʒəmən,M,ˈbɛndʒəmən,G ˈbɛndʒəmən | U ˈbɛndʒəmɪn,H1144,GEN 35:18
+32,John,MATCH,C,ˈdʒɑn,M,ˈdʒɑn,G ˈdʒɑn | U ˈdʒɑn,G2491,MAT 3:1
+33,Samuel,DIFFER,P,ˈsæmjuəl,C,ˈsæmjul,M səˈmoʊə | G ˈsæmjəwəl,H8050,1SA 1:20
+34,Isaac,MATCH,C,ˈaɪzək,M,ˈaɪzək,G ˈaɪzək,H3327,GEN 17:19
+35,Hezekiah,MATCH,M,ˌhɛzəˈkaɪə,W,ˌhɛzəˈkaɪə,,H2396,2KI 16:20
+36,Assyria,MATCH,C,əˈsɪɹiə,M,əˈsɪɹiə,G əˈsɪɹiə,H0804,GEN 2:14
+37,Jonathan,MATCH,C,ˈdʒɑnəθən,M,ˈdʒɑnəθən,G ˈdʒɑnəθən,H3129,JDG 18:30
+38,Samaria,MATCH+,M,səˈmɛɹiə,G,səˈmɛɹiə,C ˌseɪməˈɹiə,H8111,1KI 13:32
+39,Gentiles,MATCH,C,ˈdʒɛnˌtaɪlz,U,ˈdʒɛntaɪlz,,H1471,GEN 10:5
+40,Jeroboam,MATCH,C,ˌdʒɛɹəˈboʊəm,M,ˌdʒɛɹəˈboʊəm,U ˌdʒɛɹəˈboʊəm,H3379,1KI 11:26
+41,Absalom,MATCH,C,ˈæbsələm,M,ˈæbsələm,,H0053,2SA 3:3
+42,Esau,MATCH,C,ˈiˌsɔ,M,ˈisɔ,G ˈisɔ,H6215,GEN 25:25
+43,Gilead,DIFFER,M,ˈɡɪliəd,C,ɡɪˈlid,P ˈɡɪliæd,H1568,GEN 31:21
+44,Elijah,MATCH+,M,ɪˈlaɪdʒə,P,ɪˈlaɪdʒə,C ɛˈlaɪdʒə | G əˈlaɪdʒə,H0452,1KI 17:1
+45,Ahab,MATCH,C,ˈeɪˌhæb,M,ˈeɪhæb,,H0256,1KI 16:28
+46,Egyptians,MATCH+,C,ɪˈdʒɪpʃənz,M+Egyptian,ɪˈdʒɪpʃənz,G+Egyptian əˈdʒɪpʃənz,H4713,GEN 12:12
+47,Edom,MATCH,M,ˈidəm,W,ˈidəm,,H0123,GEN 25:30
+48,Canaan,MATCH,C,ˈkeɪnən,M,ˈkeɪnən,G ˈkeɪnən,H3667,GEN 9:18
+49,Jehoshaphat,DIFFER,M,dʒɪˈhɑʃəˌfæt,G,dʒəˈhɑsəˌfæt,P dʒəˈhɑʃəfæt,H3092,2SA 8:16
+50,Pharisees,DIFFER,M+Pharisee,ˈfæɹiˌsiz,C,ˈfɑɹɪˌsiz,G+Pharisee ˈfɛɹəˌsiz | U ˈfæɹɪˌsiz | P ˈfæɹəsiz,G5330,MAT 3:7
+51,Elisha,MATCH+,M,ɪˈlaɪʃə,P,ɪˈlaɪʃə,C ˈɛlɪʃə | G əˈlaɪʃə,H0477,1KI 19:16
+52,Daniel,MATCH,C,ˈdænjəl,M,ˈdænjəl,G ˈdænjəl,H1840,1CH 3:1
+53,Nebuchadnezzar,MATCH,M,ˌnɛbəkədˈnɛzəɹ,W,ˌnɛbəkədˈnɛzəɹ,,H5019,2KI 24:1
+54,Simon,MATCH,C,ˈsaɪmən,M,ˈsaɪmən,,G4613,MAT 4:18
+55,Amorites,MATCH,G+Amorite,ˈæməˌɹaɪts,P,ˈæməˌɹaɪts,,H0567,GEN 14:7
+56,Eleazar,MATCH,M,ˌɛliˈeɪzəɹ,W,ɛliˈeɪzəɹ,,H0499,EXO 6:23
+57,Hebron,MATCH+,M,ˈhibɹən,G,ˈhibɹən,C ˈhɛbɹən,H2275,GEN 13:18
+58,Lebanon,MATCH+,C,ˈlɛbənən,M,ˈlɛbənən,G ˈlɛbəˌnɑn,H3844,DEU 1:7
+59,Chaldeans,MATCH,M+Chaldean,kælˈdiənz,G+Chaldean,kælˈdiənz,,H3778,JOB 1:17
+60,Galilee,MATCH+,C,ˈɡæləˌli,M,ˈɡæləˌli,G ˈɡæləˌli | U ˈɡælɪˌli,G1056,JOS 20:7
+61,Jehu,DIFFER,P,ˈdʒihu,M,ˈdʒihju,,H3058,1KI 16:1
+62,Levi,MATCH,C,ˈlivaɪ,M,ˈlivaɪ,G ˈliˌvaɪ,G3017,GEN 29:34
+63,Balaam,MATCH,M,ˈbeɪləm,W,ˈbeɪləm,,H1109,NUM 22:5
+64,Abimelech,MATCH,M,əˈbɪməˌlɛk,W,əˈbɪməˌlɛk,,H0040,GEN 20:2
+65,Baal,MATCH,M,ˈbeɪəl,G,ˈbeɪəl,,H1168,NUM 22:41
+66,Abram,DIFFER,M,ˈeɪbɹəm,C,əˈbɹæm,,H0087,GEN 11:26
+67,Shechem,ONE,P,ʃəˈkɛm,E?,ˈʃɛkəm,,H7928,GEN 33:18
+68,Zedekiah,MATCH,C,ˌzɛdəˈkaɪə,G,ˌzɛdəˈkaɪə,,H6667,1KI 22:11
+69,Dan,MATCH,C,ˈdæn,M,ˈdæn,G ˈdæn,H1835,GEN 14:14
+70,Jericho,MATCH+,C,ˈdʒɛɹɪˌkoʊ,P,ˈdʒɛɹɪkoʊ,M ˈdʒɛɹəˌkoʊ | G ˈdʒɛɹəˌkoʊ,H3405,NUM 22:1
+71,Job,MATCH,C,ˈdʒoʊb,M,ˈdʒoʊb,W ˈdʒoʊb,H0347,GEN 46:13
+72,Reuben,MATCH,C,ˈɹubən,G,ˈɹubən,,H7205,GEN 29:32
+73,Abner,MATCH,C,ˈæbnəɹ,M,ˈæbnəɹ,,H0074,1SA 14:50
+74,Mordecai,MATCH,C,ˈmɔɹdəˌkaɪ,M,ˈmɔɹdəˌkaɪ,,H4782,EZR 2:2
+75,Asa,DIFFER,M,ˈeɪsə,C,ˈɑsə,,H0609,1KI 15:8
+76,Gad,MATCH,C,ˈɡæd,M,ˈɡæd,G ˈɡæd | U ˈɡæd,H1410,GEN 30:11
+77,Ammonites,MATCH,C,ˈæməˌnaɪts,M+Ammonite,ˈæməˌnaɪts,W+Ammonite ˈæməˌnaɪts | U ˈæməˌnaɪts,H5984,DEU 2:20
+78,Pilate,MATCH+,M,ˈpaɪlət,P,ˈpaɪlət,C ˈpaɪˌlʌt,G4091,MAT 27:2
+79,Bashan,MATCH,M,ˈbeɪʃən,P,ˈbeɪʃən,,H1316,NUM 21:33
+80,Damascus,MATCH,C,dəˈmæskəs,M,dəˈmæskəs,G dəˈmæskəs,H1834,GEN 14:15
+81,Josiah,MATCH,C,dʒoʊˈsaɪə,M,dʒoʊˈsaɪə,,H2977,1KI 13:2
+82,Laban,MATCH,C,ˈleɪbən,M,ˈleɪbən,,H3837,GEN 24:29
+83,Canaanites,MATCH,C+Canaanite,ˈkeɪnəˌnaɪts,M+Canaanite,ˈkeɪnəˌnaɪts,G+Canaanite ˈkeɪnəˌnaɪts,H3669,GEN 10:18
+84,Noah,MATCH,C,ˈnoʊə,M,ˈnoʊə,G ˈnoʊə,H5146,GEN 5:29
+85,Mary,MATCH+,C,ˈmɛɹi,G,ˈmɛɹi,M ˈmɛɛɹi,G3137,MAT 1:16
+86,Jehoiada,ONE,M,dʒɪˈhɔɪədə,E?,ˈdʒɛhɔɪədə,,H3077,2SA 8:18
+87,Satan,MATCH,C,ˈseɪtən,M,ˈseɪtən,G ˈseɪtən,G4567,1CH 21:1
+88,Rehoboam,MATCH+,M,ˌɹiəˈboʊəm,P,ˌɹiəˈboʊəm,G ˌɹihəˈboʊəm,H7346,1KI 11:43
+89,Zadok,MATCH+,M,ˈzeɪdɑk,P,ˈzeɪdɑk,C ˈzɑdək,H6659,2SA 8:17
+90,Esther,MATCH,C,ˈɛstəɹ,M,ˈɛstəɹ,G ˈɛstəɹ,H0635,EST 2:7
+91,Haman,MATCH,C,ˈheɪmən,M,ˈheɪmən,,H2001,EST 3:1
+92,Joash,ONE,M,ˈdʒoʊæʃ,E?,ˈdʒoʊʃ,,H3101,JDG 6:11
+93,Naphtali,MATCH,G,ˈnæftəˌlaɪ,P,ˈnæftəlaɪ,,H5321,GEN 30:8
+94,Zechariah,MATCH,M,ˌzɛkəˈɹaɪə,G,ˌzɛkəˈɹaɪə,,H2148,1CH 5:7
+95,Ammon,MATCH,C,ˈæmən,M,ˈæmən,G ˈæmən,H5983,GEN 19:38
+96,Ishmael,DIFFER,G,ˈɪʃmeɪəl,C,ˈɪʃmil,M ˈɪʃmiəl,H3458,GEN 16:11
+97,Azariah,ONE,M,ˌæzəˈɹaɪə,E?,ˌæzɑˈɹaɪə,,H5838,1KI 4:2
+98,Tyre,MATCH+,M,ˈtaɪəɹ,G,ˈtaɪəɹ,C ˈtaɪɹ | U ˈtaɪə,H6865,JOS 19:29
+99,Gibeah,ONE,P,ˈɡɪbiə,E?,ˈdʒaɪbə,,H1390,JOS 15:57
+100,Gideon,MATCH,C,ˈɡɪdiən,M,ˈɡɪdiən,G ˈɡɪdiən,H1439,JDG 6:11
+101,Rachel,MATCH,C,ˈɹeɪtʃəl,G,ˈɹeɪtʃəl,,H7354,GEN 29:6
+102,Herod,MATCH,C,ˈhɛɹəd,M,ˈhɛɹəd,G ˈhɛɹəd,G2264,MAT 2:1
+103,Sodom,MATCH+,M,ˈsɑdəm,G,ˈsɑdəm,C ˈsɔdəm,G4670,GEN 10:19
+104,Jesse,MATCH,C,ˈdʒɛsi,M,ˈdʒɛsi,G ˈdʒɛsi,H3448,RUT 4:17
+105,Ahaz,ONE,M,ˈeɪhæz,E?,ˈæhæz,,H0271,2KI 15:38
+106,Simeon,MATCH,C,ˈsɪmiən,M,ˈsɪmiən,G ˈsɪmiən,G4826,GEN 29:33
+107,Zebulun,DIFFER,M,ˈzɛbjʊlən,G,ˈzɛbjələn,,H2074,GEN 30:20
+108,Asaph,ONE,W,ˈeɪsæf,E?,əˈsæf,,H0623,2KI 18:18
+109,Samson,MATCH,C,ˈsæmsən,G,ˈsæmsən,,H8123,JDG 13:24
+110,Shimei,ONE,M,ʃiˈmeɪ,E?,ˈʃaɪmaɪ,,H8096,NUM 3:18
+111,Isaiah,MATCH,C,ˌaɪˈzeɪə,M,aɪˈzeɪə,G aɪˈzeɪə,G2268,2KI 19:2
+112,Asher,MATCH,C,ˈæʃəɹ,M,ˈæʃəɹ,G ˈæʃəɹ,H0836,GEN 30:13
+113,Nathan,MATCH,C,ˈneɪθən,W,ˈneɪθən,,H5416,2SA 5:14
+114,Ahaziah,ONE,M,ˌeɪəˈzaɪə,E?,æˌheɪˈzaɪə,,H0274,1KI 22:40
+115,Balak,DIFFER,M,ˈbeɪlæk,C,ˈbɑlək,,H1111,NUM 22:2
+116,Benaiah,EST,F?,ˌbɛˈnaɪə,E?,bɛˈnaɪə,,H1141,2SA 8:18
+117,Issachar,MATCH,M,ˈɪsəˌkɑɹ,G,ˈɪsəˌkɑɹ,,H3485,GEN 30:18
+118,Amaziah,ONE,M,ˌæməˈzaɪə,E?,əmeɪˈzaɪə,,H0558,2KI 12:21
+119,James,MATCH,C,ˈdʒeɪmz,M,ˈdʒeɪmz,G ˈdʒeɪmz,G2385,MAT 4:21
+120,Syria,MATCH+,C,ˈsɪɹiə,G,ˈsɪɹiə,M ˈsiɹiə,H0758,JDG 10:6
+121,Aram,DIFFER,W,ˈɛɹəm,M,ˈeɪɹæm,,H0758,GEN 10:22
+122,Midian,MATCH,M,ˈmɪdiən,P,ˈmɪdiən,,H4080,GEN 25:2
+123,Philistine,MATCH+,C,ˈfɪləˌstin,G,ˈfɪləˌstin,M ˈfɪlɪˌstaɪn | U ˈfɪlɪˌstaɪn,H6430,1SA 17:8
+124,Shemaiah,ONE,W,ʃɛmɛˈjɑ,E?,ʃɛˈmaɪə,,H8098,1KI 12:22
+125,Gilgal,ONE,M,ˈɡɪlɡæl,E?,ˈɡɪlɡəl,,H1537,DEU 11:30
+126,Sarah,MATCH,C,ˈsɛɹə,M,ˈsɛɹə,G ˈsɛɹə,H8283,GEN 17:15
+127,Eli,MATCH,C,ˈilaɪ,M,ˈilaɪ,G ˈiˌlaɪ,H5941,1SA 1:3
+128,Euphrates,MATCH+,C,juˈfɹeɪtiz,M,juˈfɹeɪtiz,G juˈfɹeɪɾiz,H6578,GEN 2:14
+129,Gibeon,ONE,M,ˈɡɪbiən,E?,ˈdʒaɪbɑn,,H1391,JOS 9:3
+130,Jehoiakim,ONE,P,dʒɪˈhɔɪəkɪm,E?,ˈdʒɛhɔɪəkɪm,,H3079,2KI 23:34
+131,Jezreel,ONE,M,ˈdʒɛzɹiəl,E?,ˈdʒɛzɹil,,H3157,JOS 15:56
+132,Judas,MATCH,C,ˈdʒudəs,M,ˈdʒudəs,G ˈdʒudəs,G2455,MAT 1:2
+133,Lot,MATCH,C,ˈlɑt,M,ˈlɑt,G ˈlɑt | U ˈlɑt,H3876,GEN 11:27
+134,Seir,EST,F?,ˈsiɹ,E?,ˈsɛɹ,,H8165,GEN 14:6
+135,Ai,DIFFER,C,ˈaɪ,U,ˌeɪˈaɪ,,H5857,JOS 7:2
+136,Caleb,MATCH,C,ˈkeɪləb,M,ˈkeɪləb,,H3612,NUM 13:6
+137,Heshbon,EST,F?,ˌhɛʃˈbɑn,E?,ˈhɛʃbən,,H2809,NUM 21:25
+138,Korah,ONE,M,ˈkoʊɹə,E?,ˈkoʊɹə,,H7141,GEN 36:5
+139,Sinai,MATCH,C,ˈsaɪˌnaɪ,M,ˈsaɪnaɪ,G ˈsaɪnaɪ,H5514,EXO 16:1
+140,Ramah,ONE,W,ˈɹɑmɑ,E?,ˈɹæmə,,H7414,JOS 18:25
+141,Sihon,EST,F?,ˈsihən,E?,ˈsɪhɑn,,H5511,NUM 21:21
+142,Bethel,MATCH,C,ˈbɛθəl,M,ˈbɛθəl,G ˈbɛθəl | U ˈbɛθəl,H1008,GEN 12:8
+143,Gath,MATCH,C,ˈɡæθ,M,ˈɡæθ,,H1661,JOS 11:22
+144,Leah,MATCH,C,ˈliə,M,ˈliə,,H3812,GEN 29:16
+145,Philip,MATCH+,C,ˈfɪlɪp,M,ˈfɪlɪp,G ˈfɪləp,G5376,MAT 10:3
+146,Uriah,MATCH,M,jʊˈɹaɪə,G,jʊˈɹaɪə,,H0223,2SA 11:3
+147,Levite,MATCH,M,ˈlivaɪt,G,ˈliˌvaɪt,,H3878,EXO 4:14
+148,Beth-el,MATCH,C~Bethel,ˈbɛθəl,M~Bethel,ˈbɛθəl,G~Bethel ˈbɛθəl | U~Bethel ˈbɛθəl,H1008,GEN 12:8
+149,Hilkiah,EST,F?,ˌhɪlˈkaɪə,E?,hɪlˈkaɪə,,H2518,2KI 18:18
+150,Sheba,MATCH,C,ˈʃibə,M,ˈʃibə,G ˈʃibə,H7614,GEN 10:7
+151,Sheol,DIFFER,M,ˈʃioʊl,G,ˈʃiˌɔl,,H7585,GEN 37:35
+152,Shiloh,MATCH,C,ˈʃaɪloʊ,G,ˈʃaɪloʊ,,H7887,GEN 49:10
+153,Barnabas,MATCH,C,ˈbɑɹnəbəs,M,ˈbɑɹnəbəs,,G0921,ACT 4:36
+154,Gedaliah,MATCH,M,ˌɡɛdəˈlaɪə,P,ɡɛdəˈlaɪə,,H1436,2KI 25:22
+155,Merari,EST,F?,məˈɹɑɹi,E?,məˈɹɑɹi,,H4848,GEN 46:11
+156,Jew,MATCH,C,ˈdʒu,M,ˈdʒu,G ˈdʒu,G2453,EST 2:5
+157,Micah,MATCH,C,ˈmaɪkə,M,ˈmaɪkə,G ˈmaɪkə,H4318,JDG 17:1
+158,Mizpah,EST,F?,ˈmɪzpə,E?,ˈmɪzpə,,H4709,GEN 31:49
+159,Abiathar,ONE,M,əˈbaɪəθəɹ,E?,æˈbaɪəθɑɹ,,H0054,1SA 22:20
+160,Joram,EST,F?,dʒɔˈɹæm,E?,ˈdʒoʊɹæm,,H3141,2SA 8:10
+161,Rebekah,ONE,M,ɹɪˈbɛkə,E?,ɹɪˈbɛkə,,H7259,GEN 22:23
+162,Syrians,MATCH+,C,ˈsɪɹiənz,G+Syrian,ˈsɪɹiənz,M+Syrian ˈsiɹiənz,H0758,2SA 8:5
+163,Bethlehem,DIFFER,G,ˈbɛθləˌhɛm,C,ˈbɛθlɪˌhɛm,M ˈbɛθliəm | P ˈbɛθlɪhɛm,H1035,MAT 2:1
+164,Persia,MATCH,C,ˈpɜɹʒə,G,ˈpɜɹʒə,,H0670,2CH 36:20
+165,Shaphan,EST,F?,ˈʃɑfən,E?,ˈʃæfən,,H8227,2KI 22:3
+166,Baasha,EST,F?,ˈbɑʃə,E?,ˈbɑʃə,,H1201,1KI 15:16
+167,Hittites,MATCH,C+Hittite,ˈhɪˌtaɪts,M+Hittite,ˈhɪtaɪts,G+Hittite ˈhɪˌtaɪts,H2850,GEN 15:20
+168,Jeshua,ONE,W,ˈdʒɛʃuə,E?,ˈdʒɛʃjuə,,H3442,1CH 24:11
+169,Nun,DIFFER,M,ˈnun,C,ˈnʌn,,H5126,EXO 33:11
+170,Uzziah,DIFFER,M,əˈzaɪə,P,əˈzaɪə,,H5818,2KI 15:13
+171,Amalekites,ONE,M+Amalekite,ˈæməˌlɛkaɪts,E?,əˈmeɪlkaɪts,,H6003,GEN 14:7
+172,Amnon,EST,F?,ˈæmnən,E?,ˈæmnɑn,,H0550,2SA 3:2
+173,Ben-hadad,EST,F?,ˈbɛnhədəd,E?,ˌbɛnˈhædæd,,H1130,1KI 15:18
+174,Egyptian,MATCH+,C,ɪˈdʒɪpʃən,M,ɪˈdʒɪpʃən,G əˈdʒɪpʃən,G0124,GEN 16:1
+175,Hamath,ONE,M,ˈheɪmæθ,E?,ˈhæmæθ,,H2574,NUM 13:21
+176,Hananiah,EST,F?,ˌheɪˈneɪniə,E?,hæˌneɪˈnaɪə,,H2608,1CH 3:19
+177,Jebusites,MATCH,M+Jebusite,ˈdʒɛbjəˌsaɪts,P,ˈdʒɛbjəˌsaɪts,,H2983,GEN 15:21
+178,Jehoram,EST,F?,ˌdʒɛˌhɔəˈɹæm,E?,ˈdʒɛhoʊˌɹæm,,H3088,1KI 22:50
+179,Hebrew,MATCH,C,ˈhibɹu,M,ˈhibɹu,G ˈhiˌbɹu,G1445,GEN 14:13
+180,Jephthah,MATCH+,M,ˈdʒɛfθə,P,ˈdʒɛfθə,G ˈdʒɛfˌtɑ,H3316,JDG 11:1
+181,Reubenites,ONE,W+Reubenite,ˈɹubənaɪts,E?,ˈɹubəˌnaɪts,,H7206,NUM 26:7
+182,Boaz,MATCH,C,ˈboʊæz,M,ˈboʊæz,,H1162,RUT 2:1
+183,Elam,MATCH+,M,ˈiləm,P,ˈiləm,C ˈɛləm | G ˈilæm,H5867,GEN 10:22
+184,Nazareth,MATCH+,M,ˈnæzəɹəθ,G,ˈnæzəɹəθ,C ˈnæzəɹɪθ,G3478,MAT 2:23
+185,Tamar,ONE,M,ˈteɪməɹ,E?,ˈtæməɹ,,H8559,GEN 38:6
+186,Adonijah,ONE,M,ˌæˈdənaɪdʒə,E?,ˈædəˌnɪdʒə,,H0138,2SA 3:4
+187,Ezra,MATCH,C,ˈɛzɹə,M,ˈɛzɹə,G ˈɛzɹə,H5830,1CH 4:17
+188,Adam,MATCH,C,ˈædəm,M,ˈædəm,G ˈædəm,H0121,GEN 2:19
+189,Shallum,EST,F?,ˈʃæləm,E?,ˈʃæləm,,H7967,2KI 15:10
+190,Baruch,DIFFER,C,ˌbɑˈɹuk,M,ˈbɛɹək,G ˈbɑɹʊk,H1263,NEH 3:20
+191,Carmel,DIFFER,C,ˈkɑɹməl,M,kɑɹˈmɛl,G kɑɹˈmɛl,H3760,JOS 12:22
+192,Jotham,EST,F?,ˈdʒɑθəm,E?,ˈdʒɑθæm,,H3147,JDG 9:5
+193,Arameans,MATCH,M+Aramean,ˌæɹəˈmiənz,W+Aramean,æɹəˈmiənz,,H0761,2SA 8:5
+194,Kohath,EST,F?,ˈkoʊhəθ,E?,ˈkoʊhæθ,,H6955,GEN 46:11
+195,Tarshish,MATCH,M,ˈtɑɹʃɪʃ,W,ˈtɑɹʃɪʃ,,H8659,GEN 10:4
+196,Zeruiah,DIFFER,W,zəˈɹujə,P,zəˈɹujə,,H6870,1SA 26:6
+197,Darius,MATCH,C,dəˈɹaɪəs,M,dəˈɹaɪəs,,H1867,EZR 4:5
+198,Gadites,MATCH,M+Gadite,ˈɡædaɪts,W+Gadite,ˈɡædaɪts,,H1425,DEU 3:12
+199,Johanan,EST,F?,ˈdʒoʊhənən,E?,dʒoʊˈhɑnən,,H3110,2KI 25:23
+200,Micaiah,EST,F?,miˈkaɪə,E?,mɪˈkaɪə,,H4320,1KI 22:8
+201,Naomi,MATCH,C,neɪˈoʊmi,M,neɪˈoʊmi,,H5281,RUT 1:2
+202,Abishai,EST,F?,ˌæˌbɪˈʃaɪ,E?,ˈæbɪˌʃaɪ,,H0052,1SA 26:6
+203,Arnon,EST,F?,ˈɑɹnən,E?,ˈɑɹnɑn,,H0769,NUM 21:13
+204,Hittite,MATCH,C,ˈhɪˌtaɪt,M,ˈhɪtaɪt,G ˈhɪˌtaɪt,H2850,GEN 23:10
+205,Jonah,MATCH,C,ˈdʒoʊnə,M,ˈdʒoʊnə,G ˈdʒoʊnə,G2495,2KI 14:25
+206,Macedonia,MATCH+,C,ˌmæsəˈdoʊniə,G,ˌmæsəˈdoʊniə,M ˌmæsɪˈdoʊniə,G3109,ACT 16:9
+207,Meshullam,EST,F?,ˌmɛˈʃʊləm,E?,ˈmɛʃəˌlæm,,H4918,2KI 22:3
+208,Nebat,EST,F?,ˈnɛbæt,E?,ˈnɛbæt,,H5028,1KI 11:26
+209,Phinehas,ONE,P,ˈfɪniəs,E?,ˈfaɪnhəz,,H6372,EXO 6:25
+210,Hazael,ONE,P,ˈheɪziəl,E?,ˈheɪzeɪl,,H2371,1KI 19:15
+211,Sidon,MATCH,C,ˈsaɪdən,M,ˈsaɪdən,G ˈsaɪdən,H6721,GEN 10:15
+212,Abijah,EST,F?,ˈəbɪdʒə,E?,ˈæbɪdʒə,,H0029,1KI 14:1
+213,Hiram,MATCH,C,ˈhaɪɹəm,M,ˈhaɪɹəm,,H2438,2SA 5:11
+214,Jehoahaz,EST,F?,ˌdʒɛˈhoʊɑz,E?,ˈdʒɛhoʊˌhæz,,H3059,2KI 10:35
+215,Lachish,ONE,M,ˈleɪkɪʃ,E?,ˈlækɪʃ,,H3923,JOS 10:3
+216,Maaseiah,EST,F?,məˈsaɪə,E?,ˈmɑseɪə,,H4641,1CH 15:18
+217,Zerubbabel,MATCH,M,zəˈɹʌbəbəl,P,zəˈɹʌbəbəl,,G2216,1CH 3:19
+218,Benjamites,MATCH,M+Benjamite,ˈbɛndʒəˌmaɪts,W+Benjamite,ˈbɛndʒəˌmaɪts,,H1145,JDG 19:16
+219,Jezebel,MATCH+,M,ˈdʒɛzəˌbɛl,G,ˈdʒɛzəˌbɛl,U ˈdʒɛzɛbəl,H0348,1KI 16:31
+220,Judea,MATCH,C,dʒuˈdiə,M,dʒuˈdiə,,G2449,EZR 5:8
+221,Cyrus,MATCH,C,ˈsaɪɹəs,M,ˈsaɪɹəs,G ˈsaɪɹəs,H3566,2CH 36:22
+222,Jehoash,EST,F?,ˌdʒɛˈhoʊʃ,E?,ˈdʒɛhoʊʃ,,H3060,2KI 11:21
+223,Naboth,ONE,P,ˈneɪbɑθ,E?,ˈnæboʊθ,,H5022,1KI 21:1
+224,Og,MATCH,C,ˈɑɡ,W,ˈɑɡ,,H5747,NUM 21:33
+225,Ahijah,EST,F?,ˈæɪdʒə,E?,ˈæhaɪdʒə,,H0281,1KI 11:29
+226,Ekron,EST,F?,ˈɛkɹən,E?,ˈɛkɹɑn,,H6138,JOS 13:3
+227,Machir,EST,F?,ˈmətʃɹ,E?,ˈmætʃɪɹ,,H4353,GEN 50:23
+228,Nabal,MATCH,M,ˈneɪbəl,W,ˈneɪbəl,,H5037,1SA 25:3
+229,Beth-shemesh,EST,F?,ˌbɛθˈʃimɪʃ,E?,ˌbɛθˈʃɛmɛʃ,,H1053,JOS 15:10
+230,Cain,MATCH,C,ˈkeɪn,M,ˈkeɪn,G ˈkeɪn | U ˈkeɪn,H7014,GEN 4:1
+231,Elkanah,ONE,M,ɛlˈkeɪnə,E?,ˈɛlkænə,,H0511,EXO 6:24
+232,Kish,MATCH,C,ˈkɪʃ,M,ˈkɪʃ,U ˈkɪʃ,H7027,1SA 9:1
+233,Sisera,ONE,M,ˈsɪsəɹə,E?,ˈsaɪzəɹə,,H5516,JDG 4:2
+234,Gomorrah,MATCH,C,ɡəˈmɔɹə,M,ɡəˈmɔɹə,G ɡəˈmɔɹə,G1116,GEN 10:19
+235,Ithamar,EST,F?,ˌɪθəˈmɑɹ,E?,ˈɪθæməɹ,,H0385,EXO 6:23
+236,Nadab,ONE,M,ˈneɪdæb,E?,ˈnædæb,,H5070,EXO 6:23
+237,Negev,MATCH,C,ˈnɛˌɡɛv,G,ˈnɛˌɡɛv,,H5045,GEN 12:9
+238,Obadiah,MATCH,C,ˌoʊbəˈdaɪə,M,ˌoʊbəˈdaɪə,G ˌoʊbəˈdaɪə,H5662,1KI 18:3
+239,Ashdod,ONE,M,ˈæʃdɑd,E?,ˈæʃdɑd,,H0795,JOS 11:22
+240,Asia,MATCH,C,ˈeɪʒə,M,ˈeɪʒə,G ˈeɪʒə,G0773,ACT 2:9
+241,Eliab,EST,F?,əliˈæb,E?,ɪˈlɪæb,,H0446,NUM 1:9
+242,Gaza,DIFFER,C,ˈɡɑzə,M,ˈɡɑzɑ,,H5804,GEN 10:19
+243,Hebrews,MATCH,C,ˈhibɹuz,M,ˈhibɹuz,G+Hebrew ˈhiˌbɹuz,G1445,GEN 40:15
+244,Joel,MATCH,C,ˈdʒoʊəl,M,ˈdʒoʊəl,G ˈdʒoʊəl,H3100,1SA 8:2
+245,Moabites,ONE,G+Moabite,ˈmoʊəˌbaɪts,E?,ˈmoʊəˌbaɪts,,H4124,GEN 19:37
+246,Naaman,EST,F?,ˈnæmən,E?,ˈnɑmən,,H5283,GEN 46:21
+247,Perizzites,EST,F?,pəˌɹiˈzaɪts,E?,ˌpɛɹɪˈzaɪts,,H6522,GEN 15:20
+248,Zerah,EST,F?,ˈzɛɹə,E?,ˈzɛɹə,,H2226,GEN 36:13
+249,Achish,ONE,M,ˈeɪkɪʃ,E?,əˈtʃɪʃ,,H0397,1SA 21:10
+250,Ahikam,EST,F?,ˈəɪkəm,E?,ˈæhɪˌkæm,,H0296,2KI 22:12
+251,Ahithophel,ONE,M,əˈhɪθəˌfɛl,E?,ˈæhɪˌθɑfəl,,H0302,2SA 15:12
+252,Amalek,MATCH,M,ˈæməˌlɛk,W,ˈæməˌlɛk,,H6002,GEN 36:12
+253,Amon,DIFFER,M,ˈɑmən,C,ɑˈmɔn,,H0526,1KI 22:26
+254,Haran,ONE,C,ˈhæɹən,E?,ˈhæɹən,,H2771,GEN 11:26
+255,Midianites,ONE,M+Midianite,ˈmɪdiəˌnaɪts,E?,ˌmɪdɪˈænaɪts,,H4084,GEN 37:28
+256,Nethaniah,EST,F?,ˌnɛˈθæniə,E?,nɛˌθeɪˈnaɪə,,H5418,2KI 25:23
+257,Nineveh,MATCH,C,ˈnɪnəvə,M,ˈnɪnəvə,G ˈnɪnəvə,H5210,GEN 10:11
+258,Antioch,MATCH,C,ˈæntiˌɑk,M,ˈæntiˌɑk,G ˈæntiɑk,G0490,ACT 6:5
+259,Eden,MATCH,C,ˈidən,M,ˈidən,G ˈidən,H5731,GEN 2:8
+260,Hivites,ONE,M+Hivite,ˈhaɪvaɪts,E?,ˈhɪvaɪts,,H2340,EXO 3:8
+261,Israelite,MATCH+,M,ˈɪzɹiəˌlaɪt,G,ˈɪzɹiəˌlaɪt,C ˈɪzɹəˌlaɪt,H3481,NUM 25:14
+262,Obed-edom,ONE,P,ˌoʊbɛˈdɛdəm,E?,ˌoʊbˈdidəm,,H5654,2SA 6:10
+263,Ramoth-gilead,EST,F?,ˌɹæmoʊθdʒəˈlid,E?,ˌɹæmɑθˈɡɪlɪˌæd,,H7433,1KI 4:13
+264,Seraiah,EST,F?,ˈsɹaɪə,E?,səˈɹaɪə,,H8304,2SA 8:17
+265,Asherah,DIFFER,M,əˈʃiɹə,W,ˈæʃəɹə,P ˈæʃəɹə,H0842,EXO 34:13
+266,Cush,MATCH+,C,ˈkʊʃ,G,ˈkʊʃ,M ˈkʌʃ,H3568,GEN 10:6
+267,Hazor,ONE,M,hɑˈzoʊɹ,E?,ˈheɪzəɹ,,H2674,JOS 11:1
+268,Asahel,EST,F?,ɑˈsæhəl,E?,əˈsæhəl,,H6214,2SA 2:18
+269,Hezron,EST,F?,ˈhɛzɹən,E?,ˈhɛzɹɑn,,H2696,GEN 46:9
+270,Libnah,EST,F?,ˈlɪbnə,E?,ˈlɪbnə,,H3841,NUM 33:20
+271,Michal,DIFFER,C,ˈmɪtʃəl,M,ˈmaɪkəl,,H4324,1SA 14:49
+272,Nahor,EST,F?,ˈnæhəɹ,E?,ˈnæhəɹ,,H5152,GEN 11:22
+273,Ruth,MATCH,C,ˈɹuθ,M,ˈɹuθ,G ˈɹuθ | U ˈɹuθ,H7327,RUT 1:4
+274,Shem,MATCH,G,ˈʃɛm,P,ˈʃɛm,,H8035,GEN 5:32
+275,Abigail,MATCH+,C,ˈæbəˌɡeɪl,M,ˈæbəˌɡeɪl,U ˈæbɪˌɡeɪl,H0026,1SA 25:3
+276,Athaliah,ONE,M,ˌæθəˈlaɪə,E?,æˌθeɪˈlaɪə,,H6271,2KI 8:26
+277,Elah,EST,F?,ɪˈlɑ,E?,ɪˈlɑ,,H0425,GEN 36:41
+278,Keilah,EST,F?,ˈkilə,E?,ˈkeɪlə,,H7084,JOS 15:44
+279,Nile,MATCH,C,ˈnaɪl,M,ˈnaɪl,G ˈnaɪl,H2975,GEN 41:1
+280,Succoth,DIFFER,M,ˈsukəs,G,ˌsuˈkoʊt,,H5523,GEN 33:17
+281,Ahimelech,ONE,M,əˈhɪməˌlɛk,E?,ˈæhaɪmˌlɛtʃ,,H0288,1SA 21:1
+282,Ephesus,DIFFER,G,ˈɛfəsəs,C,ˈɛfʊsəs,M ˈɛfɪsəs | P ˈɛfɪsəs,G2181,ACT 18:19
+283,Lazarus,MATCH,C,ˈlæzəɹəs,M,ˈlæzəɹəs,,G2976,LUK 16:20
+284,Omri,ONE,M,ˈɑmɹaɪ,E?,ˈɑmɹi,,H6018,1KI 16:16
+285,Tirzah,EST,F?,ˈtɜɹzə,E?,ˈtɜɹzə,,H8656,NUM 26:33
+286,Beer-sheba,DIFFER,M~Beersheba,biɹˈʃibə,G~Beersheba,ˌbɪɹˈʃibə,P bɪəɹˈʃibə,H0884,GEN 21:14
+287,Beersheba,DIFFER,M,biɹˈʃibə,G,ˌbɪɹˈʃibə,P bɪəɹˈʃibə,H0884,GEN 21:14
+288,Eliashib,EST,F?,əˌlaɪˈæʃəb,E?,ɪˈlɪəˌʃɪb,,H0475,1CH 3:24
+289,Hannah,MATCH,C,ˈhænə,M,ˈhænə,,H2584,1SA 1:2
+290,Horeb,DIFFER,M,ˈhoʊɹɛb,W,ˈhɔɹɛb,,H2722,EXO 3:1
+291,Manoah,ONE,M,məˈnoʊə,E?,ˈmænoʊ,,H4495,JDG 13:2
+292,Sarai,EST,F?,ˈsɹɑi,E?,ˈsæɹaɪ,,H8297,GEN 11:29
+293,Amasa,DIFFER,M,əˈmeɪsə,C,ˈæməsə,,H6021,2SA 17:25
+294,Eliakim,EST,F?,əˌlaɪɑˈkim,E?,ɪˈlɪækɪm,,H0471,2KI 18:18
+295,Elishama,EST,F?,ˌɛlɪˈʃɑmə,E?,ɪlɪˈʃɑmə,,H0476,NUM 1:10
+296,Gehazi,EST,F?,ɡəˈhɑzi,E?,dʒɛˈhɑzi,,H1522,2KI 4:12
+297,Ham,MATCH,C,ˈhæm,M,ˈhæm,G ˈhæm | U ˈhæm,H2526,GEN 5:32
+298,Heman,ONE,C,ˈhimən,E?,ˈhɛmən,,H1968,1KI 4:31
+299,Kohathites,EST,F?,ˌkoʊˌhæˈθaɪts,E?,ˈkoʊhəˌθaɪts,,H6956,NUM 3:27
+300,Timothy,MATCH,C,ˈtɪməθi,M,ˈtɪməθi,U ˈtɪməˌθi,G5095,2CO 1:1
