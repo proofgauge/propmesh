@@ -1,0 +1,13 @@
+scene,kind,side,windows,turns,saturated_windows,red_turns
+dawn,raw,before,6860,0,0,0
+dawn,raw,after,6860,0,0,0
+dawn,decoded,before,6860,0,0,0
+dawn,decoded,after,6860,0,0,0
+moon,raw,before,6860,0,0,0
+moon,raw,after,6860,0,0,0
+moon,decoded,before,6860,0,0,0
+moon,decoded,after,6860,0,0,0
+dusk,raw,before,6860,0,0,0
+dusk,raw,after,6860,0,0,0
+dusk,decoded,before,6860,0,0,0
+dusk,decoded,after,6860,0,0,0

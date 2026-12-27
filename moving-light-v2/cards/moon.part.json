@@ -1,0 +1,41 @@
+{
+  "name": "moon",
+  "kind": "sky",
+  "ja": "雲間の月明かり",
+  "words": [
+    "夜",
+    "月",
+    "雲",
+    "moonlight",
+    "opening clouds"
+  ],
+  "module": "src/cards.py",
+  "call": "moon(frame=0)",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "views": [
+    {
+      "eye": [
+        -38,
+        -129,
+        27.6
+      ],
+      "look": [
+        0,
+        72,
+        29.3
+      ],
+      "lens": 28.254340388114827,
+      "hour": "night",
+      "says": "銀の縁、雲の穴と海岸"
+    }
+  ],
+  "never": [
+    "絶対照度の校正",
+    "カメラ移動中の投影の固定",
+    "全天候の予報"
+  ],
+  "from": "手続き生成。根拠と使用許諾は出典.md と LICENSE。"
+}

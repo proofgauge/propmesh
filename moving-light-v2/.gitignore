@@ -1,0 +1,7 @@
+work/
+maps/
+out/
+__pycache__/
+.ruff_cache/
+*.so
+.venv/
