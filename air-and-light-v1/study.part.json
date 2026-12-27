@@ -1,0 +1,64 @@
+{
+  "name": "study",
+  "kind": "place",
+  "ja": "格子窓の書斎",
+  "words": [
+    "窓",
+    "机",
+    "本",
+    "光の筋",
+    "study",
+    "window",
+    "desk",
+    "shafts"
+  ],
+  "module": "room.py",
+  "call": "make('study')",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    8.0,
+    8.0,
+    4.3
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      1.332,
+      -1.55,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.561,
+        -4.884,
+        1.883
+      ],
+      "look": [
+        0.0,
+        1.186,
+        1.426
+      ],
+      "lens": 33.2,
+      "hour": "day",
+      "says": "格子窓の書斎"
+    }
+  ],
+  "light": {
+    "lamps": [],
+    "sun": [
+      -0.593022882938385,
+      0.6670675873756409,
+      0.45093753933906555
+    ]
+  },
+  "never": [
+    "時代や建物の厳密な復元",
+    "可燃物の安全設計"
+  ],
+  "from": "Code-generated demonstration, MIT. See LICENSE and 出典.md"
+}

@@ -1,0 +1,65 @@
+{
+  "name": "lamp",
+  "kind": "place",
+  "ja": "燭台の書庫",
+  "words": [
+    "夜",
+    "ろうそく",
+    "顔",
+    "文字",
+    "lamp",
+    "candle",
+    "face",
+    "type"
+  ],
+  "module": "room.py",
+  "call": "make('lamp')",
+  "world": "medieval",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    8.0,
+    8.0,
+    4.3
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      1.332,
+      -1.55,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.724,
+        -2.517,
+        1.521
+      ],
+      "look": [
+        0.008,
+        0.241,
+        1.337
+      ],
+      "lens": 42,
+      "hour": "night",
+      "says": "燭台の書庫"
+    }
+  ],
+  "light": {
+    "lamps": [
+      [
+        -0.541,
+        0.126,
+        1.773
+      ]
+    ]
+  },
+  "never": [
+    "時代や建物の厳密な復元",
+    "可燃物の安全設計"
+  ],
+  "from": "Code-generated demonstration, MIT. See LICENSE and 出典.md"
+}

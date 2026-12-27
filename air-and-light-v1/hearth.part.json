@@ -1,0 +1,64 @@
+{
+  "name": "hearth",
+  "kind": "place",
+  "ja": "石の炉",
+  "words": [
+    "火",
+    "たき火",
+    "石",
+    "薪",
+    "hearth",
+    "campfire",
+    "wood"
+  ],
+  "module": "room.py",
+  "call": "make('hearth')",
+  "world": "medieval",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    8.0,
+    8.0,
+    4.3
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      1.332,
+      -1.55,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.871,
+        -2.878,
+        1.03
+      ],
+      "look": [
+        0.0,
+        1.731,
+        1.011
+      ],
+      "lens": 32,
+      "hour": "night",
+      "says": "石の炉"
+    }
+  ],
+  "light": {
+    "lamps": [
+      [
+        0.09,
+        1.818,
+        0.806
+      ]
+    ]
+  },
+  "never": [
+    "時代や建物の厳密な復元",
+    "可燃物の安全設計"
+  ],
+  "from": "Code-generated demonstration, MIT. See LICENSE and 出典.md"
+}

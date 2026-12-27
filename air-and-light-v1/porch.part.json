@@ -1,0 +1,64 @@
+{
+  "name": "porch",
+  "kind": "place",
+  "ja": "朝の丸い戸口",
+  "words": [
+    "朝",
+    "アーチ",
+    "もや",
+    "廊下",
+    "dawn",
+    "arch",
+    "doorway",
+    "mist"
+  ],
+  "module": "room.py",
+  "call": "make('porch')",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    8.0,
+    8.0,
+    4.3
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      1.332,
+      -1.55,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.64,
+        -4.882,
+        1.341
+      ],
+      "look": [
+        0.247,
+        1.348,
+        1.64
+      ],
+      "lens": 32,
+      "hour": "day",
+      "says": "朝の丸い戸口"
+    }
+  ],
+  "light": {
+    "lamps": [],
+    "sun": [
+      0.5861810445785522,
+      0.7632565498352051,
+      0.2717190682888031
+    ]
+  },
+  "never": [
+    "時代や建物の厳密な復元",
+    "可燃物の安全設計"
+  ],
+  "from": "Code-generated demonstration, MIT. See LICENSE and 出典.md"
+}

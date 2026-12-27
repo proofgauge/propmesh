@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>室内の光を見比べる</title>
+<style>
+body{background:#171918;color:#f5f0df;font:17px/1.65 system-ui;max-width:1680px;text-align:center;margin:auto;padding:2vw}
+h1{font:normal clamp(22px,3vw,34px) serif;letter-spacing:.12em}small{color:#cec8b7}button{background:#e2d3ac;color:#151719;border:0;padding:.7em 1.3em;font:inherit;border-radius:5px;cursor:pointer;margin:.5em}
+button:focus-visible{outline:4px solid #63b4ea}#pair{display:grid;grid-template-columns:1fr 1fr;gap:1vw}#pair button{margin:0;padding:0 0 .3em;background:#303332;color:#ede6ce;overflow:hidden}
+img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;margin-bottom:.45em}
+table{border-collapse:collapse;margin:1em auto}th,td{border-bottom:1px solid #645e53;text-align:left;padding:.4em .75em}
+@media(max-aspect-ratio:1/1){#pair{grid-template-columns:1fr}img{max-height:28vh}}
+</style>
+<h1 id="heading">室内の光を見比べる</h1>
+<section id="begin"><p>4組の絵から、自然に感じる方を一枚ずつ選んでください。</p>
+<p><small>順番と位置が毎回変わります。ここで選んだ結果は画面を閉じると消えます。</small></p>
+<button id="start">始める</button></section>
+<section hidden id="voting"><p>どちらの絵が自然に見えますか。</p>
+<div id="pair"><button id="a"><img alt="一枚目">A を選ぶ</button><button id="b"><img alt="二枚目">B を選ぶ</button></div></section>
+<section id="done" hidden><p>回答を記録しました。</p>
+<button id="again">次の方へ</button> <button id="tally">全員の回答を終えて集計</button></section>
+<section id="scores" hidden><table><thead><tr><th>部屋</th><th>効果あり</th><th>率</th><th>判定</th></tr></thead><tbody></tbody></table>
+<small>70％を超えた部屋を採用候補にします。負けた部屋は使用を見送ります。</small></section>
+<script>
+'use strict'
+const rooms=['study','porch','lamp','hearth'], titles=['書斎','朝の戸口','燭台','炉'], totals=[0,0,0,0]
+const pick=x=>document.querySelector(x)
+let turn,plan,people=0
+const buttons=[pick('#a'),pick('#b')]
+function panel(name,label){
+ for(const section of document.querySelectorAll('section'))section.hidden=section.id!==name
+ pick('#heading').textContent=label
+}
+function next(){
+ if(turn===4){people++;panel('done','ありがとうございました');return}
+ panel('voting','比較　'+(turn+1)+' / 4')
+ let ready=0
+ for(let p=0;p<2;p++){
+    const im=buttons[p].querySelector('img')
+    buttons[p].disabled=true
+    im.onload=()=>{if(++ready===2)for(const b of buttons)b.disabled=false}
+    im.src=rooms[plan[turn].k]+'-'+(plan[turn].active===p?'on':'off')+'.jpg'
+ }
+}
+for(let p=0;p<2;p++)buttons[p].onclick=()=>{
+ const trial=plan[turn++]
+ if(trial.active===p)totals[trial.k]++
+ next()
+}
+pick('#start').onclick=()=>{
+ plan=rooms.map((name,k)=>({k,active:Math.random()<.5?0:1}))
+ for(let n=3;n>0;n--){let j=Math.floor(Math.random()*(n+1));[plan[n],plan[j]]=[plan[j],plan[n]]}
+ turn=0;next()
+}
+pick('#again').onclick=()=>panel('begin','室内の光を見比べる')
+pick('#tally').onclick=()=>{
+ panel('scores',people+' 人の集計')
+ for(let k=0;k<=4;k++){
+   const a=k===4?totals.reduce((x,y)=>x+y):totals[k],b=people*(k===4?4:1),t=a/b
+   const row=pick('tbody').insertRow()
+   for(const v of [titles[k]||'全体',a+' / '+b,(100*t).toFixed(1)+'%',t>.7?'採用候補':t<.5?'使用見送り':'保留'])row.insertCell().textContent=v
+ }
+}
+</script></html>
