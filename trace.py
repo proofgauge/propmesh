@@ -2,8 +2,6 @@
 import bpy
 from pathlib import Path
 import time
-import os
-import json
 import math
 import numpy as np
 import passes
@@ -77,12 +75,12 @@ def setup(scene,device):
     layer.use_pass_diffuse_color=True
     ids=[]
     index=0
-    cache=not (moves(scene.camera) or animated(scene.world) or
+    fixed_lighting=not (animated(scene.world) or
                animated(getattr(scene.world,'node_tree',None)) or len(scene.timeline_markers))
     for obj in scene.objects:
         if obj.type=='LIGHT' and moves(obj):
-            cache=False
-        if obj.type in ('EMPTY','CAMERA','LIGHT','ARMATURE') or obj.hide_render:
+            fixed_lighting=False
+        if obj.type in ('EMPTY','CAMERA','LIGHT','ARMATURE') or (obj.hide_render and not moves(obj)):
             continue
         index+=1
         if index>32767:
@@ -90,7 +88,11 @@ def setup(scene,device):
         obj.pass_index=index
         if moves(obj):
             ids.append(index)
-    return dict(device=chosen,layer=layer.name,can_cache=bool(cache),moving_ids=ids)
+    camera_motion=moves(scene.camera)
+    return dict(device=chosen,layer=layer.name,can_cache=fixed_lighting and not camera_motion,
+                can_project=bool(fixed_lighting and camera_motion and not ids and
+                                 scene.camera and scene.camera.data.type=='PERSP'),
+                moving_ids=ids)
 
 
 def render(sc,f,root,n,seed,adaptive=True):
@@ -105,29 +107,58 @@ def render(sc,f,root,n,seed,adaptive=True):
     path=root/'passes.exr'
     sc.render.filepath=str(path.resolve())
     t=time.perf_counter()
-    bpy.ops.render.render(write_still=True)
+    for attempt in range(2):
+        if path.exists():
+            path.unlink()
+        bpy.context.view_layer.update()
+        status=bpy.ops.render.render(write_still=True)
+        if 'FINISHED' not in status:
+            raise RuntimeError('Cycles capture interrupted')
+        layer=bpy.context.view_layer.name
+        raw,meta=passes.unpack(path,layer)
+        path.unlink()
+        # Invalidate a stale persistent render session if its film retained
+        # the previous sample count at the same frame.
+        if int(meta.get(f'cycles.{layer}.samples',n))==n:
+            break
+        sc.render.use_persistent_data=False
+    else:
+        raise RuntimeError('Cycles did not honour the requested sample count')
     cost=time.perf_counter()-t
-    raw,_=passes.unpack(path,bpy.context.view_layer.name)
-    path.unlink()
     return raw,cost
 
 
-def measure_budget(sc,root,frame,budget,override):
+def measure_budget(sc,root,frame,budget,override,width=7,radius=1):
     # Measure the actual resolution and guides, using a 1 and 3 spp probe.
     if override:
         return dict(spp=override,manual=True)
     t0=time.perf_counter()
-    _,a=render(sc,frame,root,1,71)
+    import fusion
+    pilot,a=render(sc,frame,root,1,71)
+    t=time.perf_counter()
+    test=root/'pilot.npz'
+    passes.pack(test,pilot)
+    pilot=passes.load(test)
+    test.unlink()
+    fusion.prepare(pilot,None,[],width)
+    window={i:pilot for i in range(-radius,radius+1)}
+    test=root/'pilot.png'
+    fusion.png(test,fusion.display(fusion.resolve(0,window)[0]))
+    test.unlink()
+    post=time.perf_counter()-t
+    del pilot,window
     _,b=render(sc,frame,root,3,71)
     slope=max(.001,b/5,(b-a)/2)
     overhead=max(0.,b-3*slope)
-    target=max(1,min(8192,int((budget*.84-overhead)/slope)))
+    target=max(1,min(8192,int((budget*.94-overhead-post)/slope)))
     return dict(spp=target,manual=False,probe1=a,probe3=b,slope=slope,
-                estimated_render=target*slope+overhead,probe_seconds=time.perf_counter()-t0)
+                estimated_render=target*slope+overhead,post_estimate=post,
+                exceeds_budget=target*slope+overhead+post>budget,
+                probe_seconds=time.perf_counter()-t0)
 
 
 def static_scene(sc,root,frame,info,quality):
-    if not info['cache'] or (root/'fixed.npz').exists():
+    if not info['cache'] or ((root/'fixed.npz').exists() and (root/'fixed.json').exists()):
         return
     sc.frame_set(frame)
     t=time.perf_counter()
@@ -149,7 +180,7 @@ def static_scene(sc,root,frame,info,quality):
 
 def capture(sc,root,frame,info,retry=False):
     file=root/f'raw-{frame:06}.npz'
-    if file.exists() and not retry:
+    if file.exists() and file.with_suffix('.json').exists() and not retry:
         return
     start=time.perf_counter()
     seed=info['seed']+(0 if info['cache'] else (frame*1583)%10000019)

@@ -14,7 +14,7 @@ import tempfile
 
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
-VERSION=1
+VERSION=3
 
 
 def arguments(argv):
@@ -49,12 +49,16 @@ def arguments(argv):
 
 
 def fingerprint(a):
+    import bpy
     h=hashlib.sha256()
-    h.update(str(a.scene.resolve()).encode())
+    h.update(bpy.app.version_string.encode())
+    # The snapshot parent is a fresh temporary directory at every launch.
+    if a.scene.name!='capture.blend':
+        h.update(str(a.scene.resolve()).encode())
     with a.scene.open('rb') as f:
         for chunk in iter(lambda:f.read(1<<20),b''):
             h.update(chunk)
-    h.update(str((VERSION,a.device,a.seed,a.budget,a.samples,a.fixed_samples,a.cache,a.threads)).encode())
+    h.update(str((VERSION,a.device,a.seed,a.budget,a.samples,a.fixed_samples,a.cache,a.threads,a.patch,a.radius)).encode())
     return h.hexdigest()
 
 
@@ -80,6 +84,7 @@ def process(scene,a):
     import trace
     import passes
     import fusion
+    import projection
     dst=a.out.resolve()
     dst.mkdir(parents=True,exist_ok=True)
     if a.first<scene.frame_start or a.last>scene.frame_end:
@@ -94,12 +99,13 @@ def process(scene,a):
     if path.exists():
         info=json.loads(path.read_text())
     else:
-        info.update(cache=info['can_cache'] and a.cache!='off',seed=a.seed,budget=a.budget)
-        info.update(trace.measure_budget(scene,root,a.first,a.budget,a.samples))
+        info.update(cache=info['can_cache'] and a.cache!='off',seed=a.seed,budget=a.budget,
+                    project=info['can_project'] and a.cache!='off')
+        info.update(trace.measure_budget(scene,root,a.first,a.budget,a.samples,a.patch,a.radius))
         passes.write_json(path,info)
+    if info.get('exceeds_budget'):
+        print('WARNING: even one sample plus processing exceeds the requested budget',flush=True)
     passes.write_json(dst/'settings.json',dict(info,cache_key=cache_key,patch=a.patch,radius=a.radius))
-    trace.static_scene(scene,root,scene.frame_start,info,max(a.fixed_samples,info['spp']*4))
-    fixed=fusion.prepare_reference(root/'fixed.npz',a.patch)
     todo=[]
     for i in range(a.first,a.last+1):
         out=dst/f'{i:06}.png'
@@ -111,10 +117,32 @@ def process(scene,a):
                 (not a.baseline or (dst/f'input-{i:06}.png').exists())):
                 continue
         todo.append(i)
+    if not todo:
+        return info
+    trace.static_scene(scene,root,scene.frame_start,info,max(a.fixed_samples,info['spp']*4))
+    fixed=fusion.prepare_reference(root/'fixed.npz',a.patch)
+    if fixed is not None and not info['moving_ids']:
+        # A completely static shot needs exactly one pair of renders.
+        for frame in todo:
+            tick=time.perf_counter()
+            out=dst/f'{frame:06}.png'
+            if a.baseline:
+                fusion.png(dst/f'input-{frame:06}.png',fusion.display(fixed['rgb']))
+            if a.exr:
+                save_linear(out.with_suffix('.exr'),fixed['clean'])
+            fusion.png(out,fusion.display(fixed['clean']))
+            passes.write_json(out.with_suffix('.json'),dict(seconds=time.perf_counter()-tick,
+                frame=frame,config=[cache_key,a.patch,a.radius],static=True))
+        return info
+    plate=None
+    if info['project']:
+        projection.bake(scene,root)
+        plate=projection.open_plate(root)
     window={}
     traced=set()
     for frame in todo:
         tick=time.perf_counter()
+        (dst/f'{frame:06}.json').unlink(missing_ok=True)
         lo=max(scene.frame_start,frame-a.radius)
         hi=min(scene.frame_end,frame+a.radius)
         window={i:r for i,r in window.items() if lo<=i<=hi}
@@ -126,6 +154,8 @@ def process(scene,a):
                 traced.add(neighbour)
             raw=passes.load(root/f'raw-{neighbour:06}.npz')
             window[neighbour]=fusion.prepare(raw,fixed,info['moving_ids'],a.patch)
+            if plate is not None:
+                projection.transfer(window[neighbour],neighbour,plate)
         linear,report=fusion.resolve(frame,window)
         out=dst/f'{frame:06}.png'
         if a.baseline:

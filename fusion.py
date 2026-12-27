@@ -49,6 +49,8 @@ def route(cur,other,sign):
     reverse=other['flow'].reshape(-1,4)[dst]
     valid&=(np.abs(dx+sign*reverse[...,b])<1.25)&(np.abs(dy-sign*reverse[...,b+1])<1.25)
     valid&=cur['index']==other['index'].ravel()[dst]
+    if 'receiver' in cur and 'receiver' in other:
+        valid&=cur['receiver']==other['receiver'].ravel()[dst]
     depth=other['z'].ravel()[dst]
     valid&=np.abs(cur['z']-depth)<(.004+np.minimum(cur['z'],depth)*.018)
     n=other['normal'].reshape(-1,3)[dst]
