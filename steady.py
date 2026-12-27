@@ -29,6 +29,8 @@ def arguments(argv):
     parser.add_argument('--radius',type=int,default=1,choices=range(1,5))
     parser.add_argument('--patch',type=int,default=7,choices=range(3,21))
     parser.add_argument('--fixed-samples',type=int,default=20)
+    parser.add_argument('--sparse',action='store_true',help='Reduce isolated indirect-light changes')
+    parser.add_argument('--silhouettes',action='store_true',help='Estimate subpixel area on one-sample motion silhouettes')
     parser.add_argument('--cache',choices=('auto','off'),default='auto')
     parser.add_argument('--redo',action='store_true',help='Retrace the requested frame numbers')
     parser.add_argument('--exr',action='store_true',help='Also save scene-linear RGB OpenEXR')
@@ -58,7 +60,7 @@ def fingerprint(a):
     with a.scene.open('rb') as f:
         for chunk in iter(lambda:f.read(1<<20),b''):
             h.update(chunk)
-    h.update(str((VERSION,a.device,a.seed,a.budget,a.samples,a.fixed_samples,a.cache,a.threads,a.patch,a.radius)).encode())
+    h.update(str((VERSION,a.device,a.seed,a.budget,a.samples,a.fixed_samples,a.cache,a.threads,a.patch,a.radius,a.sparse,a.silhouettes)).encode())
     return h.hexdigest()
 
 
@@ -153,10 +155,12 @@ def process(scene,a):
                 trace.capture(scene,root,neighbour,info,a.redo and a.first<=neighbour<=a.last)
                 traced.add(neighbour)
             raw=passes.load(root/f'raw-{neighbour:06}.npz')
-            window[neighbour]=fusion.prepare(raw,fixed,info['moving_ids'],a.patch)
+            window[neighbour]=fusion.prepare(raw,fixed,info['moving_ids'],a.patch,sparse=a.sparse)
             if plate is not None:
                 projection.transfer(window[neighbour],neighbour,plate)
         linear,report=fusion.resolve(frame,window)
+        if a.silhouettes and info['spp']==1 and info['cache']:
+            linear=fusion.silhouettes(linear,window[frame])
         out=dst/f'{frame:06}.png'
         if a.baseline:
             fusion.png(dst/f'input-{frame:06}.png',fusion.display(window[frame]['rgb']))

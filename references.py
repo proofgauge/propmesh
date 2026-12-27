@@ -12,7 +12,7 @@ HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
 
 
-def reference_job(root,log,seconds,minimum):
+def reference_job(root,log,seconds,minimum,offset=0,stride=1):
     import numpy as np
     import bpy
     import passes
@@ -28,8 +28,17 @@ def reference_job(root,log,seconds,minimum):
     scene.cycles.use_animated_seed=False
     scene.cycles.use_adaptive_sampling=False
     scene.cycles.seed=93131
-    for j in range(1,97):
-        index=1+(j-1)*37%96
+    order=[1+x*37%96 for x in range(96)]
+    def complete(i):
+        return all((folder/f'{i:03}.{suffix}').is_file() for suffix in ('json','npy'))
+    # Optional extra CPU slots walk from the far end in disjoint lanes.
+    # Stop early where the forward job will take over.
+    indices=order if not offset else order[::-1][offset-1::stride]
+    for index in indices:
+        if offset:
+            free=next((j for j,k in enumerate(order) if not complete(k)),96)
+            if order.index(index)<free+5*stride:
+                break
         stamp=folder/f'{index:03}'
         if stamp.with_suffix('.json').exists() and stamp.with_suffix('.npy').exists():
             continue
@@ -40,7 +49,7 @@ def reference_job(root,log,seconds,minimum):
             elapsed=json.loads((root/'reference.json').read_text())['seconds']
             count=None
         else:
-            tmp=folder/'reference.exr'
+            tmp=folder/f'reference-{offset}.exr'
             scene.render.filepath=str(tmp)
             start=time.perf_counter()
             count=0
@@ -75,11 +84,11 @@ def reference_job(root,log,seconds,minimum):
         print(f'REF {index} {elapsed:.3f}s {count}',flush=True)
 
 
-def worker(root,threads,seconds,minimum):
-    log=root/'references.log'
+def worker(root,threads,seconds,minimum,offset=0,stride=1):
+    log=root/(f'references-{offset}.log' if offset else 'references.log')
     args=['blender','--factory-startup','-b','-t',str(threads),'--disable-autoexec',
           str(root/'scene.blend'),'--python-exit-code','1','-P',str(HERE/'references.py'),
-          '--',str(root),str(log),str(seconds),str(minimum)]
+          '--',str(root),str(log),str(seconds),str(minimum),str(offset),str(stride)]
     with log.open('ab',buffering=0) as out:
         return subprocess.Popen(args,stdout=out,stderr=subprocess.STDOUT)
 
@@ -87,7 +96,7 @@ def worker(root,threads,seconds,minimum):
 if __name__=='__main__':
     if 'bpy' in sys.modules:
         args=sys.argv[sys.argv.index('--')+1:]
-        reference_job(Path(args[0]),Path(args[1]),float(args[2]),int(args[3]))
+        reference_job(Path(args[0]),Path(args[1]),float(args[2]),int(args[3]),int(args[4]),int(args[5]))
     else:
         import argparse
         p=argparse.ArgumentParser()
@@ -96,8 +105,12 @@ if __name__=='__main__':
         p.add_argument('--threads',type=int,default=1)
         p.add_argument('--seconds',type=float,default=124.)
         p.add_argument('--minimum',type=int,default=12)
+        p.add_argument('--offset',type=int,default=0)
+        p.add_argument('--stride',type=int,default=1)
         a=p.parse_args()
-        jobs=[worker(a.root.resolve()/name,a.threads,a.seconds,a.minimum) for name in a.names]
+        if not 0<=a.offset<=a.stride or a.stride<1 or a.seconds<124 or a.minimum<12:
+            p.error('Invalid lane or insufficient reference quality')
+        jobs=[worker(a.root.resolve()/name,a.threads,a.seconds,a.minimum,a.offset,a.stride) for name in a.names]
         codes=[job.wait() for job in jobs]
         if any(codes):
             raise SystemExit(codes)

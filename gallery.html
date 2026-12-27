@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steady Render　光と動きの比較</title>
+<style>
+* {box-sizing:border-box}
+html {color-scheme:dark}
+body {background:#091117;color:#f7f0de;margin:0 auto;padding:28px clamp(14px,3vw,64px);font:16px/1.7 system-ui,sans-serif;max-width:1880px}
+header,.bar,nav {display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+header {justify-content:space-between;border-bottom:1px solid #273842;padding-bottom:14px}
+h1,h2,p,figure {margin:0}
+h1 {font:normal clamp(24px,3.4vw,46px) Georgia,serif;letter-spacing:.02em}
+h2 {font-size:1.1em;font-weight:500}
+small,figcaption,p {color:#b2c0c1;font-size:14px}
+span {color:#74e2cc}
+nav {gap:8px;padding:20px 0}
+button {cursor:pointer;font:inherit;letter-spacing:.06em;border:1px solid #32454e;border-radius:2px;background:#12212b;color:#e3e0d6;padding:.45em 1em}
+button[aria-pressed=true] {background:#74e2cc;color:#08191a;border-color:#74e2cc}
+button:hover,button:focus-visible {outline:2px solid #efd19e}
+.bar {padding:18px 0 10px;justify-content:space-between}
+video,img {display:block;width:100%;height:auto}
+video {aspect-ratio:20/9;background:#0f181f}
+figure {overflow:auto}
+img {min-width:1100px}
+figcaption {margin:10px 0}
+a {color:#74e2cc;text-decoration-thickness:1px;text-underline-offset:.25em}
+footer {border-top:1px solid #273842;margin-top:30px;padding:20px 0}
+</style>
+<header><h1>Steady Render</h1><small>1920 × 1080　/　24 fps　/　96 frames</small></header>
+<nav aria-label="場面">
+<button data-key="chamber" aria-pressed="true">01　灯と石壁</button>
+<button data-key="folio">02　本と葉影</button>
+<button data-key="grove">03　風と木立</button>
+<button data-key="letter">04　紙の文字</button>
+</nav>
+<video controls playsinline muted preload="metadata" src="chamber.mp4" aria-label="左から手本、通常のCycles、Steady の比較"></video>
+<div class="bar"><h2 id="focus">人物が通った後の石壁</h2><span id="numbers"></span></div>
+<p>左から、1枚に120秒を超えて描いた手本、通常のCycles、前後の光を使うSteadyです。上段は全体、下段は元の画素を等倍で切り出しました。誤差は動画にする前の全96枚で求めています。</p>
+<div class="bar"><h2>49コマ目の細部　×2</h2><a id="full" href="chamber-2x.png">元の大きさで開く ↗</a></div>
+<figure><img src="chamber-2x.png" alt="元の画素を2倍にした同じ領域の比較"></figure>
+<figcaption>小さな画面では左右にスクロールできます。動画を止めてから別の場面を選ぶと、同じ時刻で切り替わります。</figcaption>
+<footer><p><a href="QA.ja.md">検査結果</a>　 <a href="summary.csv">場面別の表</a>　 <a href="LIMITS.ja.md">残る課題</a>　 <a href="SOURCES.ja.md">参照先</a>　 <a href="直し方.md">直し方</a></p></footer>
+<script>
+const metrics=/*METRICS*/{};
+const notes={chamber:"人物が通った後の石壁",folio:"ページの上を横切る影と小さな文字",grove:"風に動く葉と空の境界",letter:"近づいていくカメラと細い筆画"};
+const player=document.querySelector("video");
+const buttons=document.querySelectorAll("button");
+function describe(key){
+  const r=metrics[key];
+  document.getElementById("numbers").textContent="平均誤差　通常 "+r[0]+" → Steady "+r[1]+"　（通常の "+r[2]+"％）";
+  document.getElementById("focus").textContent=notes[key];
+}
+buttons.forEach(button=>button.addEventListener("click",()=>{
+  const key=button.dataset.key;
+  const time=player.currentTime,playing=!player.paused;
+  buttons.forEach(b=>b.setAttribute("aria-pressed",b===button?"true":"false"));
+  player.onloadedmetadata=()=>{player.currentTime=Math.min(time,player.duration-1/24);if(playing)player.play()};
+  player.src=key+".mp4";
+  document.querySelector("img").src=document.getElementById("full").href=key+"-2x.png";
+  describe(key);
+}));
+describe("chamber");
+</script>
+</html>

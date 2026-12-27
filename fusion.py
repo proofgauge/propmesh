@@ -108,7 +108,7 @@ def light_model(signal,guide,width=8,phases=2):
     return out/total[:,:,None]
 
 
-def prepare(frame,fixed,moving,width=7,phases=2):
+def prepare(frame,fixed,moving,width=7,phases=2,sparse=False):
     base=frame['rgb']
     factor=responsivity(frame['albedo'])
     lit=base/factor
@@ -128,6 +128,9 @@ def prepare(frame,fixed,moving,width=7,phases=2):
         # carries too little light for a stable ratio.
         target=fixed['estimate']
         scale=(light+.003)/(low+.003)
+        if sparse:
+            support=paired_support(frame,fixed,receiver,width)
+            scale=1+(scale-1)*support[...,None]
         base=np.maximum(0,(target+.003)*scale-.003)
         confidence=np.minimum(1,(low@Y)*24)
         weight=(confidence*receiver)[...,None]
@@ -185,3 +188,54 @@ def resolve(center,window):
     if not np.isfinite(result).all():
         raise ArithmeticError('Check light transport and scene passes')
     return result,dict(mean_history=float(mass.mean()-1.),correspondences=links)
+
+
+def paired_support(frame,reference,receiver,width):
+    """Estimate confidence in a change using *path events*, never image colours.
+
+    A softly lit wall often has only a few divergent paths in a patch. Use a
+    summed area table of hit / miss events. Keep a fraction of even a sparse
+    bounce correction. Keep the full change for coherent shadow boundaries.
+    """
+    delta=(frame['rgb']-reference['rgb'])@Y
+    changed=(np.abs(delta)>.16*(.001+reference['rgb']@Y))&receiver
+    r=max(6,width)
+    m=np.pad(changed,r,mode='edge')
+    sat=np.zeros((m.shape[0]+1,m.shape[1]+1),dtype=np.int32)
+    np.cumsum(m,axis=0,out=sat[1:,1:])
+    np.cumsum(sat,axis=1,out=sat)
+    size=2*r+1
+    density=(sat[size:,size:]+sat[:-size,:-size]-sat[:-size,size:]-sat[size:,:-size])
+    t=np.clip((density.astype('f')/(size*size)-.16)/.21,0,1)
+    return .21+.79*t*t*(3-2*t)
+
+
+def silhouettes(linear,data,limit=.003):
+    """Approximate subpixel area on a one-sample moving depth contour.
+
+    Treat a grid crossing as a pair of complementary surface fragments.
+    A bend occupies about one additional 1/16-pixel triangle. Accumulate
+    the opposite fragment only at a depth cut with a moving side. No
+    convolution inside a surface and no temporal reuse across the cut.
+    """
+    z=data['z']
+    receiver=data['receiver']
+    acc=np.zeros_like(linear)
+    mass=np.zeros_like(z)
+    for direction in (0,1):
+        orth=1-direction
+        def nxt(a,sign=1):
+            return np.roll(a,sign,direction)
+        dz=nxt(z)-z
+        ok=(~(nxt(receiver)&receiver))&(np.abs(dz)>np.minimum(nxt(z),z)*limit)
+        if direction==0:
+            ok[0]=False
+        else:
+            ok[:,0]=False
+        left=np.roll(dz,1,orth)
+        right=np.roll(dz,-1,orth)
+        turns=(left*dz<=0).astype('f')+(right*dz<=0).astype('f')
+        area=(.13*(.52+.43*turns)*ok)
+        mass+=area+nxt(area,-1)
+        acc+=area[...,None]*nxt(linear)+nxt(area[...,None]*linear,-1)
+    return linear+np.minimum(1,.50/np.maximum(mass,.001))[...,None]*(acc-mass[...,None]*linear)

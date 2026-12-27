@@ -53,10 +53,12 @@ def process(d,wait=False):
                 time.sleep(1.5)
             start+=time.perf_counter()-pause
             data=passes.load(cache)
-            window[j]=f.prepare(data,fixed,info['moving_ids'],width)
+            window[j]=f.prepare(data,fixed,info['moving_ids'],width,sparse=key=='chamber')
             if plate:
                 projection.transfer(window[j],j,plate)
         linear,diag=f.resolve(i,window)
+        if key in ('chamber','grove'):
+            linear=f.silhouettes(linear,window[i])
         result=f.display(linear)
         diag['post_s']=time.perf_counter()-start
         atomic(out,result)
@@ -91,12 +93,20 @@ def check(d):
     curr=prev=None
     rows=[]
     wall=[]
+    top=[]
+    if d.name=='chamber':
+        with np.load(d/'cache/fixed.npz') as bg:
+            fixed=bg['index']
+        visible=np.ones_like(fixed,dtype=bool)
     for i in range(1,N+1):
         result=np.load(dest/f'{i:03}.npy')
         data=json.loads((dest/f'{i:03}.json').read_text())
         assert result.shape==(1080,1920,3) and result.dtype==np.uint8
         if d.name=='chamber':
             wall.append(result[WALL]@f.Y)
+            top.append(result[:144]@f.Y)
+            with np.load(d/f'cache/raw-{i:06}.npz') as curr_index:
+                visible&=curr_index['index']==fixed
         lum=result@f.Y
         delta=np.abs(lum-curr) if i>1 else np.zeros_like(lum)
         r=dict(frame=i,mean=float(lum.mean()),mad=float(delta.mean()),
@@ -124,13 +134,22 @@ def check(d):
                  peaks=unusual.tolist(),flashes=flash,uncovered=sum(r['revealed'] for r in rows),
                  stale=sum(r['stale'] for r in rows))
     if wall:
-        values=np.array(wall)
-        summary.update(wall_mean_std=float(np.std(values.mean(axis=(1,2)))),
-                       wall_pixel_std_mean=float(np.mean(values.std(axis=0))),
-                       wall_pixel_std_p95=float(np.percentile(values.std(axis=0),95)))
+        # Keep the original window, including its obstruction report. Only
+        # a wall point that stayed visible throughout measures wall noise.
+        # Also audit a second, full-width strip with NO allowed occluders.
+        original=np.array(wall)
+        assert visible[:144].all() and visible[WALL].any()
+        summary.update(unmasked_change_including_walker=float(original.mean((1,2)).std()))
+        for name,values in [('wall',original[:,visible[WALL]]),
+                            ('upper',np.array(top).reshape(N,-1))]:
+            sigma=values.std(axis=0)
+            summary[name+'_pixels']=int(values.shape[1])
+            summary[name+'_mean_std']=float(np.std(values.mean(axis=1)))
+            summary[name+'_pixel_std_mean']=float(np.mean(sigma))
+            summary[name+'_pixel_std_p95']=float(np.percentile(sigma,95))
     print(d.name,summary,flush=True)
     passes.write_json(out/(d.name+'.json'),summary)
-    if summary['peaks'] or flash or summary['stale'] or summary.get('wall_mean_std',0)>.5:
+    if summary['peaks'] or flash or summary['stale'] or any(v>.5 for k,v in summary.items() if '_std' in k):
         raise RuntimeError('Temporal test failed')
 
 

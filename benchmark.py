@@ -74,7 +74,7 @@ def calibrate(d,tmp):
     window={}
     def prepare(src,i):
         data=passes.load(src/f'raw-{i:06}.npz')
-        window[i]=f.prepare(data,fixed,info['moving_ids'],width)
+        window[i]=f.prepare(data,fixed,info['moving_ids'],width,sparse=d.name=='chamber')
         if plate is not None:
             projection.transfer(window[i],i,plate)
     # Each frame enters the sliding window once. Charge exactly one new entry.
@@ -84,7 +84,10 @@ def calibrate(d,tmp):
     cpu=time.process_time()
     trace.capture(sc,tmp,49,info)
     prepare(tmp,49)
-    out=f.display(f.resolve(49,window)[0])
+    linear=f.resolve(49,window)[0]
+    if d.name in ('chamber','grove'):
+        linear=f.silhouettes(linear,window[49])
+    out=f.display(linear)
     f.png(tmp/'output.png',out)
     steady_cpu=time.process_time()-cpu
     steady_wall=time.perf_counter()-wall
