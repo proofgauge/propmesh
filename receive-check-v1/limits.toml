@@ -1,0 +1,60 @@
+# 入力と計算の上限。各フォルダ別、時間は二組の合計。
+[limits]
+file_bytes = 50000000
+folder_bytes = 250000000
+path_depth = 64
+files = 5000
+archive_bytes = 150000000
+archive_depth = 2
+archive_members = 2500
+text_bytes = 16000000
+memory_mb = 2400
+seconds = 280
+pixels = 8000000
+triangles = 1800000
+parts = 600
+points = 16000000
+issues = 1000
+
+[security]
+encoded_run = 96
+hidden = '[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\u00ad\u0000]'
+names = '(?i)(\.(exe|dll|dylib|pyd|so|scr|lnk|com|cmd|bat|vbs|msi|sh[.]txt|pem|key|class|jar|wasm|pkl|pickle|pyc)$|(?:^|/)(\.env(?:\..*)?|id_rsa|\.ssh|\.\.|\.gitmodules)(?:$|/)|\.(jpg|png|pdf|mp4|gif|txt)\.(py|js|sh)$|[ .]$)'
+network = '(?i)\b(requests?\.(session|get|request|post|head|put)|urlopen|urlretrieve|urllib3?\.|httpx\.|aiohttp\.|socket\b|connect\s*\(|websocket|xmlhttprequest|fetch\s*\(|axios\.|sendBeacon|curl\b|wget\b|netcat\b|invoke-webrequest|https?\.(get|request)|tcpclient|downloadstring)'
+launch = '(?i)\b(subprocess\b|popen\b|system\s*\(|exec(v|l|ve|file|vp|le|vpe)?\s*\(|spawn\w*\s*\(|fork\s*\(|child_process|start-process|createprocess|processbuilder|runtime\.getruntime|shell_execute|runpy\.)'
+write = '(?i)(\b(writeFile\w*|write_text|write_bytes|chmod|chown|rename|unlink|rmdir|rmtree|remove|copyfile|copy2|symlink|mkdir|makedirs|touch|save|openSync|open|fopen|ofstream|unlinkat|os\.replace)\b|\b(rm|mv|cp|tee|del|echo)\s|>>?)'
+archives = ['.zip','.whl','.jar']
+asset_types = ['.png','.jpg','.jpeg','.webp','.gif','.tif','.tiff','.svg','.hdr','.exr','.mp4','.webm','.wav','.ogg','.mp3','.flac','.ttf','.otf','.woff2','.obj','.mtl','.glb','.gltf','.ply','.stl','.fbx','.blend','.usd','.usdz','.npz','.npy','.motion.json','.motion.csv','.mesh.json']
+unsupported_geometry = ['.ply','.stl','.fbx','.blend','.gltf','.usd','.usdz']
+allowed = ['CC0','CC0-1.0','https://creativecommons.org/publicdomain/zero/1.0/']
+generated = 'generated'
+code_suffixes = ['.py','.js','.jsx','.ts','.tsx','.sh','.bash','.c','.cc','.cpp','.rs','.java','.cs','.hpp','.h','.mjs','.cjs','.rb','.go','.php','.ps1','.bat','.cmd']
+[shape]
+floor_m = 0.0
+up_obj = 'z'
+up_glb = 'y'
+float_m = 0.01
+sink_m = 0.003
+overlap_m = 0.003
+overlap_m3 = 0.000000001
+span_min_m = 0.0001
+span_max_m = 1000.0
+scale_error = 0.05
+max_kg = 2000000.0
+require_mass = false
+require_closed = true
+[motion]
+slip_m = 0.01
+jump_m = 0.107
+bend_m = 0.065
+flash_step = 0.06
+still_step_m = 0.0001
+stop_s = 0.5
+fps = 24
+require_contact = true
+require_light = true
+[compare]
+image = 'view.png'
+metadata = 'view.json'
+require_images = false
+require_metadata = false
