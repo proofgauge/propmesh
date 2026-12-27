@@ -1,0 +1,642 @@
+[
+  {
+    "no": 1,
+    "slug": "brazier",
+    "label": "浅いかまど",
+    "mm": [
+      432,
+      432,
+      152
+    ],
+    "measured": "xyz",
+    "met": 250786,
+    "accession": "19.192.53",
+    "object": "Terracotta brazier",
+    "date": "ca. 550 BCE",
+    "notes": "土の火鉢を携帯炉に見立て、炭と煤を加えた"
+  },
+  {
+    "no": 2,
+    "slug": "grinder",
+    "label": "挽き石",
+    "mm": [
+      114,
+      74,
+      30
+    ],
+    "measured": "xyz",
+    "met": 478927,
+    "accession": "25.10.23.145",
+    "object": "Grinding Stone",
+    "date": "4th–7th century",
+    "notes": "手で動かす上石"
+  },
+  {
+    "no": 3,
+    "slug": "bowl",
+    "label": "こね鉢",
+    "mm": [
+      330,
+      330,
+      210
+    ],
+    "measured": "xyz",
+    "met": 552564,
+    "accession": "28.3.178",
+    "object": "Bowl",
+    "date": "525–343 BCE",
+    "notes": "深鉢を使った想定"
+  },
+  {
+    "no": 4,
+    "slug": "hydria",
+    "label": "水がめ",
+    "mm": [
+      302,
+      283,
+      464
+    ],
+    "measured": "xyz",
+    "met": 245564,
+    "accession": "90.9.37",
+    "object": "Terracotta Hadra hydria (water jar)",
+    "date": "ca. 213 BCE",
+    "notes": "胴径283、耳を含む幅302"
+  },
+  {
+    "no": 5,
+    "slug": "flask",
+    "label": "油つぼ",
+    "mm": [
+      115,
+      94,
+      160
+    ],
+    "measured": "xz",
+    "met": 250092,
+    "accession": "17.194.866",
+    "object": "Terracotta flask",
+    "date": "ca. 2nd–3rd century CE",
+    "notes": "用途を油入れと仮定"
+  },
+  {
+    "no": 6,
+    "slug": "plate",
+    "label": "皿",
+    "mm": [
+      172,
+      172,
+      49
+    ],
+    "measured": "xyz",
+    "met": 250094,
+    "accession": "17.194.868",
+    "object": "Terracotta plate",
+    "date": "ca. 60–150 CE",
+    "notes": "赤い化粧土と脚"
+  },
+  {
+    "no": 7,
+    "slug": "cup",
+    "label": "片手杯",
+    "mm": [
+      139,
+      110,
+      110
+    ],
+    "measured": "yz",
+    "met": 250909,
+    "accession": "20.27",
+    "object": "Terracotta one-handled cup",
+    "date": "late 1st century CE",
+    "notes": "取手を含まない径110"
+  },
+  {
+    "no": 8,
+    "slug": "basket",
+    "label": "小かご",
+    "mm": [
+      85,
+      79,
+      49
+    ],
+    "measured": "x",
+    "met": 545762,
+    "accession": "20.2.19",
+    "object": "Basket",
+    "date": "ca. 1st century BCE–4th century CE",
+    "notes": "草の編み目と赤い縁"
+  },
+  {
+    "no": 9,
+    "slug": "spoon",
+    "label": "木のさじ",
+    "mm": [
+      190,
+      43,
+      14
+    ],
+    "measured": "xyz",
+    "met": 474940,
+    "accession": "14.1.468",
+    "object": "Spoon",
+    "date": "580–640",
+    "notes": "幅のある柄尻"
+  },
+  {
+    "no": 10,
+    "slug": "sieve",
+    "label": "ふるい",
+    "mm": [
+      232,
+      196,
+      58
+    ],
+    "measured": "xyz",
+    "met": 474935,
+    "accession": "14.1.461",
+    "object": "Sieve",
+    "date": "580–640",
+    "notes": "曲がりのある楕円枠"
+  },
+  {
+    "no": 11,
+    "slug": "salt",
+    "label": "塩袋",
+    "mm": [
+      114,
+      64,
+      190
+    ],
+    "measured": "xz",
+    "met": 552560,
+    "accession": "31.3.111a",
+    "object": "Linen bag",
+    "date": "525–343 BCE",
+    "notes": "麻袋に塩を入れたと仮定"
+  },
+  {
+    "no": 12,
+    "slug": "bread",
+    "label": "パン",
+    "mm": [
+      210,
+      210,
+      60
+    ],
+    "measured": "xyz",
+    "met": 548984,
+    "accession": "36.3.73",
+    "object": "Loaf of Bread",
+    "date": "ca. 1491–1473 BCE",
+    "notes": "保存されたパンを焼きたての色に戻した想定"
+  },
+  {
+    "no": 13,
+    "slug": "figs",
+    "label": "いちじくの鉢",
+    "mm": [
+      130,
+      130,
+      65
+    ],
+    "measured": "xyz",
+    "met": 548795,
+    "accession": "27.3.415",
+    "object": "Bowl of Figs",
+    "date": "ca. 1473–1458 BCE",
+    "notes": "計測は鉢単位、果実を戻した想定"
+  },
+  {
+    "no": 14,
+    "slug": "grapes",
+    "label": "ぶどうといちじくの鉢",
+    "mm": [
+      125,
+      125,
+      60
+    ],
+    "measured": "xyz",
+    "met": 549109,
+    "accession": "27.3.418",
+    "object": "Bowl of Grapes and Figs",
+    "date": "ca. 1473–1458 BCE",
+    "notes": "鉢単位、果皮の粉を再現"
+  },
+  {
+    "no": 15,
+    "slug": "lamp1",
+    "label": "土の灯・1世紀",
+    "mm": [
+      140,
+      89,
+      48
+    ],
+    "measured": "xyz",
+    "met": 252893,
+    "accession": "27.94.3",
+    "object": "Terracotta oil lamp",
+    "date": "ca. A.D 50‒90",
+    "notes": "円い肩と小さい給油口"
+  },
+  {
+    "no": 16,
+    "slug": "lamp7",
+    "label": "土の灯・7世紀型",
+    "mm": [
+      105,
+      60,
+      37
+    ],
+    "measured": "xyz",
+    "met": 453617,
+    "accession": "97.4.106",
+    "object": "Lamp",
+    "date": "6th–7th century",
+    "notes": "6〜7世紀の洋梨形"
+  },
+  {
+    "no": 17,
+    "slug": "stand",
+    "label": "灯台",
+    "mm": [
+      287,
+      287,
+      1295
+    ],
+    "measured": "z",
+    "met": 248087,
+    "accession": "08.258.15",
+    "object": "Bronze candelabrum (lamp stand)",
+    "date": "ca. 1st century CE",
+    "notes": "三脚と受皿"
+  },
+  {
+    "no": 18,
+    "slug": "tongs",
+    "label": "火ばさみ",
+    "mm": [
+      830,
+      89,
+      31
+    ],
+    "measured": "x",
+    "met": 236807,
+    "accession": "68.141.158",
+    "object": "Tongs (part of a set)",
+    "date": "ca. 1675",
+    "notes": "近世の比較例"
+  },
+  {
+    "no": 19,
+    "slug": "coal",
+    "label": "炭かご",
+    "mm": [
+      580,
+      580,
+      460
+    ],
+    "measured": "xyz",
+    "met": 544843,
+    "accession": "30.3.16a, b",
+    "object": "Basket",
+    "date": "ca. 1525–1504 BCE",
+    "notes": "籠の蓋を外して炭を加えた想定"
+  },
+  {
+    "no": 20,
+    "slug": "table",
+    "label": "低い食卓",
+    "mm": [
+      630,
+      310,
+      450
+    ],
+    "measured": "xyz",
+    "met": 544802,
+    "accession": "14.10.5",
+    "object": "Table",
+    "date": "ca. 1640–1500 BCE",
+    "notes": "縁取りした天板"
+  },
+  {
+    "no": 21,
+    "slug": "stool",
+    "label": "腰かけ",
+    "mm": [
+      415,
+      405,
+      395
+    ],
+    "measured": "xyz",
+    "met": 561517,
+    "accession": "14.10.4",
+    "object": "Stool",
+    "date": "ca. 1850–1640 B.C.",
+    "notes": "編み座を補った想定"
+  },
+  {
+    "no": 22,
+    "slug": "box",
+    "label": "木箱",
+    "mm": [
+      149,
+      73,
+      54
+    ],
+    "measured": "xyz",
+    "met": 454698,
+    "accession": "26.3.82a, b",
+    "object": "Box",
+    "date": "7th century",
+    "notes": "木の留め具と蓋"
+  },
+  {
+    "no": 23,
+    "slug": "spindle",
+    "label": "糸つむぎ",
+    "mm": [
+      95,
+      30,
+      30
+    ],
+    "measured": "xyz",
+    "met": 447829,
+    "accession": "26.3.201",
+    "object": "Drop Spindle",
+    "date": "2nd–7th century",
+    "notes": "紡錘と巻いた糸"
+  },
+  {
+    "no": 24,
+    "slug": "chisel",
+    "label": "たがね",
+    "mm": [
+      212,
+      26,
+      26
+    ],
+    "measured": "xyz",
+    "met": 574769,
+    "accession": "13.180.29",
+    "object": "Chisel",
+    "date": "ca. 1200–30 BCE",
+    "notes": "軸径と長さ"
+  },
+  {
+    "no": 25,
+    "slug": "mallet",
+    "label": "木づち",
+    "mm": [
+      148,
+      148,
+      259
+    ],
+    "measured": "xyz",
+    "met": 552480,
+    "accession": "13.180.32",
+    "object": "Mallet",
+    "date": "ca. 1200–30 BCE",
+    "notes": "柄の径32"
+  },
+  {
+    "no": 26,
+    "slug": "saw",
+    "label": "のこぎり",
+    "mm": [
+      380,
+      83,
+      19
+    ],
+    "measured": "x",
+    "met": 547588,
+    "accession": "25.3.120",
+    "object": "Saw from a foundation deposit",
+    "date": "ca. 1473–1458 BCE",
+    "notes": "刃幅41、細歯を加えた"
+  },
+  {
+    "no": 27,
+    "slug": "net",
+    "label": "漁網",
+    "mm": [
+      280,
+      84,
+      80
+    ],
+    "measured": "x",
+    "met": 552467,
+    "accession": "25.3.225",
+    "object": "Fish Net",
+    "date": "1st century CE ?",
+    "notes": "巻いて束ねた状態"
+  },
+  {
+    "no": 28,
+    "slug": "sinker",
+    "label": "網のおもり",
+    "mm": [
+      81,
+      43,
+      23
+    ],
+    "measured": "x",
+    "met": 568456,
+    "accession": "22.1.782",
+    "object": "Fish net weight",
+    "date": "ca. 1300–1080 BCE",
+    "notes": "中央に縄を巻く溝"
+  },
+  {
+    "no": 29,
+    "slug": "rope",
+    "label": "縄",
+    "mm": [
+      635,
+      52,
+      40
+    ],
+    "measured": "xz",
+    "met": 475030,
+    "accession": "14.1.565",
+    "object": "Rope Fragment",
+    "date": "580–640",
+    "notes": "直径40、短い撚り縄"
+  },
+  {
+    "no": 30,
+    "slug": "balance",
+    "label": "天びん",
+    "mm": [
+      214,
+      51,
+      174
+    ],
+    "measured": "xyz",
+    "met": 473394,
+    "accession": "14.2.2a-e",
+    "object": "Wooden Box with Bronze Balance Scale",
+    "date": "500–600",
+    "notes": "組み立て時の秤のみ、箱は省いた"
+  },
+  {
+    "no": 31,
+    "slug": "weight",
+    "label": "分銅",
+    "mm": [
+      23,
+      23,
+      5
+    ],
+    "measured": "xyz",
+    "met": 473643,
+    "accession": "2002.213.7",
+    "object": "Copper-Alloy Balance Weight with a Cross in a Wreath",
+    "date": "5th–6th century",
+    "notes": "銅合金の角形"
+  },
+  {
+    "no": 32,
+    "slug": "bag",
+    "label": "荷袋",
+    "mm": [
+      393,
+      168,
+      370
+    ],
+    "measured": "xz",
+    "met": 446617,
+    "accession": "14.1.230",
+    "object": "Bag",
+    "date": "7th century",
+    "notes": "中身を詰めた想定、提げ紐は畳んだ"
+  },
+  {
+    "no": 33,
+    "slug": "staff",
+    "label": "杖",
+    "mm": [
+      1050,
+      33,
+      32
+    ],
+    "measured": "x",
+    "met": 554319,
+    "accession": "12.181.220",
+    "object": "Staff",
+    "date": "ca. 1550–1300 BCE",
+    "notes": "手擦れと石突"
+  },
+  {
+    "no": 34,
+    "slug": "sandal",
+    "label": "サンダル",
+    "mm": [
+      290,
+      85,
+      48
+    ],
+    "measured": "xy",
+    "met": 548292,
+    "accession": "25.3.224a, b",
+    "object": "Funerary Sandals",
+    "date": "1st century CE ?",
+    "notes": "一足のうち片側、幅は台の最大幅"
+  },
+  {
+    "no": 35,
+    "slug": "horn",
+    "label": "角笛",
+    "mm": [
+      582,
+      60,
+      203
+    ],
+    "measured": "xy",
+    "met": 503949,
+    "accession": "89.4.2899",
+    "object": "Shofar",
+    "date": "18th century (?)",
+    "notes": "展示の長軸を横置きした。口の径60"
+  },
+  {
+    "no": 36,
+    "slug": "incense",
+    "label": "香皿",
+    "mm": [
+      254,
+      82,
+      40
+    ],
+    "measured": "x",
+    "met": 246907,
+    "accession": "00.13.6",
+    "object": "Bronze batillum (incense shovel)",
+    "date": "late 1st–early 2nd century CE",
+    "notes": "柄のある香用の受け皿"
+  },
+  {
+    "no": 37,
+    "slug": "sword",
+    "label": "鞘入りの剣",
+    "mm": [
+      498,
+      67,
+      22
+    ],
+    "measured": "xyz",
+    "met": 470298,
+    "accession": "1999.94a-d",
+    "object": "Sword and Scabbard",
+    "date": "ca. 60 BCE",
+    "notes": "鞘と柄を一体表示"
+  },
+  {
+    "no": 38,
+    "slug": "spear",
+    "label": "やり",
+    "mm": [
+      2330,
+      95,
+      39
+    ],
+    "measured": "xy",
+    "met": 26796,
+    "accession": "14.25.394",
+    "object": "Spear",
+    "date": "15th century",
+    "notes": "穂の長さ502、欧州の比較例"
+  },
+  {
+    "no": 39,
+    "slug": "helmet",
+    "label": "かぶと",
+    "mm": [
+      200,
+      219,
+      235
+    ],
+    "measured": "xyz",
+    "met": 27399,
+    "accession": "62.82",
+    "object": "Helmet",
+    "date": "5th century",
+    "notes": "リベット留めの鉢"
+  },
+  {
+    "no": 40,
+    "slug": "die",
+    "label": "さいころ",
+    "mm": [
+      17,
+      17,
+      17
+    ],
+    "measured": "xy",
+    "met": 246446,
+    "accession": "96.9.450",
+    "object": "Ivory die",
+    "date": "ca. 1st–3rd century CE",
+    "notes": "目のくぼみと輪"
+  }
+]
