@@ -53,9 +53,10 @@ def process(d,wait=False):
                 time.sleep(1.5)
             start+=time.perf_counter()-pause
             data=passes.load(cache)
-            window[j]=f.prepare(data,fixed,info['moving_ids'],width,sparse=key=='chamber')
-            if plate:
-                projection.transfer(window[j],j,plate)
+            if plate is not None:
+                window[j]=projection.prepare(data,j,plate,width)
+            else:
+                window[j]=f.prepare(data,fixed,info['moving_ids'],width,sparse=key=='chamber')
         linear,diag=f.resolve(i,window)
         if key in ('chamber','grove'):
             linear=f.silhouettes(linear,window[i])

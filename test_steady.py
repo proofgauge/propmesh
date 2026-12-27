@@ -62,6 +62,39 @@ class TestTransport(unittest.TestCase):
         result,_=f.resolve(0,{0:g})
         np.testing.assert_array_equal(result,g['rgb'])
 
+    def test_silhouette_inside_unchanged(self):
+        a=plane()
+        a['rgb'][:,:13]=.9
+        a['receiver']=a['index']==0
+        a['z'][:,:13]=.4
+        result=f.silhouettes(a['rgb'],a)
+        np.testing.assert_array_equal(result[:,:12],a['rgb'][:,:12])
+        np.testing.assert_array_equal(result[:,14:],a['rgb'][:,14:])
+        self.assertTrue((result[:,12:14]!=a['rgb'][:,12:14]).all())
+
+    def test_sparse_support(self):
+        a,r=plane(),plane()
+        def support():
+            return f.paired_support(a,r,a['index']>0,7)
+        np.testing.assert_allclose(support(),.21)
+        a['rgb'][:]=.85
+        np.testing.assert_allclose(support(),1.,atol=1e-5)
+
+    def test_projection_identity(self):
+        import projection
+        a=plane(33,31)
+        a['albedo'][:,::2]=(.4,.12,.07)
+        a['rgb']=a['albedo']*.2
+        mat=np.eye(4)
+        mat[3,3]=0
+        mat[3,2]=-1
+        mat[2,3]=-1
+        camera=dict(world=np.eye(4).tolist(),p=mat.tolist())
+        plate=dict(a,meta=dict(anchor=1,frames={'1':camera}))
+        data=projection.prepare(a,1,plate,5)
+        np.testing.assert_allclose(data['factor']*data['light'],a['rgb'],atol=1e-5)
+        self.assertTrue(np.isfinite(data['light']).all())
+
     def test_response(self):
         x=f.display(np.float32([-.05,0,.0031308,.5,1.,2.]))
         self.assertEqual(list(x),[0,0,10,188,255,255])

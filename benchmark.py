@@ -74,9 +74,10 @@ def calibrate(d,tmp):
     window={}
     def prepare(src,i):
         data=passes.load(src/f'raw-{i:06}.npz')
-        window[i]=f.prepare(data,fixed,info['moving_ids'],width,sparse=d.name=='chamber')
         if plate is not None:
-            projection.transfer(window[i],i,plate)
+            window[i]=projection.prepare(data,i,plate,width)
+        else:
+            window[i]=f.prepare(data,fixed,info['moving_ids'],width,sparse=d.name=='chamber')
     # Each frame enters the sliding window once. Charge exactly one new entry.
     for i in (48,50):
         prepare(root,i)

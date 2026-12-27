@@ -45,7 +45,7 @@ def open_plate(root):
     return data
 
 
-def transfer(data,frame,plate):
+def transfer(data,frame,plate,accepted=None):
     """Project the current camera ray to the fixed view. Integrate the reference
     material footprint; history always requires a depth and orientation match.
     Geometry edges that fail visibility keep the current sample.
@@ -102,12 +102,54 @@ def transfer(data,frame,plate):
             irradiated+=coeff[...,None]*plate['rgb'][where]
             confidence+=coeff
         ok=confidence>.77
-        data['factor'][sl][ok]=np.maximum(.025,material[ok]/confidence[ok,None])
+        if accepted is not None:
+            accepted[sl]=ok
+        # If one display pixel projects to nearly one texel, the four
+        # texels alone overestimate coverage of the brighter surface.
+        # Recover the current primary hit at a weight set by the local
+        # horizontal footprint. Leave the plate's irradiance unchanged.
+        projected=np.maximum(.025,material[ok]/confidence[ok,None])
+        pitch=(sw/w*a['p'][0][0]/b['p'][0][0])*(z[ok]/expected[ok])
+        now=np.maximum(.025,data['albedo'][sl][ok])
+        influence=.07+.195*np.clip((1.39-pitch)/.20,0,1)
+        influence*=np.clip(1-np.mean(np.abs(projected-now),axis=1)/.72,0,1)
+        data['factor'][sl][ok]=projected+(now-projected)*influence[:,None]
         # The high-resolution plate contributes its incident light as
         # well. This retains subpixel shadowing of raised print and seams.
         data['light'][sl][ok]=irradiated[ok]/np.maximum(.025*confidence[ok,None],material[ok])
         valid_count+=int(np.count_nonzero(ok))
     return valid_count/(w*h)
+
+
+def prepare(data,frame,plate,width):
+    """Fit the incident light only in tiles with holes in the projection."""
+    import fusion
+    h,w=data['z'].shape
+    use=np.zeros((h,w),bool)
+    factor=fusion.responsivity(data['albedo'])
+    lit=data['rgb']/factor
+    data['factor']=factor
+    data['light']=np.empty_like(lit)
+    fraction=transfer(data,frame,plate,use)
+    if fraction<.95:
+        data['light'][~use]=np.maximum(0,fusion.light_model(lit,data,width)[~use])
+        return data
+    # Align the patch grid globally. One patch of context on each side
+    # covers every contributing cell in both shifted fits.
+    size=12*width
+    for y in range(0,h,size):
+        for x in range(0,w,size):
+            sl=np.s_[y:y+size,x:x+size]
+            missing=~use[sl]
+            if not missing.any():
+                continue
+            x0,y0=max(0,x-width),max(0,y-width)
+            extended=np.s_[y0:y+size+width,x0:x+size+width]
+            local={k:data[k][extended] for k in ('normal','index')}
+            tile=fusion.light_model(lit[extended],local,width)
+            tile=tile[y-y0:y-y0+size,x-x0:x-x0+size]
+            data['light'][sl][missing]=np.maximum(0,tile[missing])
+    return data
 
 
 if __name__=='__main__':

@@ -14,7 +14,7 @@ import tempfile
 
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
-VERSION=3
+VERSION=4
 
 
 def arguments(argv):
@@ -155,9 +155,10 @@ def process(scene,a):
                 trace.capture(scene,root,neighbour,info,a.redo and a.first<=neighbour<=a.last)
                 traced.add(neighbour)
             raw=passes.load(root/f'raw-{neighbour:06}.npz')
-            window[neighbour]=fusion.prepare(raw,fixed,info['moving_ids'],a.patch,sparse=a.sparse)
             if plate is not None:
-                projection.transfer(window[neighbour],neighbour,plate)
+                window[neighbour]=projection.prepare(raw,neighbour,plate,a.patch)
+            else:
+                window[neighbour]=fusion.prepare(raw,fixed,info['moving_ids'],a.patch,sparse=a.sparse)
         linear,report=fusion.resolve(frame,window)
         if a.silhouettes and info['spp']==1 and info['cache']:
             linear=fusion.silhouettes(linear,window[frame])
