@@ -1,0 +1,13 @@
+{
+ "floor_mm": 5.0,
+ "overlap_mm": 3.0, "overlap_px": 5, "visible_px": 8,
+ "reverse_deg": 13, "flexion_deg": 114, "grip_mm": 12, "contact_count": 2,
+ "hands": 2, "feet": 2, "slide_mm": 18, "toe_deg": 42, "balance_mm": 65,
+ "jump_mm": 185, "stretch_pct": 5, "idle_s": 2.0, "still_mm": 0.8, "identity_changes": 0,
+ "clip_px": 1, "cover_pct": 32, "pillar_px": 3, "roll_deg": 4, "camera_m": 1.12,
+ "contrast": 0.033, "low_luma": 0.009, "high_luma": 0.988, "clipped_pct": 74,
+ "shadow_deg": 19, "body_min_m": 1.35, "body_max_m": 2.21,
+ "door_min": 0.94, "door_max": 1.66, "chair_min": 0.16, "chair_max": 0.37,
+ "cup_min": 0.028, "cup_max": 0.156,
+ "copies": 5, "bearing_deg": 7, "spacing_cv": 0.19, "line_mm": 110
+}

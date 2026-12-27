@@ -1,0 +1,17 @@
+{
+  "camera": {
+    "eye": [0, -5.2, 1.37], "target": [0, 0, 1.04],
+    "up": [0, 0, 1], "vfov": 32, "roll": 0,
+    "width": 960, "height": 540, "near": 0.02
+  },
+  "main": "A",
+  "light": {"to_light": [-0.67, -0.616, 1], "ambient": 0.377, "direct": 0.77, "exposure": 1},
+  "nodes": {
+    "floor": {"role": "floor"},
+    "table": {"role": "table"},
+    "goblet": {"role": "cup", "support": "table"},
+    "A-head": {"role": "head", "actor": "A"},
+    "A-tunic": {"role": "body", "actor": "A"},
+    "A-footL": {"role": "foot", "actor": "A", "support": "floor"}
+  }
+}
