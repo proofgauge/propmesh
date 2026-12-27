@@ -1,5 +1,7 @@
 # propmesh
 
+[Blender Cycles 用の素材 56 種と画像出力](materials/README.md) · [確認用 ZIP](preview/materials-v1.zip) · [直し方](直し方.md)
+
 **Commercial-use, MIT-licensed procedural 3D modular urban, architectural, and sci-fi props mesh generator** with valid **binary glTF 2.0 (`.glb`)** and **Wavefront (`.obj` + `.mtl`)** export, a CPU-only dark-studio turntable renderer, and a dark-mode local web studio.
 
 Completes the `proofgauge` commercial-use procedural 3D `.glb` ecosystem alongside [citymesh](https://github.com/proofgauge/citymesh), [terramesh](https://github.com/proofgauge/terramesh), [floramesh](https://github.com/proofgauge/floramesh), and [mechmesh](https://github.com/proofgauge/mechmesh).

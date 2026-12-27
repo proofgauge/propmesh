@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>素材見本帖</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f4f1ea;--ink:#242923;--accent:#8a4023;--muted:#656659;--line:#c8c7ba}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,sans-serif}
+main{max-width:1290px;width:92%;margin:0 auto 6rem}
+header{display:flex;align-items:end;justify-content:space-between;border-bottom:2px solid var(--ink);padding:2.5rem 0 1.4rem;margin-bottom:1rem}
+h1,h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;line-height:1.35;margin:.3em 0}
+h1{font-size:clamp(2.1rem,5vw,4rem);letter-spacing:.08em}
+h2{font-size:1.32rem}
+header span,small,code{font-family:ui-monospace,monospace;font-size:.85rem;color:var(--muted)}
+header span{letter-spacing:.16em;color:var(--accent)}
+button,select,input{font:inherit;accent-color:var(--accent)}
+nav, .tools{display:flex;gap:.55rem 1.1rem;align-items:center;flex-wrap:wrap}
+button,select{cursor:pointer;background:transparent;color:var(--ink);padding:.45em 1em;border:1px solid var(--line);border-radius:4px}
+button[aria-current="page"],button.primary{color:white;background:var(--ink);border-color:var(--ink)}
+button:hover{border-color:var(--accent)}
+button:disabled{opacity:.45}
+img{display:block;width:100%;height:auto}
+p{max-width:56em}
+label{cursor:pointer}
+a{color:var(--accent);text-underline-offset:.26em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem}
+article{border-top:1px solid var(--line);padding-top:.8em}
+.cap{display:flex;gap:1em;align-items:baseline;justify-content:space-between;flex-wrap:wrap;margin-bottom:.55rem}
+.caption{text-align:center;display:grid;grid-template-columns:1fr 1fr;color:var(--muted);font-size:.84em;margin-top:.36em}
+.caption span:last-child{border-left:1px solid var(--line)}
+#view{margin-top:1.6rem}
+nav{gap:.6rem}
+#trial{max-width:1100px;margin:auto}
+#trial img{margin-top:1em}
+#trial .tools{margin:1em 0}
+table{width:100%;border-collapse:collapse;text-align:left}
+td,th{border-bottom:1px solid var(--line);padding:.4rem .6rem}
+footer{border-top:1px solid var(--line);padding-top:1.25em;margin-top:3rem;font-size:.9rem}
+details{margin:1rem 0}summary{cursor:pointer;color:var(--accent)}
+@media(max-width:780px){header{align-items:start;flex-direction:column;gap:.7em}.grid{grid-template-columns:1fr}.cap{gap:.45em}button,select{padding:.43em .65em}}
+</style>
+<main>
+<header><div><span>SURFACE STUDIES　 /　 01</span><h1>素材見本帖</h1></div>
+<nav aria-label="表示"><button data-show="trial">名前を隠して試す</button><button data-show="all">全56種</button><button data-show="detail">接写12点</button><button data-show="scale">距離と見え方</button></nav></header>
+<noscript>各画像は samples と detail フォルダからも開けます。品番と名称の対応は catalog.csv をご覧ください。</noscript>
+<div id="view"></div>
+<footer><a href="catalog.csv">品番と実寸</a>　<a href="notes.md">弱い所と検査範囲</a>　<a href="sources.md">参考資料と利用条件</a>　<a href="cost.csv">描画時間</a>　<a href="tiles.csv">画像の境界</a>　<a href="distance.csv">遠景の変化</a></footer>
+</main>
+<script>
+const cards=__CARDS__;
+const view=document.getElementById('view'), buttons=[...document.querySelectorAll('nav button')];
+const age='<div class="caption"><span>左　古さ 0</span><span>右　古さ 1</span></div>';
+const image=(src,alt)=>'<a href="'+src+'"><img loading="lazy" src="'+src+'" alt="'+alt+'"></a>';
+const order=cards.filter(c=>c.test).sort((a,b)=>a.test-b.test);
+const choices=[...cards].sort((a,b)=>a.jp.localeCompare(b.jp,'ja'));
+let at=0,answers=[],fakes=[];
+function render(which){
+ buttons.forEach(b=>b.setAttribute('aria-current',b.dataset.show===which?'page':'false'));
+ if(which==='trial'){quiz();return}
+ if(which==='scale'){
+  view.innerHTML='<h2>同じ2 m角の板を3つの距離から撮影</h2><p>左から順に10 cm、2 m、20 m。レンズは35 mmで固定しました。材質や物の大きさは変えていません。画像を押すと原寸で開きます。</p>'+cards.filter(c=>c.scale).map(c=>'<article><h2>'+c.jp+'</h2>'+image('scale/'+c.id+'.jpg',c.jp)+'<p><small>0.1 m　／　2 m　／　20 m</small></p></article>').join('');return
+ }
+ const close=which==='detail';
+ view.innerHTML=(close?'<h2>表面から約10 cm</h2><p>同じ素材を2048画素で生成し、繊維や欠けが分かる部分を選びました。</p>':'<h2>球と板で見る経年変化</h2><p>直径26.8 cmの球と幅25.2 cmの板。左右で種と照明を揃えています。画像を押すと原寸で開きます。</p>')+'<p class="tools"><label>分類　<select id="filter"><option value="">すべて</option>'+[...new Set(cards.map(c=>c.group))].map(g=>'<option>'+g+'</option>').join('')+'</select></label><span id="count"></span></p><div class="grid" id="list"></div>';
+ const filter=document.getElementById('filter');
+ function list(){
+  const selected=cards.filter(c=>(!close||c.detail)&&(!filter.value||filter.value===c.group));
+  document.getElementById('count').textContent=selected.length+' 点';
+  document.getElementById('list').innerHTML=selected.map(c=>'<article><div class="cap"><h2><small>'+c.id+'　</small>'+c.jp+'</h2><code>'+c.key+'</code></div>'+image((close?'detail/':'samples/')+c.id+'.jpg',c.jp)+(close?'':age)+'</article>').join('')
+ }
+ filter.onchange=list;list()
+}
+function quiz(){
+ if(at===order.length){
+  let score=order.filter((c,i)=>answers[i]===c.id).length;
+  view.innerHTML='<h2>正解 '+score+' / 50　（'+2*score+'%）</h2><p>プラスチックに見えたものは '+fakes.filter(Boolean).length+' 点です。この端末での回答だけを集計しました。</p><button id="reset">最初から試す</button><table><tr><th>番号</th><th>回答</th><th>素材</th><th>見え方</th></tr>'+order.map((c,i)=>'<tr><td>'+(i+1)+'</td><td>'+(cards.find(x=>x.id===answers[i])?.jp||'分からない')+'</td><td><a href="samples/'+c.id+'.jpg">'+c.jp+'</a></td><td>'+(fakes[i]?'プラスチック':'')+'</td></tr>').join('')+'</table>';
+  document.getElementById('reset').onclick=()=>{at=0;answers=[];fakes=[];quiz()};return
+ }
+ const card=order[at];
+ view.innerHTML='<div id="trial"><div class="cap"><h2>この素材は何に見えますか</h2><code>'+(at+1)+' / 50</code></div>'+image('samples/'+card.id+'.jpg','名前を隠した見本')+age+'<p class="tools"><select id="pick" aria-label="素材"><option value="">選んでください</option><option value="?">分からない</option>'+choices.map(c=>'<option value="'+c.id+'">'+c.jp+'</option>').join('')+'</select><label><input type="checkbox" id="plastic"> プラスチックに見える</label></p><div class="tools"><button id="back" '+(at?'':'disabled')+'>前へ</button><button class="primary" id="next">'+(at===49?'結果を見る':'次へ')+'</button></div><p>答えは50点の後に表示します。回答は送信せず、このページを閉じると消えます。</p></div>';
+ const pick=document.getElementById('pick'),pl=document.getElementById('plastic');
+ pick.value=answers[at]||'';pl.checked=!!fakes[at];
+ document.getElementById('back').onclick=()=>{if(at){at--;quiz()}};
+ document.getElementById('next').onclick=()=>{if(!pick.value){pick.focus();return} answers[at]=pick.value;fakes[at]=pl.checked;at++;quiz()}
+}
+buttons.forEach(b=>b.onclick=()=>render(b.dataset.show));render('trial');
+</script>
+</html>

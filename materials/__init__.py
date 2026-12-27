@@ -1,25 +1,49 @@
 """Portable Cycles materials. Map export works without Blender."""
-from .library import LIBRARY
+
 from .fields import Settings
+from .library import LIBRARY
 from .maps import bake
+
+__all__ = ["apply", "bake", "make", "names", "Settings", "LIBRARY"]
 
 
 def names():
     return tuple(LIBRARY)
 
 
-def make(name,age=.25,wet=0.,dust=0.,soot=0.,scale=1.,seed=4,*,
-         scratches=.1,edge_wear=.5,saturation=1.,resolution=2048,
-         projection='BOX',distance=None,pack=True,directory=None):
+def make(
+    name,
+    age=0.25,
+    wet=0.0,
+    dust=0.0,
+    soot=0.0,
+    scale=1.0,
+    seed=4,
+    *,
+    scratches=0.1,
+    edge_wear=0.5,
+    saturation=1.0,
+    resolution=2048,
+    projection="BOX",
+    distance=None,
+    pack=True,
+    directory=None,
+    fast=False,
+    wide=False,
+):
     """Return a Cycles material. For a locked shot, pass camera distance in metres."""
     from .cycles import build
-    s=Settings(name,age,wet,dust,soot,scratches,edge_wear,saturation,scale,seed,resolution)
-    return build(s,projection,distance,pack,directory)
+
+    s = Settings(
+        name, age, wet, dust, soot, scratches, edge_wear, saturation, scale, seed, resolution
+    )
+    return build(s, projection, distance, pack, directory, fast, wide)
 
 
-def apply(obj,material):
+def apply(obj, material):
     """Identify sharp convex/concave regions and assign a generated material."""
     from .cycles import wear_masks
+
     wear_masks(obj)
     obj.data.materials.clear()
     obj.data.materials.append(material)
