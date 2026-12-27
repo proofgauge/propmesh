@@ -1,0 +1,11 @@
+trial,at_s,candidate,preferred,synthetic
+1,0.0,A,A,A
+2,3.0,A,A,B
+3,6.0,B,B,-
+4,2.0,B,B,A
+5,7.0,A,A,-
+6,0.0,B,A,B
+7,10.0,B,B,-
+8,13.0,A,A,B
+9,18.0,B,B,AB
+10,16.0,B,A,-
