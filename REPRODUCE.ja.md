@@ -50,3 +50,11 @@ python3 steady.py build/letter/scene.blend  --frames 1-96 --samples 1 --patch 7 
 CPU に余裕ができた時は、同じ場面を先頭から計算しているプロセスを動かしたまま、別の端末から `python3 references.py build grove --offset 1 --stride 2` を実行できます。さらに空きがある場合だけ、もう1つの端末で offset を2にします。同じ場面の補助プロセスは必ず stride を共通にし、offset を重複させません。末尾から別々のコマを受け持ち、先頭からの処理が近づいたら終了します。品質と検査条件は同じです。
 
 比較の検査が終わった後、資料を置いて `python3 package_preview.py` を実行すると、オフライン用 HTML、比較動画、拡大図、検査表、参照先と直し方を含む ZIP を作ります。
+
+比較動画を作った後は次のコマンドで、Blender で動画を開き直して確かめられます。
+
+```sh
+blender -b --factory-startup -t 2 --python-exit-code 1 -P verify_movie.py -- chamber folio grove letter
+```
+
+動画の長さと fps を調べ、1、49、96コマ目を取り出します。下段の各列を、同じ列の三つの時刻の元画像と比較します。圧縮による差を記録し、対応する時刻が3候補の中で最も近いことを確認します。検査結果は qa/ の decoded.json で終わるファイルにあります。
