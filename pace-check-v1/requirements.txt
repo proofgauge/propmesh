@@ -1,0 +1,4 @@
+av>=14
+numpy>=1.26
+Pillow>=10.1
+pytest>=8
