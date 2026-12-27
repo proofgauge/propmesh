@@ -1,0 +1,10 @@
+{
+ "cases": 37,
+ "max_seconds": 9.66686,
+ "median_seconds": 4.38492,
+ "max_pair_seconds": 4.721,
+ "mixed_light_dark": 37,
+ "screen_swaps": 0,
+ "repetitions_of_three": 0,
+ "max_jump": 1.745525010551213
+}

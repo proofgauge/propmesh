@@ -1,0 +1,9 @@
+libdraft.so
+fixtures/
+out/
+tests/run/
+*.jpg
+*.png
+.venv/
+.ruff_cache/
+__pycache__/

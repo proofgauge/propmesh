@@ -1,0 +1,62 @@
+[
+ {
+  "id": "01",
+  "mood": "しずか",
+  "chosen": "B",
+  "seconds": 4.15343
+ },
+ {
+  "id": "02",
+  "mood": "力",
+  "chosen": "A",
+  "seconds": 3.63921
+ },
+ {
+  "id": "03",
+  "mood": "希望",
+  "chosen": "A",
+  "seconds": 4.60014
+ },
+ {
+  "id": "04",
+  "mood": "こわい",
+  "chosen": "B",
+  "seconds": 4.09176
+ },
+ {
+  "id": "05",
+  "mood": "近い",
+  "chosen": "A",
+  "seconds": 4.721
+ },
+ {
+  "id": "06",
+  "mood": "遠い",
+  "chosen": "B",
+  "seconds": 3.74972
+ },
+ {
+  "id": "07",
+  "mood": "ひとり",
+  "chosen": "A",
+  "seconds": 3.77417
+ },
+ {
+  "id": "08",
+  "mood": "しずか",
+  "chosen": "A",
+  "seconds": 3.97493
+ },
+ {
+  "id": "09",
+  "mood": "力",
+  "chosen": "B",
+  "seconds": 3.8421
+ },
+ {
+  "id": "10",
+  "mood": "こわい",
+  "chosen": "B",
+  "seconds": 4.28925
+ }
+]
