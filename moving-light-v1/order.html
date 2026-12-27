@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中庭の一日</title>
+<style>
+body{margin:2vw auto;width:min(94%,1430px);background:#181819;color:#ece5da;font:16px/1.5 system-ui}
+h1{font:27px serif}button{background:#343432;color:inherit;border:2px solid transparent;cursor:pointer;font:inherit;padding:.4em .8em}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(29vw,375px),1fr));gap:.7em;margin:1em 0}
+#cards button{padding:0}#cards button:focus-visible{outline:2px solid white}img{width:100%;display:block}span{display:block;padding:.5em}
+button[aria-pressed=true]{border-color:#e9b975;color:#e9b975}button:disabled{cursor:default;opacity:.66}
+output{display:block;font-size:18px;margin-top:1em} @media(max-width:660px){#cards{grid-template-columns:repeat(2,1fr)}}
+</style>
+<h1>中庭の一日</h1>
+<p>夜から夕方まで、時間の早い順に絵を選んでください。もう一度押すと選択を取り消せます。</p>
+<div id="cards"></div>
+<button id="answer" disabled>答え合わせ</button>
+<button id="retry">並べ直す</button>
+<output id="score" aria-live="polite"></output>
+<script>
+const byId=id=>document.getElementById(id);
+const cards=byId("cards"), answer=byId("answer"), score=byId("score");
+const times=["夜","夜明け前","朝","昼","夕方"];
+let chosen=[];
+function show(done){
+ for(const b of cards.children){
+  const i=chosen.indexOf(b.idx);
+  b.lastChild.textContent=(i<0?"選ぶ":(i+1)+"番目")+(done?"　正解 "+(b.idx+1)+"・"+times[b.idx]:"");
+  b.setAttribute("aria-pressed",i>=0);
+  b.disabled=done;
+ }
+ answer.disabled=chosen.length<5||done;
+}
+function start(){
+ chosen=[];cards.replaceChildren();score.value="";
+ let order=[0,1,2,3,4];
+ for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+ for(const i of order){
+  const b=document.createElement("button"),im=new Image();
+  im.src="court-"+(i+1)+".jpg";im.alt="中庭の光";
+  b.append(im,document.createElement("span"));b.idx=i;
+  b.onclick=()=>{if(chosen.includes(i))chosen=chosen.filter(x=>x!==i);else chosen.push(i);show(false)};
+  cards.append(b);
+ }
+ show(false);
+}
+answer.onclick=()=>{score.value="順番が合った絵は5枚中"+chosen.filter((x,i)=>x===i).length+"枚です。";show(true)};
+byId("retry").onclick=start;start();
+</script>
+</html>

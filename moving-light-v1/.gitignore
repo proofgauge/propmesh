@@ -1,0 +1,6 @@
+work/
+test/
+test2/
+maps/*.jpg
+__pycache__/
+.venv/
