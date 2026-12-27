@@ -1,0 +1,2 @@
+case,render_s,shadow_s,setup_s,envelope_s,composite_s,worst_step_s,all_grains,candidates,fixed_ratio,rerender_estimate
+steps,79.200140604,0.430332369,0.305646434,0.076888131,1.250984105,0.084058617,6604,411,1.026058679,1.000135722
