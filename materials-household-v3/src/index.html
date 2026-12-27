@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光と形の見くらべ</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#171815;color:#f8f0df;font:16px/1.65 system-ui,sans-serif;max-width:1460px;padding:2vh 3vw 10vh}
+header,nav,form,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #544941;margin-bottom:1rem;padding-bottom:1rem}
+h1,h2{font:normal 1.5rem/1.4 serif;letter-spacing:.09em;margin:.3rem 0}
+h2{font-size:1.35rem;margin-top:1.2rem}
+small{color:#d1b792;letter-spacing:.08em}
+button,input,select{font:inherit;padding:.49rem .85rem;border:1px solid #786f61;border-radius:.3rem;color:inherit;background:#262521}
+button{cursor:pointer}button:hover,button:focus-visible{border-color:#f4d3a3}
+.primary{background:#f0ca93;color:#25201c;border-color:#f0ca93;font-weight:600}
+#stage{margin:0 auto;max-width:1130px}#frame{position:relative;margin:.8rem auto;overflow:hidden}
+img,video{width:100%;display:block}#photo{max-height:56vh;object-fit:contain;cursor:zoom-in}
+#frame.big #photo{max-height:none;transform:scale(2);cursor:zoom-out}
+input{width:min(340px,70vw)}#grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+figure{margin:0}figcaption{font-size:.94rem;color:#e5c596;margin:.5rem 0 1rem}
+nav{gap:.5rem;margin-bottom:1.1rem}nav button{padding:.25rem .65rem}
+p{margin:.5rem 0}.muted{color:#bcb9ad;font-size:.9rem}table{width:100%;border-collapse:collapse}
+td,th{text-align:left;vertical-align:top;padding:.55rem .27rem;border-bottom:1px solid #594a38;overflow-wrap:anywhere}
+a{color:#fed9a6}
+@media(max-width:750px){#grid{grid-template-columns:1fr}#photo{max-height:none}h1{font-size:1.2rem}td,th{font-size:.84rem}}
+@media print{header,button,nav,#gallery{display:none}body{color:#222;background:white}}
+</style>
+<header><div><small>素材研究　第三版</small><h1>光と形の見くらべ</h1></div>
+<div class="row"><button id="quiz">名前を伏せて見る</button><button id="album">全画像と動画</button></div></header>
+<section id="stage">
+<div id="welcome">
+<h2>初めて見る方へ</h2>
+<p>昼と夜の絵を順に12枚見て、主役に見えるものの名前と、見た目の自然さを答えてください。主役が複数ある絵もあります。</p>
+<p>一人目の後に画面を交代します。二人目が終わると答え合わせができます。</p>
+<p class="muted">回答はこの画面内だけに残ります。再読込すると消えます。先に全画像を見ると品名が分かります。</p>
+<p><button class="primary" id="begin">一人目を始める</button></p>
+</div>
+<div id="round" hidden>
+<div class="row"><strong id="position"></strong><small>画像を押すとその部分を2倍で確認できます</small></div>
+<div id="frame"><img id="photo" alt="名前を伏せた見本"></div>
+<form id="answer">
+<label>見えるもの　<input id="word" autocomplete="off" required maxlength="64" placeholder="不明なときは「不明」"></label>
+<label>自然さ　<select id="rating" required><option value="">選択</option></select> / 10</label>
+<button class="primary" type="submit">記録して次へ</button>
+</form>
+<p class="muted">自然さは0点を「とても不自然」、5点を「どちらともいえない」、10点を「本物に見える」とします。</p>
+</div>
+<div id="switch" hidden><h2>一人目の回答を受け取りました</h2><p>先の回答を見せずに次の方と交代してください。</p>
+<button id="next" class="primary">二人目を始める</button></div>
+<div id="scores" hidden><h2>答え合わせ</h2>
+<p id="mean"></p><p>表記の違いもあるので、各行の回答を読んで判定してください。両方の光で二人とも名前を当て、品ごとの平均点が7を超えたら合格です。</p>
+<table><thead><tr><th>対象と光</th><th>一人目</th><th>二人目</th><th>平均</th></tr></thead><tbody id="answers"></tbody></table>
+<p><button onclick="window.print()">結果を印刷</button></p></div>
+</section>
+<section id="gallery" hidden>
+<nav id="tabs"></nav><div id="grid"></div>
+<p class="muted">静止画は押すと原寸で開きます。動画は各5秒、音声はありません。</p>
+</section>
+<script>
+const el=id=>document.getElementById(id)
+const names=['白大理石の板','枝炭','革のさいふと銀貨','革のサンダル','むちと羊飼いのつえ','七枝の灯台']
+const details=['左右に開いた板','火の付いた枝炭','重ねた銀貨','三層の底と指の止め','革ひもと木の曲がり','花形の節','板まで3 m','板まで8 m','板まで20 m','消えた枝炭','銀貨の浅い浮き彫り','床の30枚','六角の台','柄に巻いたひも','一本の曲がった枝']
+const items=names.map((name,i)=>{
+ const n=String(i+1),label=(x,s)=>[x+n+'.jpg',s]
+ const photos=[label('d','昼の中庭'),label('l','灯の部屋'),['0'+n+'.jpg',details[i]]]
+ for(const id of [[7,8,9],[10],[11,12],[],[14,15],[13]][i]) photos.push([String(id).padStart(2,'0')+'.jpg',details[id-1]])
+ photos.push(['v'+n+'.mp4','視点の移動　5秒'])
+ return photos
+})
+const jobs=names.flatMap((_,i)=>['d','l'].map(h=>h+(i+1)))
+let order=[],records=[{},{}],viewer=0,count=0,page='welcome'
+function show(key){
+ page=key
+ for(const id of ['welcome','round','switch','scores']) el(id).hidden=id!==key
+ el('stage').hidden=key==='gallery'
+ el('gallery').hidden=key!=='gallery'
+ for(const v of document.querySelectorAll('video'))v.pause()
+}
+function refresh(){
+ el('position').textContent=(viewer===0?'一人目':'二人目')+'　'+(count+1)+' / 12'
+ el('photo').src=order[count]+'.jpg'
+ el('frame').classList.remove('big')
+ el('answer').reset()
+}
+function begin(v){
+ viewer=v
+ order=jobs.slice()
+ for(let j=order.length-1;j>0;j--){
+    let k=Math.floor(Math.random()*(j+1))
+    ;[order[k],order[j]]=[order[j],order[k]]
+ }
+ count=0
+ show('round')
+ refresh()
+}
+function scores(){
+ let sum=0
+ for(const key of jobs){
+   let tr=document.createElement('tr')
+   const [a,b]=records.map(r=>r[key])
+   const avg=(a.rating+b.rating)*.5
+   sum+=avg
+   for(const label of [names[Number(key[1])-1]+(key[0]==='d'?'　昼':'　灯'),a.word+'　'+a.rating,b.word+'　'+b.rating,avg.toFixed(1)]){
+     let d=document.createElement('td')
+     d.textContent=label
+     tr.appendChild(d)
+   }
+   el('answers').appendChild(tr)
+ }
+ const group=names.map((s,i)=>{
+   const total=records.reduce((t,r)=>t+r['d'+(i+1)].rating+r['l'+(i+1)].rating,0)
+   return s+' '+(total/4).toFixed(2)
+ })
+ el('mean').textContent='全体平均 '+(sum/12).toFixed(2)+' 点　'+group.join('　')
+ show('scores')
+}
+for(let i=0;i<=10;i++)el('rating').add(new Option(String(i),String(i)))
+el('answer').onsubmit=e=>{
+ e.preventDefault()
+ const word=el('word').value.trim()
+ if(!word||el('rating').value==='')return
+ records[viewer][order[count]]={word,rating:Number(el('rating').value)}
+ if(++count<12)refresh()
+ else if(viewer===0){el('answer').reset();show('switch')}
+ else scores()
+}
+el('photo').onclick=e=>{
+ const r=el('frame').getBoundingClientRect()
+ el('photo').style.transformOrigin=(e.clientX-r.left)+'px '+(e.clientY-r.top)+'px'
+ el('frame').classList.toggle('big')
+}
+function album(i){
+ show('gallery')
+ el('grid').replaceChildren()
+ Array.from(el('tabs').children).forEach((t,j)=>t.className=j===i?'primary':'')
+ for(const [path,title] of items[i]){
+   const fig=document.createElement('figure')
+   const cap=document.createElement('figcaption')
+   cap.textContent=title
+   if(path.endsWith('.mp4')){
+     const v=document.createElement('video')
+     v.muted=true
+     v.controls=true
+     v.loop=true
+     v.preload='metadata'
+     v.src=path
+     fig.appendChild(v)
+   }else{
+     const a=document.createElement('a')
+     a.href=path
+     a.target='_blank'
+     a.rel='noopener'
+     const image=new Image()
+     image.alt=title
+     image.src=path
+     a.appendChild(image)
+     fig.appendChild(a)
+   }
+   fig.appendChild(cap)
+   el('grid').appendChild(fig)
+ }
+}
+names.forEach((name,i)=>{
+ const b=document.createElement('button')
+ b.textContent=name
+ b.onclick=()=>album(i)
+ el('tabs').appendChild(b)
+})
+el('album').onclick=()=>{
+ if(page==='round'||page==='switch')return
+ album(0)
+}
+el('quiz').onclick=()=>{
+ if(page==='round'||page==='switch')return
+ records=[{},{}]
+ el('answers').replaceChildren()
+ show('welcome')
+}
+el('begin').onclick=()=>begin(0)
+el('next').onclick=()=>begin(1)
+</script>
+</html>

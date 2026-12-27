@@ -1,0 +1,8 @@
+work/
+out/
+__pycache__/
+*.pyc
+.build/
+.venv/
+node_modules/
+.ruff_cache/

@@ -1,0 +1,110 @@
+{
+  "v1.mp4": {
+    "source": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 3.125,
+      "max_delta": 0.51601,
+      "min_delta": 0.01779
+    },
+    "decoded": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 3.75,
+      "max_delta": 1.1792,
+      "min_delta": 0.01417
+    }
+  },
+  "v2.mp4": {
+    "source": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 18.0,
+      "max_delta": 3.71854,
+      "min_delta": 0.14249
+    },
+    "decoded": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 19.875,
+      "max_delta": 4.12584,
+      "min_delta": 0.0626
+    }
+  },
+  "v3.mp4": {
+    "source": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 4.4688,
+      "max_delta": 1.67318,
+      "min_delta": 0.05434
+    },
+    "decoded": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 4.5469,
+      "max_delta": 1.96704,
+      "min_delta": 0.01963
+    }
+  },
+  "v4.mp4": {
+    "source": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 5.5469,
+      "max_delta": 1.93104,
+      "min_delta": 0.0713
+    },
+    "decoded": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 8.75,
+      "max_delta": 2.27395,
+      "min_delta": 0.03334
+    }
+  },
+  "v5.mp4": {
+    "source": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 11.0625,
+      "max_delta": 1.18035,
+      "min_delta": 0.04085
+    },
+    "decoded": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 11.375,
+      "max_delta": 1.24677,
+      "min_delta": 0.04311
+    }
+  },
+  "v6.mp4": {
+    "source": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 9.5,
+      "max_delta": 1.61677,
+      "min_delta": 0.066
+    },
+    "decoded": {
+      "frames": 120,
+      "jumps": 0,
+      "flashes": 0,
+      "peak_block_reversal": 10.25,
+      "max_delta": 2.11891,
+      "min_delta": 0.01991
+    }
+  }
+}

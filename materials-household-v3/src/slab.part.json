@@ -1,0 +1,56 @@
+{
+  "name": "slab",
+  "kind": "prop",
+  "ja": "白大理石の板",
+  "words": [
+    "大理石",
+    "白い石",
+    "仕上げ",
+    "壁材",
+    "marble",
+    "slab",
+    "wall"
+  ],
+  "module": "build.py",
+  "call": "make('slab', seed=17)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.0,
+    0.038,
+    2.0
+  ],
+  "views": [
+    {
+      "eye": [
+        1.7922340478797607,
+        -6.976712805467584,
+        2.6148992107984332
+      ],
+      "look": [
+        0.0,
+        0.019,
+        1.0
+      ],
+      "lens": 36.0,
+      "hour": "day",
+      "says": "白大理石の板の全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.33010628161755085,
+      -0.2410512401264063,
+      0.9126467785896994
+    ]
+  },
+  "never": [
+    "個別の出土品の実測復元として扱わない",
+    "人体の足場や着席用に使わない"
+  ],
+  "from": "Procedural. See SOURCES.md for the two base packages and licence terms."
+}

@@ -1,0 +1,58 @@
+{
+  "name": "stand",
+  "kind": "prop",
+  "ja": "金の七枝の灯台",
+  "words": [
+    "灯台",
+    "燭台",
+    "金",
+    "七つ枝",
+    "七枝",
+    "神殿",
+    "lampstand",
+    "gold",
+    "menorah"
+  ],
+  "module": "build.py",
+  "call": "make('stand', seed=17)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.251908,
+    0.4970986,
+    1.6
+  ],
+  "views": [
+    {
+      "eye": [
+        1.4338332322187086,
+        -5.5965702443740675,
+        2.0919193686387465
+      ],
+      "look": [
+        4.599391489990001e-05,
+        1.3877787807814457e-17,
+        0.8
+      ],
+      "lens": 36.0,
+      "hour": "day",
+      "says": "金の七枝の灯台の全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.33010628161755085,
+      -0.2410512401264063,
+      0.9126467785896994
+    ]
+  },
+  "never": [
+    "個別の出土品の実測復元として扱わない",
+    "人体の足場や着席用に使わない"
+  ],
+  "from": "Procedural. See SOURCES.md for the two base packages and licence terms."
+}

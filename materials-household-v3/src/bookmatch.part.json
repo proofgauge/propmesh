@@ -1,0 +1,56 @@
+{
+  "name": "bookmatch",
+  "kind": "prop",
+  "ja": "左右に開いた大理石",
+  "words": [
+    "大理石",
+    "開き",
+    "壁板",
+    "石目",
+    "bookmatched",
+    "marble",
+    "pair"
+  ],
+  "module": "build.py",
+  "call": "make('bookmatch', seed=17)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    2.004,
+    0.038,
+    2.0
+  ],
+  "views": [
+    {
+      "eye": [
+        1.7958185159755202,
+        -6.990704231078519,
+        2.61812900922003
+      ],
+      "look": [
+        0.0,
+        0.019,
+        1.0
+      ],
+      "lens": 36.0,
+      "hour": "day",
+      "says": "左右に開いた大理石の全体"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.33010628161755085,
+      -0.2410512401264063,
+      0.9126467785896994
+    ]
+  },
+  "never": [
+    "個別の出土品の実測復元として扱わない",
+    "人体の足場や着席用に使わない"
+  ],
+  "from": "Procedural. See SOURCES.md for the two base packages and licence terms."
+}
