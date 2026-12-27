@@ -1,0 +1,53 @@
+[
+ {
+  "scene": 1,
+  "shots": 5,
+  "frames": 144,
+  "center": [
+   0.449986,
+   0.605866
+  ],
+  "bottom": 0.731,
+  "minimum_box_change": 0.1668,
+  "source_ratio": 13.5397,
+  "full": 13.94,
+  "small": 14.098,
+  "video": 14.79,
+  "max_step": 0.00157,
+  "max_cut": 0.0595
+ },
+ {
+  "scene": 2,
+  "shots": 5,
+  "frames": 144,
+  "center": [
+   0.3504235,
+   0.4969905
+  ],
+  "bottom": 0.731,
+  "minimum_box_change": 0.1919,
+  "source_ratio": 11.8262,
+  "full": 11.986,
+  "small": 12.332,
+  "video": 14.873,
+  "max_step": 0.00235,
+  "max_cut": 0.04529
+ },
+ {
+  "scene": 3,
+  "shots": 5,
+  "frames": 144,
+  "center": [
+   0.44345999999999997,
+   0.585061
+  ],
+  "bottom": 0.7254,
+  "minimum_box_change": 0.1138,
+  "source_ratio": 11.7124,
+  "full": 11.973,
+  "small": 12.182,
+  "video": 14.299,
+  "max_step": 0.00128,
+  "max_cut": 0.07702
+ }
+]

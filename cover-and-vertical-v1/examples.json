@@ -1,0 +1,5 @@
+[
+ {"person":{"motion":"climb","female":false,"cloak":"a02417","words":["峠","越え"]},"place":{"setting":"pass","seed":78},"light":{"direction":[0.88,0.50,0.32],"sun":[0.15,1,0.176],"radius":0.093,"palette":["452335","ffa05a","dc4f2a","1c1629","fff7c3","ffcd73"]}},
+ {"person":{"motion":"row","female":false,"cloak":"993416","words":["舟","漕ぎ"]},"place":{"setting":"lake","seed":63},"light":{"direction":[-0.79,0.43,0.21],"sun":[-0.13,1,0.13],"radius":0.071,"palette":["112744","ddb986","68989c","0e2437","ffefc3","ffc76c"]}},
+ {"person":{"motion":"draw","female":false,"cloak":"853028","words":["弓","引き"]},"place":{"setting":"wood","seed":16},"light":{"direction":[-0.83,0.54,0.41],"sun":[0.24,1,0.237],"radius":0.108,"palette":["23445c","aad5c2","78afae","05212b","fff0b3","ffca62"]}}
+]

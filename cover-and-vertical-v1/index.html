@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一秒の表紙</title>
+<style>
+:root{font:16px/1.75 system-ui,sans-serif;background:#10151a;color:#f5eedc}
+main{max-width:1000px;margin:3rem auto;padding:0 1rem}h1,h2{font-family:serif;font-weight:500;letter-spacing:.09em}
+strong,small{color:#f5bc84}button,input{font:inherit;border:1px solid #957050;background:#18222b;color:#f5eedc;padding:.38rem .9rem}button{cursor:pointer}
+button:focus,button:hover{background:#78432c} #target{width:160px;height:90px;margin:25px 0;background:#182029}#trial{min-height:18rem}
+details{border-top:1px solid #686767;padding-top:1.2em} summary{cursor:pointer}article{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap;border-bottom:1px solid #686767;padding:1rem 0}
+video{width:min(258px,95vw)}.grid{display:grid;grid-template-columns:repeat(auto-fit,160px);gap:12px;flex:auto;max-width:690px}
+img{vertical-align:middle}a{color:#f5bc84}input{max-width:86%}
+</style>
+<main>
+<small>160 × 90　／　全10問</small>
+<h1>一秒の表紙</h1>
+<p>一枚ずつ見て、何の話だと思ったか短く書きます。見本一覧は最後に開いてください。結果はこの画面にだけ表示し、保存や送信はしません。</p>
+<section id="trial">
+<div id="target"></div>
+<button id="go">一枚目を見る</button>
+<form id="answer" hidden><label>どんな話でしたか　<input id="response" autocomplete="off" required></label> <button>記録する</button></form>
+<div id="result"></div>
+</section>
+<details><summary>見本一覧と縦動画を開く</summary>
+<p>小さな表紙を押すと、大きな表紙を開きます。縦動画は各6秒、無音です。</p>
+<div id="examples"></div></details>
+</main>
+<script>
+const get=k=>document.getElementById(k), images=[];
+for(let n=1;n<=3;n++){
+ const a=document.createElement('article'),group=document.createElement('div');
+ group.className='grid';
+ for(let j=1;j<=8;j++){
+  const link=document.createElement('a'),pic=new Image(160,90);
+  pic.src=n+'/'+j+'.png';pic.alt='小さい見本 '+j;images.push([pic,n]);link.href=n+'/'+j+'.jpg';link.target='_blank';link.append(pic);group.append(link)
+ }
+ const video=document.createElement('video');video.src=n+'.mp4';video.controls=true;video.preload='metadata';video.playsInline=true;a.append(group,video);get('examples').append(a);
+}
+function shuffle(a){for(let j=a.length-1;j>0;--j){const p=Math.floor(Math.random()*(j+1));[a[j],a[p]]=[a[p],a[j]]}return a}
+const deck=shuffle([0,1,2].flatMap(i=>shuffle(images.slice(i*8,i*8+8)).slice(0,i?3:4)));
+const go=get('go'),target=get('target'),form=get('answer'),answer=get('response'),result=get('result');
+const records=[];
+go.onclick=async ()=>{
+ go.hidden=true;
+ const [pic,group]=deck[records.length];await pic.decode();
+ requestAnimationFrame(start=>{
+  target.replaceChildren(pic.cloneNode());
+  setTimeout(()=>{target.replaceChildren();form.hidden=false;answer.focus()},1000)
+ })
+};
+form.onsubmit=e=>{
+ e.preventDefault();if(!answer.value.trim())return;
+ records.push(answer.value);answer.value='';form.hidden=true;
+ if(records.length<deck.length){go.textContent=(records.length+1)+' 枚目を見る';go.hidden=false;return}
+ const topics=['峠を越える旅人','舟を漕ぐ人','弓を引く人'];
+ const score=document.createElement('h2');result.append(score);
+ const tally=()=>{score.textContent='意味が合う回答　'+result.querySelectorAll(':checked').length+' ／ 10'};
+ records.forEach((value,i)=>{
+  const row=document.createElement('p'),label=document.createElement('label'),box=document.createElement('input');
+  box.type='checkbox';box.onchange=tally;
+  label.append(box,'　'+(i+1)+'　'+topics[deck[i][1]-1]+'　／　回答「'+value+'」');row.append(label);result.append(row)
+ });tally();
+ const note=document.createElement('p');note.textContent='意味が合う回答だけにチェックを入れます。8件以上が目安です。';result.prepend(note)
+}
+</script>
+</html>
