@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "shepherd",
+  "kind": "person",
+  "ja": "杖を持つ牧人",
+  "words": [
+    "羊",
+    "飼い",
+    "杖",
+    "shepherd"
+  ],
+  "module": "samples.py",
+  "call": "load('shepherd')",
+  "world": "bible",
+  "region": "街道",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.02327,
+    0.48832,
+    1.89634
+  ],
+  "views": [
+    {
+      "eye": [
+        2.9276,
+        -5.68875,
+        3.57513
+      ],
+      "look": [
+        -0.023590000346302986,
+        -0.04594000056385994,
+        0.8778600096702576
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "杖を持つ牧人"
+    }
+  ],
+  "never": [
+    "杖は手と一体"
+  ],
+  "asset": "model.glb",
+  "order": 16,
+  "backdrop": "c2b198",
+  "from": "Original procedural study, MIT"
+}

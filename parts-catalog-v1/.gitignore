@@ -1,0 +1,6 @@
+work/
+.venv/
+__pycache__/
+.catalog-cache/
+.ruff_cache/
+node_modules/

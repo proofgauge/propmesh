@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "name": "garden",
+  "kind": "place",
+  "ja": "木陰の長椅子",
+  "words": [
+    "公園",
+    "庭",
+    "椅子",
+    "木",
+    "garden"
+  ],
+  "module": "samples.py",
+  "call": "load('garden')",
+  "world": "modern",
+  "region": "中庭",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    4.05362,
+    2.25216,
+    2.31198
+  ],
+  "views": [
+    {
+      "eye": [
+        5.3217,
+        -9.95652,
+        5.74855
+      ],
+      "look": [
+        0.12133999913930893,
+        -0.01319000031799078,
+        0.995639979839325
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "木陰の長椅子"
+    }
+  ],
+  "never": [
+    "枝葉は塊で表現"
+  ],
+  "asset": "model.glb",
+  "order": 29,
+  "backdrop": "a7a38e",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -1.66708,
+      0
+    ],
+    [
+      2.55881,
+      0,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "seat": [
+    [
+      0,
+      0.03,
+      0.50439,
+      180
+    ]
+  ]
+}

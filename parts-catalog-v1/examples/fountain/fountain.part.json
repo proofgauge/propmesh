@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "name": "fountain",
+  "kind": "place",
+  "ja": "石の噴水",
+  "words": [
+    "庭",
+    "水",
+    "しぶき",
+    "fountain"
+  ],
+  "module": "samples.py",
+  "call": "load('fountain')",
+  "world": "modern",
+  "region": "中庭",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.56,
+    1.56,
+    1.551
+  ],
+  "views": [
+    {
+      "eye": [
+        2.92888,
+        -5.60722,
+        3.28233
+      ],
+      "look": [
+        0.025839999318122864,
+        -0.05646999925374985,
+        0.6290799975395203
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "石の噴水"
+    }
+  ],
+  "never": [
+    "水は形だけで静止"
+  ],
+  "asset": "model.glb",
+  "order": 22,
+  "backdrop": "99acab",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -1.321,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "name": "candle",
+  "kind": "prop",
+  "ja": "卓上の燭台",
+  "words": [
+    "机",
+    "明かり",
+    "ろうそく",
+    "candle"
+  ],
+  "module": "samples.py",
+  "call": "load('candle')",
+  "world": "7c",
+  "region": "書斎",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.3063,
+    0.29996,
+    0.586
+  ],
+  "views": [
+    {
+      "eye": [
+        0.97602,
+        -1.866,
+        1.16279
+      ],
+      "look": [
+        0.0037700000684708357,
+        -0.007009999826550484,
+        0.2741999924182892
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "卓上の燭台"
+    }
+  ],
+  "never": [
+    "火は固定の形"
+  ],
+  "asset": "model.glb",
+  "order": 30,
+  "backdrop": "484848",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.69098,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

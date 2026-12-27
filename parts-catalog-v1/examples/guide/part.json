@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "guide",
+  "kind": "person",
+  "ja": "街道の案内人",
+  "words": [
+    "先導",
+    "人",
+    "杖",
+    "guide"
+  ],
+  "module": "samples.py",
+  "call": "load('guide')",
+  "world": "7c",
+  "region": "街道",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.91221,
+    0.48832,
+    1.79034
+  ],
+  "views": [
+    {
+      "eye": [
+        2.9448,
+        -5.70872,
+        3.57511
+      ],
+      "look": [
+        -0.025289999321103096,
+        -0.029769999906420708,
+        0.8605700135231018
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "街道の案内人"
+    }
+  ],
+  "never": [
+    "杖は固定"
+  ],
+  "asset": "model.glb",
+  "order": 21,
+  "backdrop": "ae896e",
+  "from": "Original procedural study, MIT"
+}

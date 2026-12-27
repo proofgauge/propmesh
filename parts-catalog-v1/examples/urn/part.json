@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "name": "urn",
+  "kind": "prop",
+  "ja": "双耳の壺",
+  "words": [
+    "壺",
+    "アンフォラ",
+    "urn"
+  ],
+  "module": "samples.py",
+  "call": "load('urn')",
+  "world": "bible",
+  "region": "港",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.6636,
+    0.61338,
+    0.837
+  ],
+  "views": [
+    {
+      "eye": [
+        1.43015,
+        -2.72591,
+        1.71943
+      ],
+      "look": [
+        0.004019999876618385,
+        0.000910000002477318,
+        0.4160099923610687
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "双耳の壺"
+    }
+  ],
+  "never": [
+    "陶器の厚みは概略"
+  ],
+  "asset": "model.glb",
+  "order": 25,
+  "backdrop": "a1afab",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.84769,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

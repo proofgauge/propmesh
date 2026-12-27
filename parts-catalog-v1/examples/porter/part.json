@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "porter",
+  "kind": "act",
+  "ja": "水差しを抱える",
+  "words": [
+    "運ぶ",
+    "水くみ",
+    "瓶",
+    "carry"
+  ],
+  "module": "samples.py",
+  "call": "load('porter')",
+  "world": "bible",
+  "region": "中庭",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.785,
+    0.69972,
+    1.78799
+  ],
+  "views": [
+    {
+      "eye": [
+        2.70211,
+        -5.1124,
+        3.4155
+      ],
+      "look": [
+        0.010219999589025974,
+        0.034619998186826706,
+        0.9552299976348877
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "水差しを抱える"
+    }
+  ],
+  "never": [
+    "手指の接触は概略"
+  ],
+  "asset": "model.glb",
+  "order": 13,
+  "backdrop": "b8c2be",
+  "from": "Original procedural study, MIT"
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "signal",
+  "kind": "act",
+  "ja": "片手を振る",
+  "words": [
+    "合図",
+    "挨拶",
+    "wave"
+  ],
+  "module": "samples.py",
+  "call": "load('signal')",
+  "world": "7c",
+  "region": "港",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.0286,
+    0.46192,
+    1.78799
+  ],
+  "views": [
+    {
+      "eye": [
+        2.74253,
+        -5.31781,
+        3.43988
+      ],
+      "look": [
+        -0.03229999914765358,
+        -0.012199999764561653,
+        0.9038000106811523
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "片手を振る"
+    }
+  ],
+  "never": [
+    "手を上げた一瞬だけ"
+  ],
+  "asset": "model.glb",
+  "order": 18,
+  "backdrop": "b4a688",
+  "from": "Original procedural study, MIT"
+}

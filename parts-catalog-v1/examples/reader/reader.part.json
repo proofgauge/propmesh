@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "reader",
+  "kind": "act",
+  "ja": "本を読む",
+  "words": [
+    "机",
+    "読書",
+    "写本",
+    "read"
+  ],
+  "module": "samples.py",
+  "call": "load('reader')",
+  "world": "7c",
+  "region": "書斎",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.78462,
+    0.70542,
+    1.78799
+  ],
+  "views": [
+    {
+      "eye": [
+        2.70103,
+        -5.11014,
+        3.41551
+      ],
+      "look": [
+        0.010130000300705433,
+        0.03500000014901161,
+        0.9561300277709961
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "本を読む"
+    }
+  ],
+  "never": [
+    "本は閉じた持ち姿勢"
+  ],
+  "asset": "model.glb",
+  "order": 8,
+  "backdrop": "b79169",
+  "from": "Original procedural study, MIT"
+}

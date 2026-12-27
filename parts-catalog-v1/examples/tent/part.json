@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "name": "tent",
+  "kind": "place",
+  "ja": "縞布の天幕",
+  "words": [
+    "野営",
+    "テント",
+    "tent"
+  ],
+  "module": "samples.py",
+  "call": "load('tent')",
+  "world": "medieval",
+  "region": "街道",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    3.33412,
+    2.52071,
+    2.108
+  ],
+  "views": [
+    {
+      "eye": [
+        4.9365,
+        -9.53352,
+        5.3018
+      ],
+      "look": [
+        0.01095999963581562,
+        -0.1156499981880188,
+        0.800059974193573
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "縞布の天幕"
+    }
+  ],
+  "never": [
+    "幕の内側を簡略化"
+  ],
+  "asset": "model.glb",
+  "order": 17,
+  "backdrop": "a98a72",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -1.80136,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

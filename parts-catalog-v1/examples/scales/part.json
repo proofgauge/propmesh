@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "name": "scales",
+  "kind": "prop",
+  "ja": "皿天秤",
+  "words": [
+    "量り",
+    "市場",
+    "天秤",
+    "机上",
+    "scales"
+  ],
+  "module": "samples.py",
+  "call": "load('scales')",
+  "world": "7c",
+  "region": "市街",
+  "hours": [
+    "day",
+    "dusk"
+  ],
+  "size_m": [
+    1.0413,
+    0.332,
+    0.704
+  ],
+  "views": [
+    {
+      "eye": [
+        1.18392,
+        -2.20195,
+        1.38856
+      ],
+      "look": [
+        0.029079999774694443,
+        0.0061599998734891415,
+        0.333079993724823
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "皿天秤"
+    }
+  ],
+  "never": [
+    "左右の皿は水平で固定"
+  ],
+  "asset": "model.glb",
+  "order": 15,
+  "backdrop": "627470",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.707,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

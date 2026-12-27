@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "name": "chest",
+  "kind": "prop",
+  "ja": "金具付きの木箱",
+  "words": [
+    "荷物",
+    "宝箱",
+    "chest"
+  ],
+  "module": "samples.py",
+  "call": "load('chest')",
+  "world": "medieval",
+  "region": "港",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.01318,
+    0.67277,
+    0.7729
+  ],
+  "views": [
+    {
+      "eye": [
+        1.62167,
+        -3.10155,
+        1.79227
+      ],
+      "look": [
+        0.012409999966621399,
+        -0.024569999426603317,
+        0.3214699923992157
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "金具付きの木箱"
+    }
+  ],
+  "never": [
+    "ふたは開かない"
+  ],
+  "asset": "model.glb",
+  "order": 20,
+  "backdrop": "799597",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.87739,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

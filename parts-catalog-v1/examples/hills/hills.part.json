@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "hills",
+  "kind": "sky",
+  "ja": "山並みと白い雲",
+  "words": [
+    "昼",
+    "雲",
+    "空",
+    "sky",
+    "mountain"
+  ],
+  "module": "samples.py",
+  "call": "load('hills')",
+  "world": "modern",
+  "region": "山地",
+  "hours": [
+    "day",
+    "dusk"
+  ],
+  "size_m": [
+    3.40172,
+    1.69658,
+    2.00934
+  ],
+  "views": [
+    {
+      "eye": [
+        4.2711,
+        -8.20801,
+        4.57373
+      ],
+      "look": [
+        0.04123999923467636,
+        -0.12032999843358994,
+        0.7078199982643127
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "山並みと白い雲"
+    }
+  ],
+  "never": [
+    "重ね絵用の立体模型"
+  ],
+  "asset": "model.glb",
+  "order": 26,
+  "backdrop": "a6bdc2",
+  "from": "Original procedural study, MIT"
+}

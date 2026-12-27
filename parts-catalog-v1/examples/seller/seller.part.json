@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "seller",
+  "kind": "person",
+  "ja": "果物売り",
+  "words": [
+    "商い",
+    "果実",
+    "vendor"
+  ],
+  "module": "samples.py",
+  "call": "load('seller')",
+  "world": "medieval",
+  "region": "市街",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.785,
+    0.81565,
+    1.78799
+  ],
+  "views": [
+    {
+      "eye": [
+        2.69956,
+        -5.05652,
+        3.41568
+      ],
+      "look": [
+        0.027559999376535416,
+        0.05245999991893768,
+        0.9735900163650513
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "果物売り"
+    }
+  ],
+  "never": [
+    "器と手の接触は概略"
+  ],
+  "asset": "model.glb",
+  "order": 28,
+  "backdrop": "cdbfa7",
+  "from": "Original procedural study, MIT"
+}

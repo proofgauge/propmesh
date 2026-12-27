@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "name": "well",
+  "kind": "place",
+  "ja": "つるべ井戸",
+  "words": [
+    "水",
+    "井戸",
+    "桶",
+    "well"
+  ],
+  "module": "samples.py",
+  "call": "load('well')",
+  "world": "bible",
+  "region": "中庭",
+  "hours": [
+    "day",
+    "dusk"
+  ],
+  "size_m": [
+    1.957,
+    1.56,
+    1.83455
+  ],
+  "views": [
+    {
+      "eye": [
+        3.48947,
+        -6.61214,
+        3.99259
+      ],
+      "look": [
+        0.039810001850128174,
+        -0.01623000018298626,
+        0.8397499918937683
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "つるべ井戸"
+    }
+  ],
+  "never": [
+    "水面は静止"
+  ],
+  "asset": "model.glb",
+  "order": 12,
+  "backdrop": "c8bdb0",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -1.321,
+      0
+    ],
+    [
+      1.5105,
+      0,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

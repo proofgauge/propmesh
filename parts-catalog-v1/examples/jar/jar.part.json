@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "name": "jar",
+  "kind": "prop",
+  "ja": "青釉の水差し",
+  "words": [
+    "器",
+    "陶器",
+    "水瓶",
+    "jug"
+  ],
+  "module": "samples.py",
+  "call": "load('jar')",
+  "world": "bible",
+  "region": "中庭",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.52307,
+    0.45436,
+    0.62
+  ],
+  "views": [
+    {
+      "eye": [
+        1.04876,
+        -2.00765,
+        1.27366
+      ],
+      "look": [
+        -0.0016799999866634607,
+        0.0008399999933317304,
+        0.31360000371932983
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "青釉の水差し"
+    }
+  ],
+  "never": [
+    "中の水は省略"
+  ],
+  "asset": "model.glb",
+  "order": 2,
+  "backdrop": "c4906c",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.76818,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "points": {
+    "取っ手": [
+      [
+        0.237314,
+        0,
+        0.49
+      ]
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "name": "desk",
+  "kind": "prop",
+  "ja": "写字机と巻物",
+  "words": [
+    "机",
+    "文机",
+    "書記",
+    "羽根ペン",
+    "desk",
+    "scroll"
+  ],
+  "module": "samples.py",
+  "call": "load('desk')",
+  "world": "7c",
+  "region": "書斎",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.45599,
+    0.76739,
+    1.35196
+  ],
+  "views": [
+    {
+      "eye": [
+        2.57065,
+        -4.91387,
+        2.97468
+      ],
+      "look": [
+        0.008910000324249268,
+        -0.015709999948740005,
+        0.6333600282669067
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "写字机と巻物"
+    }
+  ],
+  "never": [
+    "引き出しは固定"
+  ],
+  "asset": "model.glb",
+  "order": 1,
+  "backdrop": "c9b697",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.92469,
+      0
+    ],
+    [
+      1.26,
+      0,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

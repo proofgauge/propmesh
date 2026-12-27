@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "name": "lamp",
+  "kind": "prop",
+  "ja": "真鍮の手提げ灯",
+  "words": [
+    "机上",
+    "灯",
+    "火",
+    "燈",
+    "ランタン",
+    "lantern"
+  ],
+  "module": "samples.py",
+  "call": "load('lamp')",
+  "world": "7c",
+  "region": "書斎",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.29515,
+    0.293,
+    0.6
+  ],
+  "views": [
+    {
+      "eye": [
+        0.96451,
+        -1.844,
+        1.16954
+      ],
+      "look": [
+        0.0020600000862032175,
+        -0.0037499999161809683,
+        0.289900004863739
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "真鍮の手提げ灯"
+    }
+  ],
+  "never": [
+    "光源は固定"
+  ],
+  "asset": "model.glb",
+  "order": 5,
+  "backdrop": "554f46",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.6875,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

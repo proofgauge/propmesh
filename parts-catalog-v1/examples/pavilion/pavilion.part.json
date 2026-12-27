@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "name": "pavilion",
+  "kind": "place",
+  "ja": "瓦屋根の回廊",
+  "words": [
+    "列柱",
+    "柱",
+    "廊下",
+    "arcade"
+  ],
+  "module": "samples.py",
+  "call": "load('pavilion')",
+  "world": "7c",
+  "region": "中庭",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    4.2,
+    2.67398,
+    3.03005
+  ],
+  "views": [
+    {
+      "eye": [
+        6.57445,
+        -12.63459,
+        7.19196
+      ],
+      "look": [
+        0.03296000137925148,
+        -0.12696999311447144,
+        1.213320016860962
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "瓦屋根の回廊"
+    }
+  ],
+  "never": [
+    "一間分の展示模型"
+  ],
+  "asset": "model.glb",
+  "order": 10,
+  "backdrop": "b49b83",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -1.87799,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

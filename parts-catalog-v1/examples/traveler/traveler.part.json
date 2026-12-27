@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "traveler",
+  "kind": "person",
+  "ja": "旅装の商人",
+  "words": [
+    "商人",
+    "外套",
+    "旅人",
+    "merchant"
+  ],
+  "module": "samples.py",
+  "call": "load('traveler')",
+  "world": "medieval",
+  "region": "街道",
+  "hours": [
+    "day",
+    "dusk"
+  ],
+  "size_m": [
+    0.79293,
+    0.60863,
+    1.78799
+  ],
+  "views": [
+    {
+      "eye": [
+        2.71938,
+        -5.22607,
+        3.43419
+      ],
+      "look": [
+        -0.01834000088274479,
+        0.008589999750256538,
+        0.9320300221443176
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "旅装の商人"
+    }
+  ],
+  "never": [
+    "歩行開始時の姿勢のみ"
+  ],
+  "asset": "model.glb",
+  "order": 4,
+  "backdrop": "809496",
+  "from": "Original procedural study, MIT"
+}

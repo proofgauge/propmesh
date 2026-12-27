@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "boat",
+  "kind": "prop",
+  "ja": "一本帆の小舟",
+  "words": [
+    "船",
+    "水辺",
+    "漁",
+    "boat",
+    "sail"
+  ],
+  "module": "samples.py",
+  "call": "load('boat')",
+  "world": "bible",
+  "region": "港",
+  "hours": [
+    "day",
+    "dusk"
+  ],
+  "size_m": [
+    3.44489,
+    1.22135,
+    2.46205
+  ],
+  "views": [
+    {
+      "eye": [
+        4.0814,
+        -7.58379,
+        4.86899
+      ],
+      "look": [
+        0.09196999669075012,
+        0.044179998338222504,
+        1.222830057144165
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "一本帆の小舟"
+    }
+  ],
+  "never": [
+    "船底と操舵具を簡略化"
+  ],
+  "asset": "model.glb",
+  "order": 6,
+  "backdrop": "91a8b2",
+  "from": "Original procedural study, MIT"
+}

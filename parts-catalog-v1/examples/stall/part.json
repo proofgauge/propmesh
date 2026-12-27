@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "name": "stall",
+  "kind": "place",
+  "ja": "果物の露店",
+  "words": [
+    "屋台",
+    "天幕",
+    "果実",
+    "market"
+  ],
+  "module": "samples.py",
+  "call": "load('stall')",
+  "world": "medieval",
+  "region": "市街",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    2.412,
+    1.369,
+    2.37522
+  ],
+  "views": [
+    {
+      "eye": [
+        4.64659,
+        -8.87042,
+        5.42013
+      ],
+      "look": [
+        0.007280000019818544,
+        0.00015999999595806003,
+        1.1799900531768799
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "果物の露店"
+    }
+  ],
+  "never": [
+    "売り手は含まない"
+  ],
+  "asset": "model.glb",
+  "order": 7,
+  "backdrop": "c5a98d",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -1.2255,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

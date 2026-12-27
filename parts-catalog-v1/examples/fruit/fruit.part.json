@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "name": "fruit",
+  "kind": "prop",
+  "ja": "柑橘の盛り鉢",
+  "words": [
+    "机上",
+    "果物",
+    "皿",
+    "fruit"
+  ],
+  "module": "samples.py",
+  "call": "load('fruit')",
+  "world": "modern",
+  "region": "広間",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.5166,
+    0.512,
+    0.34392
+  ],
+  "views": [
+    {
+      "eye": [
+        0.6286,
+        -1.2019,
+        0.74768
+      ],
+      "look": [
+        -0.00019999999494757503,
+        0.00039000000106170774,
+        0.17298999428749084
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "柑橘の盛り鉢"
+    }
+  ],
+  "never": [
+    "果実は一組の固定形"
+  ],
+  "asset": "model.glb",
+  "order": 14,
+  "backdrop": "7d9d91",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.797,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

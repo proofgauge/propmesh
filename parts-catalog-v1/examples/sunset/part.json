@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "sunset",
+  "kind": "sky",
+  "ja": "夕映えの稜線",
+  "words": [
+    "夕日",
+    "山",
+    "空",
+    "sunset"
+  ],
+  "module": "samples.py",
+  "call": "load('sunset')",
+  "world": "7c",
+  "region": "山地",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    3.40195,
+    1.69619,
+    2.00934
+  ],
+  "views": [
+    {
+      "eye": [
+        4.27136,
+        -8.20776,
+        4.57368
+      ],
+      "look": [
+        0.04154999926686287,
+        -0.120169997215271,
+        0.7078099846839905
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "夕映えの稜線"
+    }
+  ],
+  "never": [
+    "夕色の固定模型"
+  ],
+  "asset": "model.glb",
+  "order": 27,
+  "backdrop": "d89b70",
+  "from": "Original procedural study, MIT"
+}

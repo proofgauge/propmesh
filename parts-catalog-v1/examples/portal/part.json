@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "name": "portal",
+  "kind": "place",
+  "ja": "石造りの門",
+  "words": [
+    "門扉",
+    "階段",
+    "街道",
+    "gate"
+  ],
+  "module": "samples.py",
+  "call": "load('portal')",
+  "world": "7c",
+  "region": "市街",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    4.13183,
+    2.65265,
+    3.32801
+  ],
+  "views": [
+    {
+      "eye": [
+        6.87879,
+        -13.20988,
+        7.57744
+      ],
+      "look": [
+        0.04221000149846077,
+        -0.13801999390125275,
+        1.3290899991989136
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "石造りの門"
+    }
+  ],
+  "never": [
+    "戸は閉じた状態"
+  ],
+  "asset": "model.glb",
+  "order": 3,
+  "backdrop": "849895",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -1.86732,
+      0
+    ],
+    [
+      2.59791,
+      0,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "table",
+  "kind": "prop",
+  "ja": "長い食卓",
+  "words": [
+    "机",
+    "卓",
+    "料理",
+    "dinner",
+    "table"
+  ],
+  "module": "samples.py",
+  "call": "load('table')",
+  "world": "7c",
+  "region": "広間",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.45612,
+    0.77012,
+    0.91799
+  ],
+  "views": [
+    {
+      "eye": [
+        1.92041,
+        -3.66998,
+        2.14401
+      ],
+      "look": [
+        0.012350000441074371,
+        -0.02167999930679798,
+        0.4001300036907196
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "長い食卓"
+    }
+  ],
+  "never": [
+    "食器は卓上に固定"
+  ],
+  "asset": "model.glb",
+  "order": 19,
+  "backdrop": "bcb8a5",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.92606,
+      0
+    ],
+    [
+      1.26006,
+      0,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "lyre",
+  "kind": "prop",
+  "ja": "木製の竪琴",
+  "words": [
+    "弦",
+    "楽器",
+    "lyre"
+  ],
+  "module": "samples.py",
+  "call": "load('lyre')",
+  "world": "bible",
+  "region": "広間",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.566,
+    0.16974,
+    0.77175
+  ],
+  "views": [
+    {
+      "eye": [
+        1.21146,
+        -2.29126,
+        1.51305
+      ],
+      "look": [
+        0.005419999826699495,
+        0.014739999547600746,
+        0.41078001260757446
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "木製の竪琴"
+    }
+  ],
+  "never": [
+    "音声なし"
+  ],
+  "asset": "model.glb",
+  "order": 24,
+  "backdrop": "ae9678",
+  "from": "Original procedural study, MIT"
+}

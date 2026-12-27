@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "name": "chair",
+  "kind": "prop",
+  "ja": "木の肘なし椅子",
+  "words": [
+    "席",
+    "椅子",
+    "机",
+    "腰掛け",
+    "chair"
+  ],
+  "module": "samples.py",
+  "call": "load('chair')",
+  "world": "modern",
+  "region": "書斎",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.554,
+    0.51909,
+    1.10898
+  ],
+  "views": [
+    {
+      "eye": [
+        2.00696,
+        -3.83489,
+        2.37661
+      ],
+      "look": [
+        0.0028899998869746923,
+        -0.0030300000216811895,
+        0.5449900031089783
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "木の肘なし椅子"
+    }
+  ],
+  "never": [
+    "背もたれと布は固定"
+  ],
+  "asset": "model.glb",
+  "order": 11,
+  "backdrop": "89a6a6",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.80055,
+      0
+    ],
+    [
+      0.809,
+      0,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "seat": [
+    [
+      0,
+      0,
+      0.53049,
+      180
+    ]
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "direction",
+  "kind": "act",
+  "ja": "遠くを指す",
+  "words": [
+    "案内",
+    "指す",
+    "point"
+  ],
+  "module": "samples.py",
+  "call": "load('direction')",
+  "world": "medieval",
+  "region": "港",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.2282,
+    0.51911,
+    1.78799
+  ],
+  "views": [
+    {
+      "eye": [
+        2.63661,
+        -5.12331,
+        3.41557
+      ],
+      "look": [
+        -0.04715999960899353,
+        0.008179999887943268,
+        0.9627100229263306
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "遠くを指す"
+    }
+  ],
+  "never": [
+    "腕の角度は固定"
+  ],
+  "asset": "model.glb",
+  "order": 23,
+  "backdrop": "a69685",
+  "from": "Original procedural study, MIT"
+}

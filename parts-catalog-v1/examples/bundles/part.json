@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "name": "bundles",
+  "kind": "prop",
+  "ja": "革綴じの本",
+  "words": [
+    "本",
+    "机",
+    "ひも",
+    "書物",
+    "books"
+  ],
+  "module": "samples.py",
+  "call": "load('bundles')",
+  "world": "medieval",
+  "region": "書斎",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.5074,
+    0.39164,
+    0.23345
+  ],
+  "views": [
+    {
+      "eye": [
+        0.65476,
+        -1.26045,
+        0.6816
+      ],
+      "look": [
+        0.0026199999265372753,
+        -0.01351999957114458,
+        0.08557000011205673
+      ],
+      "lens": 69.60084,
+      "hour": "day",
+      "says": "革綴じの本"
+    }
+  ],
+  "never": [
+    "ページは分かれていない"
+  ],
+  "asset": "model.glb",
+  "order": 9,
+  "backdrop": "9aa8a4",
+  "from": "Original procedural study, MIT",
+  "stand": [
+    [
+      0,
+      -0.73682,
+      0
+    ]
+  ],
+  "ground": "ground(x,y) -> z"
+}
