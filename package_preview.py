@@ -25,9 +25,13 @@ def build():
                 if src.stat().st_size<1000:
                     raise ValueError('Empty media')
                 z.write(src,src.name)
-        for n in ['QA.ja.md','SOURCES.ja.md','LIMITS.ja.md','直し方.md',
+        for n in ['QA.ja.md','SOURCES.ja.md','LIMITS.ja.md','直し方.md','REPRODUCE.ja.md',
                   'qa/summary.csv','qa/bench.csv','qa/errors.csv']:
-            z.write(n,Path(n).name)
+            z.write(n,n)
+        for key in SHOTS:
+            for suffix in ('.csv','.json','-decoded.json'):
+                n=f'qa/{key}{suffix}'
+                z.write(n,n)
     with zipfile.ZipFile(draft) as z:
         if z.testzip() is not None:
             raise OSError('Archive integrity check failed')
