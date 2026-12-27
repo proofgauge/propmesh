@@ -36,8 +36,9 @@ dev = [
 [project.scripts]
 propmesh = "propmesh.cli:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.setuptools]
+packages = ["propmesh", "materials"]
+package-dir = {propmesh = "src/propmesh", materials = "materials"}
 
 [tool.ruff]
 line-length = 100
