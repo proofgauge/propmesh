@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手元の品を見比べる</title>
+<style>
+body{background:#161a1e;color:#faf6ed;font:17px/1.5 system-ui;max-width:1090px;margin:auto}
+main{display:grid;grid-template-columns:3fr 1.1fr;gap:24px;padding:14px}h1{font-size:1.23rem;margin-top:4px}
+img{width:100%;display:block;object-fit:contain;max-height:94vh}button{padding:9px 12px;border:1px solid #c1905a;color:#ffe1c6;background:#302925;margin:0 3px 6px 0;font-size:1rem;border-radius:4px}
+button:hover,button:focus-visible{background:#784723}#scores button{min-width:20%}#end{white-space:pre-line}table{border-collapse:collapse}td,th{padding:6px 14px;border-bottom:1px solid #82694a;text-align:right}td:first-child{text-align:left}
+@media(max-width:730px){main{grid-template-columns:1fr;gap:10px}img{max-height:59vh}}
+</style>
+<main><img id="photo" alt="試料"><section>
+<h1 id="q"></h1>
+<div id="stage">
+<p>本物の品にどれくらい見えますか。まず正面を見て、必要に応じて向きを替えてください。名前と点数は全員が答えた後に表示します。</p>
+<div id="views"></div>
+<p>1は作り物に見える、10は本物に見える。点を押すと次へ進みます。</p>
+<div id="scores"></div>
+</div>
+<div id="end"></div></section></main>
+<script>
+const items=[['chalice','銀杯'],['sherd','陶片'],['solidus','金貨'],['denarius','銀貨'],['mite','銅貨'],['tapers','燭台'],['matrix','印章'],['wax','封蝋'],['key','鍵'],['lamp','吊り灯']]
+const $=id=>document.getElementById(id),scores=[[],[]]
+let round=0,i=0,order=[]
+function btn(id,l,fn){let b=document.createElement('button');b.textContent=l;b.onclick=fn;$(id).appendChild(b)}
+function begin(){i=0;order=items.map((x,k)=>k)
+ for(let j=9;j;j--){let a=Math.floor(Math.random()*(j+1));[order[j],order[a]]=[order[a],order[j]]}
+ $('end').replaceChildren();$('photo').hidden=false;$('photo').style.display='block';$('stage').hidden=false;update()}
+function show(j){$('photo').src='views/'+items[order[i]][0]+j+'.jpg'}
+function update(){$('q').textContent=(round+1)+'人目　'+(i+1)+' / 10';show(0)}
+function record(n){
+ if(!$('photo').complete||!$('photo').naturalWidth)return
+ scores[round][order[i]]=n
+ if(++i<10){update();return}
+ $('stage').hidden=true;$('photo').style.display='none'
+ if(++round==1){$('q').textContent='一人目の回答を預かりました';btn('end','二人目を始める',begin);return}
+ $('q').textContent='採点結果'
+ let t=document.createElement('table'),caption=t.insertRow()
+ for(let v of ['品','1','2','両方8以上'])caption.insertCell().textContent=v
+ items.forEach((item,k)=>{let r=t.insertRow()
+  for(let v of [item[1],scores[0][k],scores[1][k],Math.min(scores[0][k],scores[1][k])>=8?'○':'要再検討'])r.insertCell().textContent=v})
+ $('end').append(t)
+}
+for(let k=0;k<3;k++)btn('views','向き '+(k+1),()=>show(k))
+for(let k=1;k<=10;k++)btn('scores',k,()=>record(k))
+begin()
+</script>
+</html>
