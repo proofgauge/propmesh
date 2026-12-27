@@ -1,0 +1,10 @@
+rule,condition,advice,source
+cut,情報が変わるとき,前の動作の終点を基準に次の絵で続ける,https://learnaboutfilm.com/film-language/editing/
+shape-match,同じ形または明暗の配置が対応,場所が変わるときに共通の輪郭を画面上の同じ位置に合わせて切る,https://filmanalysis.yale.edu/editing/
+light-match,明るさの差が0.35以上,両側の明部の位置と明るさをそろえる。図形の一致を光へ応用した独自の案,https://filmanalysis.yale.edu/editing/
+fade,一区切りして時間や場所を変える,末尾で暗くし冒頭で明るさを戻す。連続する会話では避ける,https://learnaboutfilm.com/film-language/editing/
+sound-lead,次の音声の記録がある,次の場所の音を先に聞かせてから広さを変える,https://learnaboutfilm.com/film-language/editing/
+eyeline,向き合う人が同じ方向を見ている,視線の先を受ける絵へつなぐ,https://filmanalysis.yale.edu/editing/
+scale,同じ広さが3枚連続,意味のある物の寄りか位置関係を示す全景に置く,独自の目安
+axis,同じ場所で方位の差12度以下かつ画角区分が1段差以内,向きを保ち広さを2段変える,独自の目安
+hold,新しい情報なしで10秒超,細部を入れるか途中で広さを切り替える,独自の目安

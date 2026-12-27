@@ -1,0 +1,137 @@
+[
+  [
+    {
+      "id": "R001",
+      "place": "庭",
+      "person": "A",
+      "scale": "medium",
+      "angle": 10,
+      "gaze": 1,
+      "light": 0.53,
+      "seconds": 3,
+      "words": "",
+      "action": "持つ",
+      "prop": "器",
+      "looks_at": "B"
+    },
+    {
+      "id": "R002",
+      "place": "庭",
+      "person": "B",
+      "scale": "medium",
+      "angle": 50,
+      "gaze": -1,
+      "light": 0.53,
+      "seconds": 3,
+      "words": "",
+      "action": "渡す",
+      "prop": "器",
+      "looks_at": "A"
+    },
+    {
+      "id": "R003",
+      "place": "庭",
+      "person": "A",
+      "scale": "medium",
+      "angle": 95,
+      "gaze": 1,
+      "light": 0.53,
+      "seconds": 3,
+      "words": "",
+      "action": "置く",
+      "prop": "器",
+      "looks_at": "B"
+    }
+  ],
+  [
+    {
+      "id": "R001",
+      "place": "浜",
+      "person": "A",
+      "scale": "wide",
+      "angle": 3,
+      "gaze": 1,
+      "light": 0.64,
+      "seconds": 5.53,
+      "words": "",
+      "action": "見る",
+      "prop": "布",
+      "looks_at": "B"
+    },
+    {
+      "id": "R002",
+      "place": "浜",
+      "person": "B",
+      "scale": "medium",
+      "angle": 60,
+      "gaze": -1,
+      "light": 0.64,
+      "seconds": 1.6,
+      "words": "",
+      "action": "見る",
+      "prop": "布",
+      "looks_at": "A"
+    },
+    {
+      "id": "R003",
+      "place": "浜",
+      "person": "A",
+      "scale": "close",
+      "angle": 106,
+      "gaze": -1,
+      "light": 0.64,
+      "seconds": 2.94,
+      "words": "",
+      "action": "見る",
+      "prop": "布",
+      "looks_at": "B"
+    }
+  ],
+  [
+    {
+      "id": "R001",
+      "place": "小屋",
+      "person": "A",
+      "scale": "wide",
+      "angle": 0,
+      "gaze": 1,
+      "light": 0.31,
+      "seconds": 5.53,
+      "words": "",
+      "action": "見る",
+      "prop": "輪",
+      "looks_at": "B",
+      "motif": "輪"
+    },
+    {
+      "id": "R002",
+      "place": "小屋",
+      "person": "B",
+      "scale": "medium",
+      "angle": 90,
+      "gaze": -1,
+      "light": 0.21,
+      "seconds": 1.6,
+      "words": "",
+      "action": "見る",
+      "prop": "輪",
+      "looks_at": "A",
+      "motif": "輪"
+    },
+    {
+      "id": "R003",
+      "place": "橋",
+      "person": "A",
+      "scale": "close",
+      "angle": 180,
+      "gaze": 1,
+      "light": 0.87,
+      "seconds": 2.94,
+      "words": "",
+      "action": "見る",
+      "prop": "輪",
+      "looks_at": "B",
+      "motif": "輪"
+    }
+  ]
+]

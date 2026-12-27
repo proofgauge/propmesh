@@ -1,0 +1,982 @@
+[
+  {
+    "id": "Q01",
+    "sequence": [
+      {
+        "id": "R026",
+        "place": "水場",
+        "person": "B",
+        "scale": "detail",
+        "angle": 237,
+        "gaze": -1,
+        "light": 0.42,
+        "seconds": 4.13,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R027",
+        "place": "水場",
+        "person": "A",
+        "scale": "wide",
+        "angle": 292,
+        "gaze": 1,
+        "light": 0.26,
+        "seconds": 1.31,
+        "words": "語句5",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R028",
+        "place": "水場",
+        "person": "B",
+        "scale": "medium",
+        "angle": 345,
+        "gaze": -1,
+        "light": 0.83,
+        "seconds": 3.74,
+        "words": "語句6",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "石の寄りを間に挟み、戻りで目線を左へ向ける。（+1枚）",
+    "B": "切り際の明部を同じ位置に置き、前の終端と次の冒頭の明るさを0.55に寄せる。（+0枚）"
+  },
+  {
+    "id": "Q02",
+    "sequence": [
+      {
+        "id": "R116",
+        "place": "木立",
+        "person": "B",
+        "scale": "medium",
+        "angle": 249,
+        "gaze": -1,
+        "light": 0.441,
+        "seconds": 5.71,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R117",
+        "place": "木立",
+        "person": "A",
+        "scale": "close",
+        "angle": 296,
+        "gaze": 1,
+        "light": 0.406,
+        "seconds": 4.44,
+        "words": "語句4",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R118",
+        "place": "木立",
+        "person": "B",
+        "scale": "detail",
+        "angle": 344,
+        "gaze": 1,
+        "light": 0.498,
+        "seconds": 5.89,
+        "words": "語句5",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "目線を画面左へ向け、前の視線と対応させる。（+0枚）",
+    "B": "次の絵の明るさを前に合わせ、明暗差の小さな同じ物で切る。（+0枚）"
+  },
+  {
+    "id": "Q03",
+    "sequence": [
+      {
+        "id": "R098",
+        "place": "丘",
+        "person": "B",
+        "scale": "detail",
+        "angle": 248,
+        "gaze": -1,
+        "light": 0.42,
+        "seconds": 1.44,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R099",
+        "place": "丘",
+        "person": "A",
+        "scale": "wide",
+        "angle": 292,
+        "gaze": 1,
+        "light": 0.26,
+        "seconds": 2.39,
+        "words": "語句0",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R100",
+        "place": "丘",
+        "person": "B",
+        "scale": "medium",
+        "angle": 339,
+        "gaze": -1,
+        "light": 0.83,
+        "seconds": 6.3,
+        "words": "語句1",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "同じ位置で細部に切り替え、石の動きを見せる。（+0枚）",
+    "B": "切り際の明部を同じ位置に置き、前の終端と次の冒頭の明るさを0.55に寄せる。（+0枚）"
+  },
+  {
+    "id": "Q04",
+    "sequence": [
+      {
+        "id": "R002",
+        "place": "庭",
+        "person": "B",
+        "scale": "detail",
+        "angle": 251,
+        "gaze": -1,
+        "light": 0.626,
+        "seconds": 2.83,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R003",
+        "place": "庭",
+        "person": "A",
+        "scale": "wide",
+        "angle": 292,
+        "gaze": 1,
+        "light": 0.433,
+        "seconds": 1.64,
+        "words": "語句2",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R004",
+        "place": "庭",
+        "person": "B",
+        "scale": "medium",
+        "angle": 288,
+        "gaze": -1,
+        "light": 0.436,
+        "seconds": 5.31,
+        "words": "語句3",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "同じ位置で寄りに切り替え、器の動きを見せる。（+0枚）",
+    "B": "切り際の明部を同じ位置に置き、前の終端と次の冒頭の明るさを0.55に寄せる。（+0枚）"
+  },
+  {
+    "id": "Q05",
+    "sequence": [
+      {
+        "id": "R170",
+        "place": "庭",
+        "person": "B",
+        "scale": "detail",
+        "angle": 242,
+        "gaze": -1,
+        "light": 0.43,
+        "seconds": 2.84,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R171",
+        "place": "庭",
+        "person": "A",
+        "scale": "wide",
+        "angle": 299,
+        "gaze": 1,
+        "light": 0.47,
+        "seconds": 6.48,
+        "words": "語句2",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R172",
+        "place": "庭",
+        "person": "B",
+        "scale": "medium",
+        "angle": 339,
+        "gaze": -1,
+        "light": 0.499,
+        "seconds": 14.68,
+        "words": "語句3",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "器の細部を1.8秒切り出して戻す。前後の音は残す。（+2枚）",
+    "B": "同じ位置で細部に切り替え、石の動きを見せる。（+0枚）"
+  },
+  {
+    "id": "Q06",
+    "sequence": [
+      {
+        "id": "R158",
+        "place": "木立",
+        "person": "B",
+        "scale": "detail",
+        "angle": 239,
+        "gaze": -1,
+        "light": 0.623,
+        "seconds": 1.44,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R159",
+        "place": "木立",
+        "person": "A",
+        "scale": "wide",
+        "angle": 294,
+        "gaze": 1,
+        "light": 0.365,
+        "seconds": 7.0,
+        "words": "語句4",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R160",
+        "place": "木立",
+        "person": "B",
+        "scale": "medium",
+        "angle": 333,
+        "gaze": -1,
+        "light": 0.378,
+        "seconds": 13.0,
+        "words": "語句5",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "器の細部を1.8秒切り出して戻す。前後の音は残す。（+2枚）",
+    "B": "目線を画面左へ向け、前の視線と対応させる。（+0枚）"
+  },
+  {
+    "id": "Q07",
+    "sequence": [
+      {
+        "id": "R122",
+        "place": "橋",
+        "person": "B",
+        "scale": "detail",
+        "angle": 248,
+        "gaze": -1,
+        "light": 0.392,
+        "seconds": 6.86,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R123",
+        "place": "橋",
+        "person": "A",
+        "scale": "wide",
+        "angle": 297,
+        "gaze": 1,
+        "light": 0.436,
+        "seconds": 2.66,
+        "words": "語句3",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R124",
+        "place": "橋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 342,
+        "gaze": -1,
+        "light": 0.411,
+        "seconds": 14.89,
+        "words": "語句4",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "同じ位置で細部に切り替え、石の動きを見せる。（+0枚）",
+    "B": "器の細部を1.8秒切り出して戻す。前後の音は残す。（+2枚）"
+  },
+  {
+    "id": "Q08",
+    "sequence": [
+      {
+        "id": "R164",
+        "place": "橋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 235,
+        "gaze": -1,
+        "light": 0.532,
+        "seconds": 4.08,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R165",
+        "place": "橋",
+        "person": "A",
+        "scale": "close",
+        "angle": 285,
+        "gaze": 1,
+        "light": 0.354,
+        "seconds": 1.77,
+        "words": "語句3",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R166",
+        "place": "橋",
+        "person": "B",
+        "scale": "detail",
+        "angle": 346,
+        "gaze": 1,
+        "light": 0.403,
+        "seconds": 4.78,
+        "words": "語句4",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "器の細部を1.8秒切り出して戻す。前後の音は残す。（+2枚）",
+    "B": "目線を画面左へ向け、前の視線と対応させる。（+0枚）"
+  },
+  {
+    "id": "Q09",
+    "sequence": [
+      {
+        "id": "R152",
+        "place": "水場",
+        "person": "B",
+        "scale": "medium",
+        "angle": 235,
+        "gaze": -1,
+        "light": 0.384,
+        "seconds": 7.1,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R153",
+        "place": "水場",
+        "person": "A",
+        "scale": "medium",
+        "angle": 287,
+        "gaze": 1,
+        "light": 0.493,
+        "seconds": 5.55,
+        "words": "語句5",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R154",
+        "place": "水場",
+        "person": "B",
+        "scale": "medium",
+        "angle": 348,
+        "gaze": -1,
+        "light": 0.544,
+        "seconds": 2.6,
+        "words": "語句6",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "同じ位置で細部に切り替え、石の動きを見せる。（+0枚）",
+    "B": "次の音を0.3秒先に出し、その後に全景へつなぐ。（+0枚）"
+  },
+  {
+    "id": "Q10",
+    "sequence": [
+      {
+        "id": "R176",
+        "place": "浜",
+        "person": "B",
+        "scale": "medium",
+        "angle": 251,
+        "gaze": -1,
+        "light": 0.42,
+        "seconds": 5.09,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R177",
+        "place": "浜",
+        "person": "A",
+        "scale": "close",
+        "angle": 293,
+        "gaze": 1,
+        "light": 0.26,
+        "seconds": 4.48,
+        "words": "語句1",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R178",
+        "place": "浜",
+        "person": "B",
+        "scale": "detail",
+        "angle": 333,
+        "gaze": -1,
+        "light": 0.83,
+        "seconds": 1.43,
+        "words": "語句2",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "切り際の明部を同じ位置に置き、前の終端と次の冒頭の明るさを0.55に寄せる。（+0枚）",
+    "B": "次の音を0.3秒先に出し、その後に全景へつなぐ。（+0枚）"
+  },
+  {
+    "id": "Q11",
+    "sequence": [
+      {
+        "id": "R062",
+        "place": "小屋",
+        "person": "B",
+        "scale": "detail",
+        "angle": 239,
+        "gaze": -1,
+        "light": 0.347,
+        "seconds": 3.9,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R063",
+        "place": "小屋",
+        "person": "A",
+        "scale": "wide",
+        "angle": 299,
+        "gaze": 1,
+        "light": 0.56,
+        "seconds": 1.32,
+        "words": "語句6",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R064",
+        "place": "小屋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 335,
+        "gaze": -1,
+        "light": 0.635,
+        "seconds": 10.79,
+        "words": "語句0",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "器の細部を1.8秒切り出して戻す。前後の音は残す。（+2枚）",
+    "B": "次の絵の明るさを前に合わせ、明暗差の小さな同じ物で切る。（+0枚）"
+  },
+  {
+    "id": "Q12",
+    "sequence": [
+      {
+        "id": "R080",
+        "place": "橋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 244,
+        "gaze": -1,
+        "light": 0.577,
+        "seconds": 3.74,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R081",
+        "place": "橋",
+        "person": "A",
+        "scale": "medium",
+        "angle": 291,
+        "gaze": 1,
+        "light": 0.614,
+        "seconds": 1.61,
+        "words": "語句3",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R082",
+        "place": "橋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 335,
+        "gaze": -1,
+        "light": 0.556,
+        "seconds": 2.3,
+        "words": "語句4",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "石の細部を1.8秒切り出して戻す。前後の音は残す。（+2枚）",
+    "B": "同じ位置で細部に切り替え、石の動きを見せる。（+0枚）"
+  },
+  {
+    "id": "Q13",
+    "sequence": [
+      {
+        "id": "R020",
+        "place": "小屋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 240,
+        "gaze": -1,
+        "light": 0.42,
+        "seconds": 1.88,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R021",
+        "place": "小屋",
+        "person": "A",
+        "scale": "close",
+        "angle": 300,
+        "gaze": 1,
+        "light": 0.26,
+        "seconds": 3.75,
+        "words": "語句6",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R022",
+        "place": "小屋",
+        "person": "B",
+        "scale": "detail",
+        "angle": 338,
+        "gaze": -1,
+        "light": 0.83,
+        "seconds": 3.93,
+        "words": "語句0",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "4.2秒で細部に切り替え、残りは器に注目させる。（+1枚）",
+    "B": "切り際の明部を同じ位置に置き、前の終端と次の冒頭の明るさを0.55に寄せる。（+0枚）"
+  },
+  {
+    "id": "Q14",
+    "sequence": [
+      {
+        "id": "R086",
+        "place": "庭",
+        "person": "B",
+        "scale": "detail",
+        "angle": 244,
+        "gaze": -1,
+        "light": 0.361,
+        "seconds": 4.86,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R087",
+        "place": "庭",
+        "person": "A",
+        "scale": "wide",
+        "angle": 298,
+        "gaze": 1,
+        "light": 0.386,
+        "seconds": 6.34,
+        "words": "語句2",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R088",
+        "place": "庭",
+        "person": "B",
+        "scale": "medium",
+        "angle": 297,
+        "gaze": -1,
+        "light": 0.488,
+        "seconds": 3.03,
+        "words": "語句3",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "切り際の明部を同じ位置に置き、前の終端と次の冒頭の明るさを0.55に寄せる。（+0枚）",
+    "B": "同じ位置で寄りに切り替え、器の動きを見せる。（+0枚）"
+  },
+  {
+    "id": "Q15",
+    "sequence": [
+      {
+        "id": "R128",
+        "place": "庭",
+        "person": "B",
+        "scale": "medium",
+        "angle": 241,
+        "gaze": -1,
+        "light": 0.567,
+        "seconds": 5.16,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R129",
+        "place": "庭",
+        "person": "A",
+        "scale": "close",
+        "angle": 293,
+        "gaze": 1,
+        "light": 0.356,
+        "seconds": 2.85,
+        "words": "語句2",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R130",
+        "place": "庭",
+        "person": "B",
+        "scale": "detail",
+        "angle": 340,
+        "gaze": 1,
+        "light": 0.412,
+        "seconds": 6.99,
+        "words": "語句3",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "目線を画面左へ向け、前の視線と対応させる。（+0枚）",
+    "B": "次の音を0.3秒先に出し、その後に細部へつなぐ。（+0枚）"
+  },
+  {
+    "id": "Q16",
+    "sequence": [
+      {
+        "id": "R044",
+        "place": "庭",
+        "person": "B",
+        "scale": "medium",
+        "angle": 245,
+        "gaze": -1,
+        "light": 0.491,
+        "seconds": 6.91,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R045",
+        "place": "庭",
+        "person": "A",
+        "scale": "close",
+        "angle": 285,
+        "gaze": 1,
+        "light": 0.42,
+        "seconds": 6.8,
+        "words": "語句2",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R046",
+        "place": "庭",
+        "person": "B",
+        "scale": "detail",
+        "angle": 278,
+        "gaze": -1,
+        "light": 0.577,
+        "seconds": 1.74,
+        "words": "語句3",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "同じ位置で寄りに切り替え、器の動きを見せる。（+0枚）",
+    "B": "同じ位置で全景に切り替え、石と周囲の関係を見せる。（+0枚）"
+  },
+  {
+    "id": "Q17",
+    "sequence": [
+      {
+        "id": "R146",
+        "place": "小屋",
+        "person": "B",
+        "scale": "detail",
+        "angle": 237,
+        "gaze": -1,
+        "light": 0.432,
+        "seconds": 4.26,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R147",
+        "place": "小屋",
+        "person": "A",
+        "scale": "wide",
+        "angle": 290,
+        "gaze": 1,
+        "light": 0.574,
+        "seconds": 5.64,
+        "words": "語句6",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R148",
+        "place": "小屋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 293,
+        "gaze": -1,
+        "light": 0.629,
+        "seconds": 6.02,
+        "words": "語句0",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "同じ位置で寄りに切り替え、器の動きを見せる。（+0枚）",
+    "B": "目線を画面左へ向け、前の視線と対応させる。（+0枚）"
+  },
+  {
+    "id": "Q18",
+    "sequence": [
+      {
+        "id": "R056",
+        "place": "丘",
+        "person": "B",
+        "scale": "medium",
+        "angle": 250,
+        "gaze": -1,
+        "light": 0.442,
+        "seconds": 1.66,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R057",
+        "place": "丘",
+        "person": "A",
+        "scale": "medium",
+        "angle": 295,
+        "gaze": 1,
+        "light": 0.364,
+        "seconds": 5.28,
+        "words": "語句0",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R058",
+        "place": "丘",
+        "person": "B",
+        "scale": "medium",
+        "angle": 336,
+        "gaze": -1,
+        "light": 0.62,
+        "seconds": 1.61,
+        "words": "語句1",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "石の寄りを間に挟み、戻りで目線を左へ向ける。（+1枚）",
+    "B": "同じ位置で細部に切り替え、石の動きを見せる。（+0枚）"
+  },
+  {
+    "id": "Q19",
+    "sequence": [
+      {
+        "id": "R104",
+        "place": "小屋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 237,
+        "gaze": -1,
+        "light": 0.556,
+        "seconds": 4.47,
+        "words": "",
+        "action": "振り向く",
+        "prop": "灯り",
+        "looks_at": "A"
+      },
+      {
+        "id": "R105",
+        "place": "小屋",
+        "person": "A",
+        "scale": "medium",
+        "angle": 291,
+        "gaze": 1,
+        "light": 0.364,
+        "seconds": 4.46,
+        "words": "語句6",
+        "action": "見る",
+        "prop": "石",
+        "looks_at": "B"
+      },
+      {
+        "id": "R106",
+        "place": "小屋",
+        "person": "B",
+        "scale": "medium",
+        "angle": 345,
+        "gaze": -1,
+        "light": 0.404,
+        "seconds": 1.68,
+        "words": "語句0",
+        "action": "持つ",
+        "prop": "石",
+        "looks_at": "A"
+      }
+    ],
+    "A": "同じ位置で細部に切り替え、石の動きを見せる。（+0枚）",
+    "B": "同じ位置で寄りに切り替え、器の動きを見せる。（+0枚）"
+  },
+  {
+    "id": "Q20",
+    "sequence": [
+      {
+        "id": "R050",
+        "place": "浜",
+        "person": "B",
+        "scale": "detail",
+        "angle": 238,
+        "gaze": -1,
+        "light": 0.423,
+        "seconds": 3.41,
+        "words": "",
+        "action": "振り向く",
+        "prop": "輪",
+        "looks_at": "A"
+      },
+      {
+        "id": "R051",
+        "place": "浜",
+        "person": "A",
+        "scale": "wide",
+        "angle": 297,
+        "gaze": 1,
+        "light": 0.471,
+        "seconds": 3.87,
+        "words": "語句1",
+        "action": "見る",
+        "prop": "器",
+        "looks_at": "B"
+      },
+      {
+        "id": "R052",
+        "place": "浜",
+        "person": "B",
+        "scale": "medium",
+        "angle": 335,
+        "gaze": 1,
+        "light": 0.39,
+        "seconds": 5.55,
+        "words": "語句2",
+        "action": "持つ",
+        "prop": "器",
+        "looks_at": "A"
+      }
+    ],
+    "A": "4.2秒で細部に切り替え、残りは器に注目させる。（+1枚）",
+    "B": "目線を画面左へ向け、前の視線と対応させる。（+0枚）"
+  }
+]
