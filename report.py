@@ -87,6 +87,8 @@ def audit():
         print(summary,flush=True)
         if max(summary['ratio_mae'],summary['ratio_rmse'])>=.5:
             problems.append((key,'sequence comparison'))
+        if max(summary['peak_mae_ratio'],summary['peak_rmse_ratio'])>=.5:
+            problems.append((key,'one or more frames exceed the ratio limit'))
         motion=meta(DIR/key)
         if motion['frames']!=96 or motion['stale'] or motion['peaks'] or motion['flashes']:
             problems.append((key,'motion'))

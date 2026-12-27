@@ -4,6 +4,7 @@ Use one Blender worker for each shot (or call serially). Individual reference
 frames may resume; frame 49 already exists at full precision from make_test.py.
 """
 import sys
+import os
 import json
 import time
 import subprocess
@@ -36,8 +37,10 @@ def reference_job(root,log,seconds,minimum,offset=0,stride=1):
     indices=order if not offset else order[::-1][offset-1::stride]
     for index in indices:
         if offset:
-            free=next((j for j,k in enumerate(order) if not complete(k)),96)
-            if order.index(index)<free+5*stride:
+            # Count actual work between workers. Resuming a sparse set
+            # can leave widely separated indices only one frame apart.
+            remaining=sum(not complete(k) for k in order[:order.index(index)])
+            if remaining<5*stride:
                 break
         stamp=folder/f'{index:03}'
         if stamp.with_suffix('.json').exists() and stamp.with_suffix('.npy').exists():
@@ -79,7 +82,12 @@ def reference_job(root,log,seconds,minimum,offset=0,stride=1):
             tmp.unlink()
         if elapsed<=120:
             raise ValueError('High sample reference needs more than 120 seconds')
-        np.save(stamp.with_suffix('.npy'),display(rgb))
+        if complete(index):
+            continue
+        image=stamp.with_suffix(f'.{offset}.partial')
+        with image.open('wb') as stream:
+            np.save(stream,display(rgb))
+        os.replace(image,stamp.with_suffix('.npy'))
         passes.write_json(stamp.with_suffix('.json'),dict(seconds=elapsed,spp=count))
         print(f'REF {index} {elapsed:.3f}s {count}',flush=True)
 

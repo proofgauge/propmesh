@@ -40,6 +40,9 @@ footer {border-top:1px solid #273842;margin-top:30px;padding:20px 0}
 <div class="bar"><h2>49コマ目の細部　×2</h2><a id="full" href="chamber-2x.png">元の大きさで開く ↗</a></div>
 <figure><img src="chamber-2x.png" alt="元の画素を2倍にした同じ領域の比較"></figure>
 <figcaption>小さな画面では左右にスクロールできます。動画を止めてから別の場面を選ぶと、同じ時刻で切り替わります。</figcaption>
+<details><summary>各場面で最も誤差が大きかった所を見る</summary>
+<p>通常に対する二乗平均平方根誤差の比が最大だったコマを選び、その中で新方式の二乗誤差が最大の区画を2倍にしました。上から石室、本、木立、紙で、順に /*PEAKS*/ コマ目です。左から手本、通常、新方式です。</p>
+<figure><img src="peaks.png" alt="各場面の誤差が大きい部分" loading="lazy"></figure></details>
 <footer><p><a href="QA.ja.md">検査結果</a>　 <a href="qa/summary.csv">場面別の表</a>　 <a href="LIMITS.ja.md">残る課題</a>　 <a href="SOURCES.ja.md">参照先</a>　 <a href="直し方.md">直し方</a></p></footer>
 <script>
 const metrics=/*METRICS*/{};
