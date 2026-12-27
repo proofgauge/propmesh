@@ -1,0 +1,18 @@
+{
+  "name": "mosaic_animate",
+  "kind": "act",
+  "ja": "石を置く",
+  "words": [
+    "石を置く",
+    "金地モザイク",
+    "gold mosaic",
+    "animate"
+  ],
+  "module": "parts.py",
+  "call": "animate('mosaic')",
+  "never": [
+    "現存作の複製",
+    "寸法を伴う空間配置"
+  ],
+  "from": "cartoon.py, surface.py, film.py / MIT. Text references in 資料.md"
+}

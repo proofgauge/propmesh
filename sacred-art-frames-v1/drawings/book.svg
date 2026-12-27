@@ -1,0 +1,1334 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0.00 0.00 L1200.00 0.00 L1200.00 675.00 L0.00 675.00 Z" fill="#e4c487" stroke="none" stroke-width="2" />
+  <path d="M55.00 46.00 L540.00 46.00 L540.00 626.00 L55.00 626.00" fill="none" stroke="#be6a47" stroke-width="1.7" />
+  <path d="M61.00 53.00 L534.00 53.00 L534.00 620.00 L61.00 620.00" fill="none" stroke="#be6a47" stroke-width="1" />
+  <path d="M655.00 46.00 L1140.00 46.00 L1140.00 626.00 L655.00 626.00" fill="none" stroke="#be6a47" stroke-width="1.7" />
+  <path d="M661.00 53.00 L1134.00 53.00 L1134.00 620.00 L661.00 620.00" fill="none" stroke="#be6a47" stroke-width="1" />
+  <path d="M676.00 100.00 L1124.00 100.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="100" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 149.00 L1124.00 149.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="149" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 198.00 L1124.00 198.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="198" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 247.00 L1124.00 247.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="247" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 296.00 L1124.00 296.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="296" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 345.00 L1124.00 345.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="345" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 394.00 L1124.00 394.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="394" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 443.00 L1124.00 443.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="443" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 492.00 L1124.00 492.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="492" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 541.00 L1124.00 541.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="541" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M676.00 590.00 L1124.00 590.00" fill="none" stroke="#be6a47" stroke-width="0.65" />
+  <ellipse cx="1133" cy="590" rx="2" ry="2" fill="#63322a" stroke="none" stroke-width="1" />
+  <path d="M68.00 119.00 L529.00 119.00 L529.00 384.00 L68.00 384.00 Z" fill="#235488" stroke="#d69a37" stroke-width="5" />
+  <path d="M88.00 144.00 L89.48 139.48 L94.00 138.00 L89.48 136.52 L88.00 132.00 L86.52 136.52 L82.00 138.00 L86.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M88.00 183.00 L89.48 178.48 L94.00 177.00 L89.48 175.52 L88.00 171.00 L86.52 175.52 L82.00 177.00 L86.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M88.00 222.00 L89.48 217.48 L94.00 216.00 L89.48 214.52 L88.00 210.00 L86.52 214.52 L82.00 216.00 L86.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M88.00 261.00 L89.48 256.48 L94.00 255.00 L89.48 253.52 L88.00 249.00 L86.52 253.52 L82.00 255.00 L86.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M88.00 300.00 L89.48 295.48 L94.00 294.00 L89.48 292.52 L88.00 288.00 L86.52 292.52 L82.00 294.00 L86.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M88.00 339.00 L89.48 334.48 L94.00 333.00 L89.48 331.52 L88.00 327.00 L86.52 331.52 L82.00 333.00 L86.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M88.00 378.00 L89.48 373.48 L94.00 372.00 L89.48 370.52 L88.00 366.00 L86.52 370.52 L82.00 372.00 L86.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M123.00 144.00 L124.48 139.48 L129.00 138.00 L124.48 136.52 L123.00 132.00 L121.52 136.52 L117.00 138.00 L121.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M123.00 183.00 L124.48 178.48 L129.00 177.00 L124.48 175.52 L123.00 171.00 L121.52 175.52 L117.00 177.00 L121.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M123.00 222.00 L124.48 217.48 L129.00 216.00 L124.48 214.52 L123.00 210.00 L121.52 214.52 L117.00 216.00 L121.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M123.00 261.00 L124.48 256.48 L129.00 255.00 L124.48 253.52 L123.00 249.00 L121.52 253.52 L117.00 255.00 L121.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M123.00 300.00 L124.48 295.48 L129.00 294.00 L124.48 292.52 L123.00 288.00 L121.52 292.52 L117.00 294.00 L121.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M123.00 339.00 L124.48 334.48 L129.00 333.00 L124.48 331.52 L123.00 327.00 L121.52 331.52 L117.00 333.00 L121.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M123.00 378.00 L124.48 373.48 L129.00 372.00 L124.48 370.52 L123.00 366.00 L121.52 370.52 L117.00 372.00 L121.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M158.00 144.00 L159.48 139.48 L164.00 138.00 L159.48 136.52 L158.00 132.00 L156.52 136.52 L152.00 138.00 L156.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M158.00 183.00 L159.48 178.48 L164.00 177.00 L159.48 175.52 L158.00 171.00 L156.52 175.52 L152.00 177.00 L156.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M158.00 222.00 L159.48 217.48 L164.00 216.00 L159.48 214.52 L158.00 210.00 L156.52 214.52 L152.00 216.00 L156.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M158.00 261.00 L159.48 256.48 L164.00 255.00 L159.48 253.52 L158.00 249.00 L156.52 253.52 L152.00 255.00 L156.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M158.00 300.00 L159.48 295.48 L164.00 294.00 L159.48 292.52 L158.00 288.00 L156.52 292.52 L152.00 294.00 L156.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M158.00 339.00 L159.48 334.48 L164.00 333.00 L159.48 331.52 L158.00 327.00 L156.52 331.52 L152.00 333.00 L156.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M158.00 378.00 L159.48 373.48 L164.00 372.00 L159.48 370.52 L158.00 366.00 L156.52 370.52 L152.00 372.00 L156.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M193.00 144.00 L194.48 139.48 L199.00 138.00 L194.48 136.52 L193.00 132.00 L191.52 136.52 L187.00 138.00 L191.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M193.00 183.00 L194.48 178.48 L199.00 177.00 L194.48 175.52 L193.00 171.00 L191.52 175.52 L187.00 177.00 L191.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M193.00 222.00 L194.48 217.48 L199.00 216.00 L194.48 214.52 L193.00 210.00 L191.52 214.52 L187.00 216.00 L191.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M193.00 261.00 L194.48 256.48 L199.00 255.00 L194.48 253.52 L193.00 249.00 L191.52 253.52 L187.00 255.00 L191.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M193.00 300.00 L194.48 295.48 L199.00 294.00 L194.48 292.52 L193.00 288.00 L191.52 292.52 L187.00 294.00 L191.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M193.00 339.00 L194.48 334.48 L199.00 333.00 L194.48 331.52 L193.00 327.00 L191.52 331.52 L187.00 333.00 L191.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M193.00 378.00 L194.48 373.48 L199.00 372.00 L194.48 370.52 L193.00 366.00 L191.52 370.52 L187.00 372.00 L191.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M228.00 144.00 L229.48 139.48 L234.00 138.00 L229.48 136.52 L228.00 132.00 L226.52 136.52 L222.00 138.00 L226.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M228.00 183.00 L229.48 178.48 L234.00 177.00 L229.48 175.52 L228.00 171.00 L226.52 175.52 L222.00 177.00 L226.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M228.00 222.00 L229.48 217.48 L234.00 216.00 L229.48 214.52 L228.00 210.00 L226.52 214.52 L222.00 216.00 L226.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M228.00 261.00 L229.48 256.48 L234.00 255.00 L229.48 253.52 L228.00 249.00 L226.52 253.52 L222.00 255.00 L226.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M228.00 300.00 L229.48 295.48 L234.00 294.00 L229.48 292.52 L228.00 288.00 L226.52 292.52 L222.00 294.00 L226.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M228.00 339.00 L229.48 334.48 L234.00 333.00 L229.48 331.52 L228.00 327.00 L226.52 331.52 L222.00 333.00 L226.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M228.00 378.00 L229.48 373.48 L234.00 372.00 L229.48 370.52 L228.00 366.00 L226.52 370.52 L222.00 372.00 L226.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M263.00 144.00 L264.48 139.48 L269.00 138.00 L264.48 136.52 L263.00 132.00 L261.52 136.52 L257.00 138.00 L261.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M263.00 183.00 L264.48 178.48 L269.00 177.00 L264.48 175.52 L263.00 171.00 L261.52 175.52 L257.00 177.00 L261.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M263.00 222.00 L264.48 217.48 L269.00 216.00 L264.48 214.52 L263.00 210.00 L261.52 214.52 L257.00 216.00 L261.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M263.00 261.00 L264.48 256.48 L269.00 255.00 L264.48 253.52 L263.00 249.00 L261.52 253.52 L257.00 255.00 L261.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M263.00 300.00 L264.48 295.48 L269.00 294.00 L264.48 292.52 L263.00 288.00 L261.52 292.52 L257.00 294.00 L261.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M263.00 339.00 L264.48 334.48 L269.00 333.00 L264.48 331.52 L263.00 327.00 L261.52 331.52 L257.00 333.00 L261.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M263.00 378.00 L264.48 373.48 L269.00 372.00 L264.48 370.52 L263.00 366.00 L261.52 370.52 L257.00 372.00 L261.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M298.00 144.00 L299.48 139.48 L304.00 138.00 L299.48 136.52 L298.00 132.00 L296.52 136.52 L292.00 138.00 L296.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M298.00 183.00 L299.48 178.48 L304.00 177.00 L299.48 175.52 L298.00 171.00 L296.52 175.52 L292.00 177.00 L296.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M298.00 222.00 L299.48 217.48 L304.00 216.00 L299.48 214.52 L298.00 210.00 L296.52 214.52 L292.00 216.00 L296.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M298.00 261.00 L299.48 256.48 L304.00 255.00 L299.48 253.52 L298.00 249.00 L296.52 253.52 L292.00 255.00 L296.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M298.00 300.00 L299.48 295.48 L304.00 294.00 L299.48 292.52 L298.00 288.00 L296.52 292.52 L292.00 294.00 L296.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M298.00 339.00 L299.48 334.48 L304.00 333.00 L299.48 331.52 L298.00 327.00 L296.52 331.52 L292.00 333.00 L296.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M298.00 378.00 L299.48 373.48 L304.00 372.00 L299.48 370.52 L298.00 366.00 L296.52 370.52 L292.00 372.00 L296.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M333.00 144.00 L334.48 139.48 L339.00 138.00 L334.48 136.52 L333.00 132.00 L331.52 136.52 L327.00 138.00 L331.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M333.00 183.00 L334.48 178.48 L339.00 177.00 L334.48 175.52 L333.00 171.00 L331.52 175.52 L327.00 177.00 L331.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M333.00 222.00 L334.48 217.48 L339.00 216.00 L334.48 214.52 L333.00 210.00 L331.52 214.52 L327.00 216.00 L331.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M333.00 261.00 L334.48 256.48 L339.00 255.00 L334.48 253.52 L333.00 249.00 L331.52 253.52 L327.00 255.00 L331.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M333.00 300.00 L334.48 295.48 L339.00 294.00 L334.48 292.52 L333.00 288.00 L331.52 292.52 L327.00 294.00 L331.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M333.00 339.00 L334.48 334.48 L339.00 333.00 L334.48 331.52 L333.00 327.00 L331.52 331.52 L327.00 333.00 L331.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M333.00 378.00 L334.48 373.48 L339.00 372.00 L334.48 370.52 L333.00 366.00 L331.52 370.52 L327.00 372.00 L331.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M368.00 144.00 L369.48 139.48 L374.00 138.00 L369.48 136.52 L368.00 132.00 L366.52 136.52 L362.00 138.00 L366.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M368.00 183.00 L369.48 178.48 L374.00 177.00 L369.48 175.52 L368.00 171.00 L366.52 175.52 L362.00 177.00 L366.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M368.00 222.00 L369.48 217.48 L374.00 216.00 L369.48 214.52 L368.00 210.00 L366.52 214.52 L362.00 216.00 L366.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M368.00 261.00 L369.48 256.48 L374.00 255.00 L369.48 253.52 L368.00 249.00 L366.52 253.52 L362.00 255.00 L366.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M368.00 300.00 L369.48 295.48 L374.00 294.00 L369.48 292.52 L368.00 288.00 L366.52 292.52 L362.00 294.00 L366.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M368.00 339.00 L369.48 334.48 L374.00 333.00 L369.48 331.52 L368.00 327.00 L366.52 331.52 L362.00 333.00 L366.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M368.00 378.00 L369.48 373.48 L374.00 372.00 L369.48 370.52 L368.00 366.00 L366.52 370.52 L362.00 372.00 L366.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M403.00 144.00 L404.48 139.48 L409.00 138.00 L404.48 136.52 L403.00 132.00 L401.52 136.52 L397.00 138.00 L401.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M403.00 183.00 L404.48 178.48 L409.00 177.00 L404.48 175.52 L403.00 171.00 L401.52 175.52 L397.00 177.00 L401.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M403.00 222.00 L404.48 217.48 L409.00 216.00 L404.48 214.52 L403.00 210.00 L401.52 214.52 L397.00 216.00 L401.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M403.00 261.00 L404.48 256.48 L409.00 255.00 L404.48 253.52 L403.00 249.00 L401.52 253.52 L397.00 255.00 L401.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M403.00 300.00 L404.48 295.48 L409.00 294.00 L404.48 292.52 L403.00 288.00 L401.52 292.52 L397.00 294.00 L401.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M403.00 339.00 L404.48 334.48 L409.00 333.00 L404.48 331.52 L403.00 327.00 L401.52 331.52 L397.00 333.00 L401.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M403.00 378.00 L404.48 373.48 L409.00 372.00 L404.48 370.52 L403.00 366.00 L401.52 370.52 L397.00 372.00 L401.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M438.00 144.00 L439.48 139.48 L444.00 138.00 L439.48 136.52 L438.00 132.00 L436.52 136.52 L432.00 138.00 L436.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M438.00 183.00 L439.48 178.48 L444.00 177.00 L439.48 175.52 L438.00 171.00 L436.52 175.52 L432.00 177.00 L436.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M438.00 222.00 L439.48 217.48 L444.00 216.00 L439.48 214.52 L438.00 210.00 L436.52 214.52 L432.00 216.00 L436.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M438.00 261.00 L439.48 256.48 L444.00 255.00 L439.48 253.52 L438.00 249.00 L436.52 253.52 L432.00 255.00 L436.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M438.00 300.00 L439.48 295.48 L444.00 294.00 L439.48 292.52 L438.00 288.00 L436.52 292.52 L432.00 294.00 L436.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M438.00 339.00 L439.48 334.48 L444.00 333.00 L439.48 331.52 L438.00 327.00 L436.52 331.52 L432.00 333.00 L436.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M438.00 378.00 L439.48 373.48 L444.00 372.00 L439.48 370.52 L438.00 366.00 L436.52 370.52 L432.00 372.00 L436.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M473.00 144.00 L474.48 139.48 L479.00 138.00 L474.48 136.52 L473.00 132.00 L471.52 136.52 L467.00 138.00 L471.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M473.00 183.00 L474.48 178.48 L479.00 177.00 L474.48 175.52 L473.00 171.00 L471.52 175.52 L467.00 177.00 L471.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M473.00 222.00 L474.48 217.48 L479.00 216.00 L474.48 214.52 L473.00 210.00 L471.52 214.52 L467.00 216.00 L471.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M473.00 261.00 L474.48 256.48 L479.00 255.00 L474.48 253.52 L473.00 249.00 L471.52 253.52 L467.00 255.00 L471.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M473.00 300.00 L474.48 295.48 L479.00 294.00 L474.48 292.52 L473.00 288.00 L471.52 292.52 L467.00 294.00 L471.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M473.00 339.00 L474.48 334.48 L479.00 333.00 L474.48 331.52 L473.00 327.00 L471.52 331.52 L467.00 333.00 L471.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M473.00 378.00 L474.48 373.48 L479.00 372.00 L474.48 370.52 L473.00 366.00 L471.52 370.52 L467.00 372.00 L471.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M508.00 144.00 L509.48 139.48 L514.00 138.00 L509.48 136.52 L508.00 132.00 L506.52 136.52 L502.00 138.00 L506.52 139.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M508.00 183.00 L509.48 178.48 L514.00 177.00 L509.48 175.52 L508.00 171.00 L506.52 175.52 L502.00 177.00 L506.52 178.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M508.00 222.00 L509.48 217.48 L514.00 216.00 L509.48 214.52 L508.00 210.00 L506.52 214.52 L502.00 216.00 L506.52 217.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M508.00 261.00 L509.48 256.48 L514.00 255.00 L509.48 253.52 L508.00 249.00 L506.52 253.52 L502.00 255.00 L506.52 256.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M508.00 300.00 L509.48 295.48 L514.00 294.00 L509.48 292.52 L508.00 288.00 L506.52 292.52 L502.00 294.00 L506.52 295.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M508.00 339.00 L509.48 334.48 L514.00 333.00 L509.48 331.52 L508.00 327.00 L506.52 331.52 L502.00 333.00 L506.52 334.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M508.00 378.00 L509.48 373.48 L514.00 372.00 L509.48 370.52 L508.00 366.00 L506.52 370.52 L502.00 372.00 L506.52 373.48 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <g transform="matrix(0.453 0 0 0.453 27 94)">
+    <path d="M380.00 203.00 L298.00 222.00 L157.00 213.00 L139.00 182.00 L188.00 185.00 L347.00 150.00 Z" fill="#175452" stroke="#342127" stroke-width="5" />
+    <path d="M354.00 167.00 L158.00 195.00 L340.00 186.00 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M334.00 194.00 L166.00 203.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M392.18 221.82 L310.18 240.82 L158.27 246.73 L140.27 215.73 L189.27 218.73 L359.18 168.82 Z" fill="#175452" stroke="#342127" stroke-width="5" />
+    <path d="M366.18 185.82 L159.27 228.73 L352.18 204.82 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M346.18 212.82 L167.27 236.73" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M404.36 240.64 L322.36 259.64 L162.09 280.45 L144.09 249.45 L193.09 252.45 L371.36 187.64 Z" fill="#175452" stroke="#342127" stroke-width="5" />
+    <path d="M378.36 204.64 L163.09 262.45 L364.36 223.64 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M358.36 231.64 L171.09 270.45" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M416.55 259.45 L334.55 278.45 L168.45 314.18 L150.45 283.18 L199.45 286.18 L383.55 206.45 Z" fill="#408478" stroke="#342127" stroke-width="5" />
+    <path d="M390.55 223.45 L169.45 296.18 L376.55 242.45 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M370.55 250.45 L177.45 304.18" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M428.73 278.27 L346.73 297.27 L177.36 347.91 L159.36 316.91 L208.36 319.91 L395.73 225.27 Z" fill="#408478" stroke="#342127" stroke-width="5" />
+    <path d="M402.73 242.27 L178.36 329.91 L388.73 261.27 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M382.73 269.27 L186.36 337.91" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M440.91 297.09 L358.91 316.09 L188.82 381.64 L170.82 350.64 L219.82 353.64 L407.91 244.09 Z" fill="#408478" stroke="#342127" stroke-width="5" />
+    <path d="M414.91 261.09 L189.82 363.64 L400.91 280.09 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M394.91 288.09 L197.82 371.64" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M453.09 315.91 L371.09 334.91 L202.82 415.36 L184.82 384.36 L233.82 387.36 L420.09 262.91 Z" fill="#235488" stroke="#342127" stroke-width="5" />
+    <path d="M427.09 279.91 L203.82 397.36 L413.09 298.91 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M407.09 306.91 L211.82 405.36" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M465.27 334.73 L383.27 353.73 L219.36 449.09 L201.36 418.09 L250.36 421.09 L432.27 281.73 Z" fill="#235488" stroke="#342127" stroke-width="5" />
+    <path d="M439.27 298.73 L220.36 431.09 L425.27 317.73 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M419.27 325.73 L228.36 439.09" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M477.45 353.55 L395.45 372.55 L238.45 482.82 L220.45 451.82 L269.45 454.82 L444.45 300.55 Z" fill="#235488" stroke="#342127" stroke-width="5" />
+    <path d="M451.45 317.55 L239.45 464.82 L437.45 336.55 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M431.45 344.55 L247.45 472.82" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M489.64 372.36 L407.64 391.36 L260.09 516.55 L242.09 485.55 L291.09 488.55 L456.64 319.36 Z" fill="#152944" stroke="#342127" stroke-width="5" />
+    <path d="M463.64 336.36 L261.09 498.55 L449.64 355.36 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M443.64 363.36 L269.09 506.55" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M501.82 391.18 L419.82 410.18 L284.27 550.27 L266.27 519.27 L315.27 522.27 L468.82 338.18 Z" fill="#152944" stroke="#342127" stroke-width="5" />
+    <path d="M475.82 355.18 L285.27 532.27 L461.82 374.18 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M455.82 382.18 L293.27 540.27" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M514.00 410.00 L432.00 429.00 L311.00 584.00 L293.00 553.00 L342.00 556.00 L481.00 357.00 Z" fill="#152944" stroke="#342127" stroke-width="5" />
+    <path d="M488.00 374.00 L312.00 566.00 L474.00 393.00 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M468.00 401.00 L320.00 574.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M539.00 331.00 L486.00 200.00 L402.00 141.00 L320.00 121.00 L256.00 131.00 L149.00 164.00 L250.00 147.00 L352.00 188.00 L405.00 292.00 L463.00 390.00 Z" fill="#aa3529" stroke="#342127" stroke-width="6" />
+    <path d="M457.00 248.00 L401.00 219.00 L415.00 236.00 L443.00 271.00 L457.00 265.00 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M449.00 254.00 L419.00 225.00" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M431.75 224.89 L373.38 199.76 L387.38 216.76 L417.75 247.89 L431.75 241.89 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M423.75 230.89 L391.38 205.76" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M406.50 202.58 L345.75 181.33 L359.75 198.33 L392.50 225.58 L406.50 219.58 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M398.50 208.58 L363.75 187.33" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M381.25 181.87 L318.12 164.50 L332.12 181.50 L367.25 204.87 L381.25 198.87 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M373.25 187.87 L336.12 170.50" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M356.00 163.48 L290.50 149.98 L304.50 166.98 L342.00 186.48 L356.00 180.48 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M348.00 169.48 L308.50 155.98" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M330.75 148.05 L262.88 138.42 L276.88 155.42 L316.75 171.05 L330.75 165.05 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M322.75 154.05 L280.88 144.42" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M305.50 136.12 L235.25 130.37 L249.25 147.37 L291.50 159.12 L305.50 153.12 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M297.50 142.12 L253.25 136.37" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M280.25 128.11 L207.62 126.24 L221.62 143.24 L266.25 151.11 L280.25 145.11 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M272.25 134.11 L225.62 132.24" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M255.00 124.31 L180.00 126.31 L194.00 143.31 L241.00 147.31 L255.00 141.31 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M247.00 130.31 L198.00 132.31" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M476.00 280.00 L420.00 259.00 L434.00 276.00 L462.00 303.00 L476.00 297.00 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M468.00 286.00 L438.00 265.00" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M450.75 256.89 L392.38 239.76 L406.38 256.76 L436.75 279.89 L450.75 273.89 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M442.75 262.89 L410.38 245.76" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M425.50 234.58 L364.75 221.33 L378.75 238.33 L411.50 257.58 L425.50 251.58 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M417.50 240.58 L382.75 227.33" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M400.25 213.87 L337.12 204.50 L351.12 221.50 L386.25 236.87 L400.25 230.87 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M392.25 219.87 L355.12 210.50" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M375.00 195.48 L309.50 189.98 L323.50 206.98 L361.00 218.48 L375.00 212.48 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M367.00 201.48 L327.50 195.98" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M349.75 180.05 L281.88 178.42 L295.88 195.42 L335.75 203.05 L349.75 197.05 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M341.75 186.05 L299.88 184.42" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M324.50 168.12 L254.25 170.37 L268.25 187.37 L310.50 191.12 L324.50 185.12 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M316.50 174.12 L272.25 176.37" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M299.25 160.11 L226.62 166.24 L240.62 183.24 L285.25 183.11 L299.25 177.11 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M291.25 166.11 L244.62 172.24" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M274.00 156.31 L199.00 166.31 L213.00 183.31 L260.00 179.31 L274.00 173.31 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M266.00 162.31 L217.00 172.31" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M495.00 312.00 L439.00 299.00 L453.00 316.00 L481.00 335.00 L495.00 329.00 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M487.00 318.00 L457.00 305.00" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M469.75 288.89 L411.38 279.76 L425.38 296.76 L455.75 311.89 L469.75 305.89 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M461.75 294.89 L429.38 285.76" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M444.50 266.58 L383.75 261.33 L397.75 278.33 L430.50 289.58 L444.50 283.58 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M436.50 272.58 L401.75 267.33" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M419.25 245.87 L356.12 244.50 L370.12 261.50 L405.25 268.87 L419.25 262.87 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M411.25 251.87 L374.12 250.50" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M394.00 227.48 L328.50 229.98 L342.50 246.98 L380.00 250.48 L394.00 244.48 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M386.00 233.48 L346.50 235.98" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M368.75 212.05 L300.88 218.42 L314.88 235.42 L354.75 235.05 L368.75 229.05 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M360.75 218.05 L318.88 224.42" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M343.50 200.12 L273.25 210.37 L287.25 227.37 L329.50 223.12 L343.50 217.12 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M335.50 206.12 L291.25 216.37" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M318.25 192.11 L245.62 206.24 L259.62 223.24 L304.25 215.11 L318.25 209.11 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M310.25 198.11 L263.62 212.24" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M293.00 188.31 L218.00 206.31 L232.00 223.31 L279.00 211.31 L293.00 205.31 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M285.00 194.31 L236.00 212.31" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M459.00 359.00 L398.00 349.00 L427.00 378.00 L465.00 383.00 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M413.00 355.00 L448.00 364.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M438.67 331.90 L377.67 321.90 L406.67 350.90 L444.67 355.90 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M392.67 327.90 L427.67 336.90" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M418.33 305.39 L357.33 295.39 L386.33 324.39 L424.33 329.39 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M372.33 301.39 L407.33 310.39" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M398.00 280.03 L337.00 270.03 L366.00 299.03 L404.00 304.03 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M352.00 276.03 L387.00 285.03" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M377.67 256.38 L316.67 246.38 L345.67 275.38 L383.67 280.38 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M331.67 252.38 L366.67 261.38" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M357.33 234.94 L296.33 224.94 L325.33 253.94 L363.33 258.94 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M311.33 230.94 L346.33 239.94" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M337.00 216.18 L276.00 206.18 L305.00 235.18 L343.00 240.18 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M291.00 212.18 L326.00 221.18" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M316.67 200.50 L255.67 190.50 L284.67 219.50 L322.67 224.50 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M270.67 196.50 L305.67 205.50" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M296.33 188.23 L235.33 178.23 L264.33 207.23 L302.33 212.23 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M250.33 184.23 L285.33 193.23" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M276.00 179.65 L215.00 169.65 L244.00 198.65 L282.00 203.65 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M230.00 175.65 L265.00 184.65" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M476.00 402.00 L415.00 392.00 L444.00 421.00 L482.00 426.00 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M430.00 398.00 L465.00 407.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M455.67 374.90 L394.67 364.90 L423.67 393.90 L461.67 398.90 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M409.67 370.90 L444.67 379.90" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M435.33 348.39 L374.33 338.39 L403.33 367.39 L441.33 372.39 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M389.33 344.39 L424.33 353.39" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M415.00 323.03 L354.00 313.03 L383.00 342.03 L421.00 347.03 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M369.00 319.03 L404.00 328.03" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M394.67 299.38 L333.67 289.38 L362.67 318.38 L400.67 323.38 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M348.67 295.38 L383.67 304.38" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M374.33 277.94 L313.33 267.94 L342.33 296.94 L380.33 301.94 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M328.33 273.94 L363.33 282.94" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M354.00 259.18 L293.00 249.18 L322.00 278.18 L360.00 283.18 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M308.00 255.18 L343.00 264.18" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M333.67 243.50 L272.67 233.50 L301.67 262.50 L339.67 267.50 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M287.67 239.50 L322.67 248.50" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M313.33 231.23 L252.33 221.23 L281.33 250.23 L319.33 255.23 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M267.33 227.23 L302.33 236.23" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M293.00 222.65 L232.00 212.65 L261.00 241.65 L299.00 246.65 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M247.00 218.65 L282.00 227.65" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M820.00 203.00 L902.00 222.00 L1043.00 213.00 L1061.00 182.00 L1012.00 185.00 L853.00 150.00 Z" fill="#175452" stroke="#342127" stroke-width="5" />
+    <path d="M846.00 167.00 L1042.00 195.00 L860.00 186.00 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M866.00 194.00 L1034.00 203.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M807.82 221.82 L889.82 240.82 L1041.73 246.73 L1059.73 215.73 L1010.73 218.73 L840.82 168.82 Z" fill="#175452" stroke="#342127" stroke-width="5" />
+    <path d="M833.82 185.82 L1040.73 228.73 L847.82 204.82 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M853.82 212.82 L1032.73 236.73" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M795.64 240.64 L877.64 259.64 L1037.91 280.45 L1055.91 249.45 L1006.91 252.45 L828.64 187.64 Z" fill="#175452" stroke="#342127" stroke-width="5" />
+    <path d="M821.64 204.64 L1036.91 262.45 L835.64 223.64 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M841.64 231.64 L1028.91 270.45" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M783.45 259.45 L865.45 278.45 L1031.55 314.18 L1049.55 283.18 L1000.55 286.18 L816.45 206.45 Z" fill="#408478" stroke="#342127" stroke-width="5" />
+    <path d="M809.45 223.45 L1030.55 296.18 L823.45 242.45 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M829.45 250.45 L1022.55 304.18" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M771.27 278.27 L853.27 297.27 L1022.64 347.91 L1040.64 316.91 L991.64 319.91 L804.27 225.27 Z" fill="#408478" stroke="#342127" stroke-width="5" />
+    <path d="M797.27 242.27 L1021.64 329.91 L811.27 261.27 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M817.27 269.27 L1013.64 337.91" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M759.09 297.09 L841.09 316.09 L1011.18 381.64 L1029.18 350.64 L980.18 353.64 L792.09 244.09 Z" fill="#408478" stroke="#342127" stroke-width="5" />
+    <path d="M785.09 261.09 L1010.18 363.64 L799.09 280.09 Z" fill="#91b384" stroke="none" stroke-width="3" />
+    <path d="M805.09 288.09 L1002.18 371.64" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M746.91 315.91 L828.91 334.91 L997.18 415.36 L1015.18 384.36 L966.18 387.36 L779.91 262.91 Z" fill="#235488" stroke="#342127" stroke-width="5" />
+    <path d="M772.91 279.91 L996.18 397.36 L786.91 298.91 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M792.91 306.91 L988.18 405.36" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M734.73 334.73 L816.73 353.73 L980.64 449.09 L998.64 418.09 L949.64 421.09 L767.73 281.73 Z" fill="#235488" stroke="#342127" stroke-width="5" />
+    <path d="M760.73 298.73 L979.64 431.09 L774.73 317.73 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M780.73 325.73 L971.64 439.09" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M722.55 353.55 L804.55 372.55 L961.55 482.82 L979.55 451.82 L930.55 454.82 L755.55 300.55 Z" fill="#235488" stroke="#342127" stroke-width="5" />
+    <path d="M748.55 317.55 L960.55 464.82 L762.55 336.55 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M768.55 344.55 L952.55 472.82" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M710.36 372.36 L792.36 391.36 L939.91 516.55 L957.91 485.55 L908.91 488.55 L743.36 319.36 Z" fill="#152944" stroke="#342127" stroke-width="5" />
+    <path d="M736.36 336.36 L938.91 498.55 L750.36 355.36 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M756.36 363.36 L930.91 506.55" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M698.18 391.18 L780.18 410.18 L915.73 550.27 L933.73 519.27 L884.73 522.27 L731.18 338.18 Z" fill="#152944" stroke="#342127" stroke-width="5" />
+    <path d="M724.18 355.18 L914.73 532.27 L738.18 374.18 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M744.18 382.18 L906.73 540.27" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M686.00 410.00 L768.00 429.00 L889.00 584.00 L907.00 553.00 L858.00 556.00 L719.00 357.00 Z" fill="#152944" stroke="#342127" stroke-width="5" />
+    <path d="M712.00 374.00 L888.00 566.00 L726.00 393.00 Z" fill="#689cb4" stroke="none" stroke-width="3" />
+    <path d="M732.00 401.00 L880.00 574.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <path d="M661.00 331.00 L714.00 200.00 L798.00 141.00 L880.00 121.00 L944.00 131.00 L1051.00 164.00 L950.00 147.00 L848.00 188.00 L795.00 292.00 L737.00 390.00 Z" fill="#aa3529" stroke="#342127" stroke-width="6" />
+    <path d="M743.00 248.00 L799.00 219.00 L785.00 236.00 L757.00 271.00 L743.00 265.00 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M751.00 254.00 L781.00 225.00" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M768.25 224.89 L826.62 199.76 L812.62 216.76 L782.25 247.89 L768.25 241.89 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M776.25 230.89 L808.62 205.76" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M793.50 202.58 L854.25 181.33 L840.25 198.33 L807.50 225.58 L793.50 219.58 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M801.50 208.58 L836.25 187.33" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M818.75 181.87 L881.88 164.50 L867.88 181.50 L832.75 204.87 L818.75 198.87 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M826.75 187.87 L863.88 170.50" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M844.00 163.48 L909.50 149.98 L895.50 166.98 L858.00 186.48 L844.00 180.48 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M852.00 169.48 L891.50 155.98" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M869.25 148.05 L937.12 138.42 L923.12 155.42 L883.25 171.05 L869.25 165.05 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M877.25 154.05 L919.12 144.42" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M894.50 136.12 L964.75 130.37 L950.75 147.37 L908.50 159.12 L894.50 153.12 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M902.50 142.12 L946.75 136.37" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M919.75 128.11 L992.38 126.24 L978.38 143.24 L933.75 151.11 L919.75 145.11 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M927.75 134.11 L974.38 132.24" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M945.00 124.31 L1020.00 126.31 L1006.00 143.31 L959.00 147.31 L945.00 141.31 Z" fill="#be6a47" stroke="#681d29" stroke-width="2.5" />
+    <path d="M953.00 130.31 L1002.00 132.31" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M724.00 280.00 L780.00 259.00 L766.00 276.00 L738.00 303.00 L724.00 297.00 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M732.00 286.00 L762.00 265.00" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M749.25 256.89 L807.62 239.76 L793.62 256.76 L763.25 279.89 L749.25 273.89 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M757.25 262.89 L789.62 245.76" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M774.50 234.58 L835.25 221.33 L821.25 238.33 L788.50 257.58 L774.50 251.58 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M782.50 240.58 L817.25 227.33" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M799.75 213.87 L862.88 204.50 L848.88 221.50 L813.75 236.87 L799.75 230.87 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M807.75 219.87 L844.88 210.50" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M825.00 195.48 L890.50 189.98 L876.50 206.98 L839.00 218.48 L825.00 212.48 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M833.00 201.48 L872.50 195.98" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M850.25 180.05 L918.12 178.42 L904.12 195.42 L864.25 203.05 L850.25 197.05 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M858.25 186.05 L900.12 184.42" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M875.50 168.12 L945.75 170.37 L931.75 187.37 L889.50 191.12 L875.50 185.12 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M883.50 174.12 L927.75 176.37" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M900.75 160.11 L973.38 166.24 L959.38 183.24 L914.75 183.11 L900.75 177.11 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M908.75 166.11 L955.38 172.24" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M926.00 156.31 L1001.00 166.31 L987.00 183.31 L940.00 179.31 L926.00 173.31 Z" fill="#dc5634" stroke="#681d29" stroke-width="2.5" />
+    <path d="M934.00 162.31 L983.00 172.31" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M705.00 312.00 L761.00 299.00 L747.00 316.00 L719.00 335.00 L705.00 329.00 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M713.00 318.00 L743.00 305.00" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M730.25 288.89 L788.62 279.76 L774.62 296.76 L744.25 311.89 L730.25 305.89 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M738.25 294.89 L770.62 285.76" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M755.50 266.58 L816.25 261.33 L802.25 278.33 L769.50 289.58 L755.50 283.58 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M763.50 272.58 L798.25 267.33" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M780.75 245.87 L843.88 244.50 L829.88 261.50 L794.75 268.87 L780.75 262.87 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M788.75 251.87 L825.88 250.50" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M806.00 227.48 L871.50 229.98 L857.50 246.98 L820.00 250.48 L806.00 244.48 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M814.00 233.48 L853.50 235.98" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M831.25 212.05 L899.12 218.42 L885.12 235.42 L845.25 235.05 L831.25 229.05 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M839.25 218.05 L881.12 224.42" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M856.50 200.12 L926.75 210.37 L912.75 227.37 L870.50 223.12 L856.50 217.12 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M864.50 206.12 L908.75 216.37" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M881.75 192.11 L954.38 206.24 L940.38 223.24 L895.75 215.11 L881.75 209.11 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M889.75 198.11 L936.38 212.24" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M907.00 188.31 L982.00 206.31 L968.00 223.31 L921.00 211.31 L907.00 205.31 Z" fill="#aa3529" stroke="#681d29" stroke-width="2.5" />
+    <path d="M915.00 194.31 L964.00 212.31" fill="none" stroke="#f6c888" stroke-width="2" />
+    <path d="M741.00 359.00 L802.00 349.00 L773.00 378.00 L735.00 383.00 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M787.00 355.00 L752.00 364.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M761.33 331.90 L822.33 321.90 L793.33 350.90 L755.33 355.90 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M807.33 327.90 L772.33 336.90" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M781.67 305.39 L842.67 295.39 L813.67 324.39 L775.67 329.39 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M827.67 301.39 L792.67 310.39" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M802.00 280.03 L863.00 270.03 L834.00 299.03 L796.00 304.03 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M848.00 276.03 L813.00 285.03" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M822.33 256.38 L883.33 246.38 L854.33 275.38 L816.33 280.38 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M868.33 252.38 L833.33 261.38" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M842.67 234.94 L903.67 224.94 L874.67 253.94 L836.67 258.94 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M888.67 230.94 L853.67 239.94" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M863.00 216.18 L924.00 206.18 L895.00 235.18 L857.00 240.18 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M909.00 212.18 L874.00 221.18" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M883.33 200.50 L944.33 190.50 L915.33 219.50 L877.33 224.50 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M929.33 196.50 L894.33 205.50" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M903.67 188.23 L964.67 178.23 L935.67 207.23 L897.67 212.23 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M949.67 184.23 L914.67 193.23" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M924.00 179.65 L985.00 169.65 L956.00 198.65 L918.00 203.65 Z" fill="#d69a37" stroke="#63322a" stroke-width="3" />
+    <path d="M970.00 175.65 L935.00 184.65" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M724.00 402.00 L785.00 392.00 L756.00 421.00 L718.00 426.00 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M770.00 398.00 L735.00 407.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M744.33 374.90 L805.33 364.90 L776.33 393.90 L738.33 398.90 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M790.33 370.90 L755.33 379.90" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M764.67 348.39 L825.67 338.39 L796.67 367.39 L758.67 372.39 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M810.67 344.39 L775.67 353.39" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M785.00 323.03 L846.00 313.03 L817.00 342.03 L779.00 347.03 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M831.00 319.03 L796.00 328.03" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M805.33 299.38 L866.33 289.38 L837.33 318.38 L799.33 323.38 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M851.33 295.38 L816.33 304.38" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M825.67 277.94 L886.67 267.94 L857.67 296.94 L819.67 301.94 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M871.67 273.94 L836.67 282.94" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M846.00 259.18 L907.00 249.18 L878.00 278.18 L840.00 283.18 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M892.00 255.18 L857.00 264.18" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M866.33 243.50 L927.33 233.50 L898.33 262.50 L860.33 267.50 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M912.33 239.50 L877.33 248.50" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M886.67 231.23 L947.67 221.23 L918.67 250.23 L880.67 255.23 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M932.67 227.23 L897.67 236.23" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M907.00 222.65 L968.00 212.65 L939.00 241.65 L901.00 246.65 Z" fill="#be6a47" stroke="#63322a" stroke-width="3" />
+    <path d="M953.00 218.65 L918.00 227.65" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <ellipse cx="596" cy="225" rx="171" ry="171" fill="#681d29" stroke="#342127" stroke-width="4" />
+    <ellipse cx="596" cy="225" rx="164" ry="164" fill="#fac85c" stroke="#f6c888" stroke-width="3" />
+    <ellipse cx="596" cy="225" rx="151" ry="151" fill="#d69a37" stroke="#342127" stroke-width="3" />
+    <ellipse cx="596" cy="225" rx="143" ry="143" fill="#fac85c" stroke="#bf7e2d" stroke-width="3" />
+    <ellipse cx="754.0" cy="225.0" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="753.3987622984957" cy="238.77060735413" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="751.5996249759289" cy="252.436412071375" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="748.6162805536728" cy="265.89340912619826" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="744.4714340841736" cy="279.03918264545564" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="739.1966303517906" cy="291.7736853550305" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="732.8320137979413" cy="304.0" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="725.4260229976608" cy="315.6250769434653" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="717.0350220127985" cy="326.5604423304732" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="707.7228714274745" cy="336.7228714274745" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="697.5604423304733" cy="346.03502201279855" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="686.6250769434653" cy="354.42602299766065" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="675.0" cy="361.8320137979413" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="662.7736853550305" cy="368.1966303517907" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="650.0391826454556" cy="373.47143408417355" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="636.8934091261983" cy="377.61628055367277" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="623.436412071375" cy="380.59962497592886" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="609.77060735413" cy="382.3987622984958" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="596.0" cy="383.0" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="582.22939264587" cy="382.3987622984958" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="568.563587928625" cy="380.59962497592886" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="555.1065908738017" cy="377.6162805536728" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="541.9608173545444" cy="373.47143408417355" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="529.2263146449695" cy="368.1966303517907" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="517.0" cy="361.83201379794133" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="505.3749230565347" cy="354.42602299766065" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="494.4395576695268" cy="346.03502201279855" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="484.2771285725255" cy="336.7228714274745" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="474.9649779872015" cy="326.5604423304732" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="466.5739770023393" cy="315.6250769434653" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="459.1679862020587" cy="304.00000000000006" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="452.8033696482093" cy="291.7736853550305" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="447.52856591582645" cy="279.0391826454557" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="443.3837194463272" cy="265.89340912619826" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="440.40037502407114" cy="252.43641207137497" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="438.6012377015042" cy="238.77060735413" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="438.0" cy="225.00000000000003" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="438.6012377015042" cy="211.22939264587004" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="440.4003750240711" cy="197.56358792862505" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="443.3837194463272" cy="184.1065908738018" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="447.52856591582645" cy="170.96081735454436" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="452.80336964820924" cy="158.2263146449696" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="459.1679862020587" cy="146.0" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="466.57397700233923" cy="134.37492305653475" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="474.96497798720145" cy="123.43955766952685" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="484.2771285725255" cy="113.2771285725255" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="494.4395576695268" cy="103.9649779872015" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="505.3749230565348" cy="95.57397700233923" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="516.9999999999999" cy="88.16798620205873" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="529.2263146449694" cy="81.80336964820935" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="541.9608173545444" cy="76.52856591582648" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="555.1065908738018" cy="72.3837194463272" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="568.563587928625" cy="69.40037502407114" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="582.22939264587" cy="67.6012377015042" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="596.0" cy="67.0" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="609.77060735413" cy="67.6012377015042" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="623.4364120713749" cy="69.40037502407111" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="636.8934091261982" cy="72.38371944632718" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="650.0391826454558" cy="76.52856591582648" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="662.7736853550305" cy="81.80336964820927" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="674.9999999999999" cy="88.16798620205864" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="686.6250769434653" cy="95.57397700233929" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="697.5604423304732" cy="103.96497798720145" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="707.7228714274745" cy="113.27712857252547" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="717.0350220127984" cy="123.43955766952675" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="725.4260229976607" cy="134.37492305653467" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="732.8320137979413" cy="146.00000000000006" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="739.1966303517906" cy="158.22631464496942" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="744.4714340841736" cy="170.96081735454436" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="748.6162805536728" cy="184.10659087380174" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="751.5996249759289" cy="197.563587928625" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <ellipse cx="753.3987622984957" cy="211.22939264586998" rx="3.7" ry="3.7" fill="#ffeab5" stroke="#bf7e2d" stroke-width="1" />
+    <path d="M298 630 Q310 459 389 407 L536 357 L689 361 Q818 388 864 466 L925 631 Z" fill="#152944" stroke="#342127" stroke-width="6" />
+    <path d="M542 299 L653 290 L669 356 L728 382 Q584 513 455 389 L536 360 Z" fill="#df9359" stroke="#342127" stroke-width="3" />
+    <path d="M542 307 L645 328 L553 389 L496 386 L540 356 Z" fill="#63322a" stroke="none" stroke-width="3" />
+    <path d="M636 335 L651 372 L596 404 L617 373 Z" fill="#f6c888" stroke="none" stroke-width="3" />
+    <path d="M419 633 L433 396 L495 373 Q601 487 699 366 L766 403 L726 634 Z" fill="#aa3529" stroke="#342127" stroke-width="3" />
+    <path d="M477.00 409.00 L510.00 564.00 L465.00 628.00 Z" fill="#681d29" stroke="none" stroke-width="3" />
+    <path d="M493.00 443.00 L509.00 539.00" fill="none" stroke="#dc5634" stroke-width="5" />
+    <path d="M516.00 415.48 L549.00 564.00 L504.00 628.00 Z" fill="#681d29" stroke="none" stroke-width="3" />
+    <path d="M532.00 443.00 L548.00 539.00" fill="none" stroke="#dc5634" stroke-width="5" />
+    <path d="M555.00 419.47 L588.00 564.00 L543.00 628.00 Z" fill="#681d29" stroke="none" stroke-width="3" />
+    <path d="M571.00 443.00 L587.00 539.00" fill="none" stroke="#dc5634" stroke-width="5" />
+    <path d="M594.00 419.44 L627.00 564.00 L582.00 628.00 Z" fill="#681d29" stroke="none" stroke-width="3" />
+    <path d="M610.00 443.00 L626.00 539.00" fill="none" stroke="#dc5634" stroke-width="5" />
+    <path d="M633.00 415.41 L666.00 564.00 L621.00 628.00 Z" fill="#681d29" stroke="none" stroke-width="3" />
+    <path d="M649.00 443.00 L665.00 539.00" fill="none" stroke="#dc5634" stroke-width="5" />
+    <path d="M672.00 408.91 L705.00 564.00 L660.00 628.00 Z" fill="#681d29" stroke="none" stroke-width="3" />
+    <path d="M688.00 443.00 L704.00 539.00" fill="none" stroke="#dc5634" stroke-width="5" />
+    <path d="M451 384 L494 367 Q599 463 696 361 L734 382 Q584 511 451 384 Z" fill="#d69a37" stroke="#63322a" stroke-width="4" />
+    <ellipse cx="484" cy="382.9830508474576" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="504" cy="396.54237288135596" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="524" cy="407.3898305084746" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="544" cy="415.52542372881356" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="564" cy="420.9491525423729" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="584" cy="423.66101694915255" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="604" cy="423.66101694915255" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="624" cy="420.9491525423729" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="644" cy="415.52542372881356" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="664" cy="407.3898305084746" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="684" cy="396.54237288135596" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <ellipse cx="704" cy="382.9830508474576" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="1.3" />
+    <path d="M302 624 Q311 494 371 427 L470 378 L535 540 L619 622 Z" fill="#235488" stroke="#152944" stroke-width="6" />
+    <path d="M433 631 Q680 495 714 369 Q824 407 851 449 L921 636 Z" fill="#235488" stroke="#152944" stroke-width="5" />
+    <path d="M774.0 407 Q763 556 495 626" fill="none" stroke="#152944" stroke-width="12" />
+    <path d="M778.0 410 Q775 572 514 626" fill="none" stroke="#689cb4" stroke-width="4.2" />
+    <path d="M339.00 507.00 L382.00 626.00 L361.00 624.00 Z" fill="#152944" stroke="none" stroke-width="3" />
+    <path d="M344.00 509.00 L390.00 607.00" fill="none" stroke="#689cb4" stroke-width="4" />
+    <path d="M798.0 425 Q787 556 564 626" fill="none" stroke="#152944" stroke-width="12" />
+    <path d="M802.0 428 Q799 572 583 626" fill="none" stroke="#689cb4" stroke-width="4.2" />
+    <path d="M360.00 484.00 L417.00 626.00 L397.00 624.00 Z" fill="#152944" stroke="none" stroke-width="3" />
+    <path d="M365.00 486.00 L425.00 607.00" fill="none" stroke="#689cb4" stroke-width="4" />
+    <path d="M822.0 443 Q811 556 633 626" fill="none" stroke="#152944" stroke-width="12" />
+    <path d="M826.0 446 Q823 572 652 626" fill="none" stroke="#689cb4" stroke-width="4.2" />
+    <path d="M381.00 461.00 L452.00 626.00 L433.00 624.00 Z" fill="#152944" stroke="none" stroke-width="3" />
+    <path d="M386.00 463.00 L460.00 607.00" fill="none" stroke="#689cb4" stroke-width="4" />
+    <path d="M846.0 461 Q835 556 702 626" fill="none" stroke="#152944" stroke-width="12" />
+    <path d="M850.0 464 Q847 572 721 626" fill="none" stroke="#689cb4" stroke-width="4.2" />
+    <path d="M402.00 438.00 L487.00 626.00 L469.00 624.00 Z" fill="#152944" stroke="none" stroke-width="3" />
+    <path d="M407.00 440.00 L495.00 607.00" fill="none" stroke="#689cb4" stroke-width="4" />
+    <path d="M870.0 479 Q859 556 771 626" fill="none" stroke="#152944" stroke-width="12" />
+    <path d="M874.0 482 Q871 572 790 626" fill="none" stroke="#689cb4" stroke-width="4.2" />
+    <path d="M423.00 415.00 L522.00 626.00 L505.00 624.00 Z" fill="#152944" stroke="none" stroke-width="3" />
+    <path d="M428.00 417.00 L530.00 607.00" fill="none" stroke="#689cb4" stroke-width="4" />
+    <path d="M420 627 Q637 528 704 367 L733 377 Q663 547 492 628 Z" fill="#d69a37" stroke="#342127" stroke-width="4" />
+    <path d="M465 625 Q660 532 723 372" fill="none" stroke="#681d29" stroke-width="4" />
+    <ellipse cx="713.0" cy="386.0" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="700.2396694214876" cy="410.7685950413223" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="685.4132231404958" cy="435.07438016528926" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="668.5206611570248" cy="458.91735537190084" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="649.5619834710744" cy="482.297520661157" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="628.5371900826447" cy="505.21487603305786" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="605.4462809917355" cy="527.6694214876034" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="580.2892561983471" cy="549.6611570247934" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="553.0661157024792" cy="571.1900826446281" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="523.7768595041323" cy="592.2561983471074" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="492.4214876033058" cy="612.8595041322315" rx="5" ry="5" fill="#fac85c" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="748" cy="427" rx="39" ry="39" fill="#d69a37" stroke="#63322a" stroke-width="2" />
+    <ellipse cx="748" cy="427" rx="29" ry="29" fill="#fac85c" stroke="#63322a" stroke-width="2" />
+    <ellipse cx="748" cy="427" rx="23" ry="23" fill="#681d29" stroke="#63322a" stroke-width="2" />
+    <ellipse cx="748" cy="427" rx="17" ry="17" fill="#aa3529" stroke="#63322a" stroke-width="2" />
+    <ellipse cx="781.0" cy="427.0" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="777.7319726407799" cy="441.3181633908794" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="768.5751634613382" cy="452.800438921445" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="755.3431908205583" cy="459.17262110200016" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="740.6568091794417" cy="459.17262110200016" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="727.4248365386618" cy="452.800438921445" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="718.2680273592201" cy="441.3181633908794" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="715.0" cy="427.0" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="718.2680273592201" cy="412.6818366091206" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="727.4248365386618" cy="401.199561078555" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="740.6568091794417" cy="394.82737889799984" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="755.3431908205583" cy="394.82737889799984" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="768.5751634613382" cy="401.199561078555" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="777.7319726407799" cy="412.6818366091206" rx="3" ry="3" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="741" cy="422" rx="5" ry="5" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <path d="M494 328 Q443 284 459 192 C465 51 714 48 731 190 Q746 277 690 362 Q639 386 607 365 L489 359 Z" fill="#723c25" stroke="#342127" stroke-width="7" />
+    <ellipse cx="714.9789891394894" cy="232.35231668982857" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="712.9789891394894" cy="236.35231668982857" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M697.80 224.23 L707.07 215.08 L716.32 213.40 L725.24 216.36 L730.66 221.62" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="715.255344546234" cy="207.59046320632638" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="713.255344546234" cy="211.59046320632638" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M698.08 199.47 L707.35 190.31 L716.60 188.64 L725.52 191.60 L730.94 196.86" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="708.5808897123287" cy="183.4880858191739" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="706.5808897123287" cy="187.4880858191739" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M691.40 175.37 L700.67 166.21 L709.92 164.54 L718.85 167.50 L724.26 172.76" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="695.3414109758804" cy="161.4383122284229" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="693.3414109758804" cy="165.4383122284229" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M678.16 153.32 L687.43 144.16 L696.69 142.49 L705.61 145.45 L711.02 150.71" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="676.302155858564" cy="142.71562875862645" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="674.302155858564" cy="146.71562875862645" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M659.12 134.60 L668.40 125.44 L677.65 123.76 L686.57 126.73 L691.98 131.99" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="652.5636014322564" cy="128.4022145053197" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="650.5636014322564" cy="132.4022145053197" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M635.39 120.28 L644.66 111.13 L653.91 109.45 L662.83 112.41 L668.24 117.67" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="625.4978462745902" cy="119.32539092141579" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="623.4978462745902" cy="123.32539092141579" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M608.32 111.21 L617.59 102.05 L626.84 100.37 L635.76 103.34 L641.18 108.60" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="596.6693025855445" cy="116.0098022841202" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="594.6693025855445" cy="120.0098022841202" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M579.49 107.89 L588.76 98.73 L598.01 97.06 L606.94 100.02 L612.35 105.28" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="567.7442724945835" cy="118.64709103178662" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="565.7442724945835" cy="122.64709103178662" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M550.57 110.53 L559.84 101.37 L569.09 99.69 L578.01 102.66 L583.43 107.92" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="540.3946350863833" cy="127.08482074918544" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="538.3946350863833" cy="131.08482074918544" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M523.22 118.96 L532.49 109.81 L541.74 108.13 L550.66 111.10 L556.08 116.36" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="516.2012110761669" cy="140.83528705736506" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="514.2012110761669" cy="144.83528705736506" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M499.02 132.72 L508.29 123.56 L517.55 121.88 L526.47 124.85 L531.88 130.11" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="496.5623906976587" cy="159.10370713491113" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="494.5623906976587" cy="163.10370713491113" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M479.39 150.98 L488.66 141.83 L497.91 140.15 L506.83 143.12 L512.24 148.38" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="482.61330615073126" cy="180.83415850424365" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="480.61330615073126" cy="184.83415850424365" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M465.44 172.71 L474.71 163.56 L483.96 161.88 L492.88 164.85 L498.29 170.11" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="475.1602204757703" cy="204.77061180149659" rx="29" ry="29" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <ellipse cx="473.1602204757703" cy="208.77061180149659" rx="20" ry="20" fill="#723c25" stroke="#63322a" stroke-width="4" />
+    <path d="M457.98 196.65 L467.25 187.49 L476.50 185.82 L485.43 188.78 L490.84 194.04" fill="none" stroke="#d69a37" stroke-width="3.3" />
+    <ellipse cx="486.0" cy="250" rx="21" ry="21" fill="#723c25" stroke="#342127" stroke-width="4" />
+    <ellipse cx="480.0" cy="246" rx="11" ry="11" fill="#a4582f" stroke="#63322a" stroke-width="3" />
+    <path d="M475.00 250.00 L478.00 239.00 L489.00 237.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <ellipse cx="491.89029689365526" cy="281" rx="21" ry="21" fill="#723c25" stroke="#342127" stroke-width="4" />
+    <ellipse cx="485.89029689365526" cy="277" rx="11" ry="11" fill="#a4582f" stroke="#63322a" stroke-width="3" />
+    <path d="M480.89 281.00 L483.89 270.00 L494.89 268.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <ellipse cx="492.3650819877798" cy="312" rx="21" ry="21" fill="#723c25" stroke="#342127" stroke-width="4" />
+    <ellipse cx="486.3650819877798" cy="308" rx="11" ry="11" fill="#a4582f" stroke="#63322a" stroke-width="3" />
+    <path d="M481.37 312.00 L484.37 301.00 L495.37 299.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <ellipse cx="486.9878400564191" cy="343" rx="21" ry="21" fill="#723c25" stroke="#342127" stroke-width="4" />
+    <ellipse cx="480.9878400564191" cy="339" rx="11" ry="11" fill="#a4582f" stroke="#63322a" stroke-width="3" />
+    <path d="M475.99 343.00 L478.99 332.00 L489.99 330.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <ellipse cx="703.0" cy="250" rx="21" ry="21" fill="#723c25" stroke="#342127" stroke-width="4" />
+    <ellipse cx="697.0" cy="246" rx="11" ry="11" fill="#a4582f" stroke="#63322a" stroke-width="3" />
+    <path d="M692.00 250.00 L695.00 239.00 L706.00 237.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <ellipse cx="708.8902968936553" cy="281" rx="21" ry="21" fill="#723c25" stroke="#342127" stroke-width="4" />
+    <ellipse cx="702.8902968936553" cy="277" rx="11" ry="11" fill="#a4582f" stroke="#63322a" stroke-width="3" />
+    <path d="M697.89 281.00 L700.89 270.00 L711.89 268.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <ellipse cx="709.3650819877797" cy="312" rx="21" ry="21" fill="#723c25" stroke="#342127" stroke-width="4" />
+    <ellipse cx="703.3650819877797" cy="308" rx="11" ry="11" fill="#a4582f" stroke="#63322a" stroke-width="3" />
+    <path d="M698.37 312.00 L701.37 301.00 L712.37 299.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <ellipse cx="703.987840056419" cy="343" rx="21" ry="21" fill="#723c25" stroke="#342127" stroke-width="4" />
+    <ellipse cx="697.987840056419" cy="339" rx="11" ry="11" fill="#a4582f" stroke="#63322a" stroke-width="3" />
+    <path d="M692.99 343.00 L695.99 332.00 L706.99 330.00" fill="none" stroke="#d69a37" stroke-width="2.3" />
+    <ellipse cx="677" cy="257" rx="21" ry="31" fill="#be6a47" stroke="#342127" stroke-width="4" />
+    <path d="M674 248 Q704 233 676 275" fill="none" stroke="#63322a" stroke-width="4" />
+    <path d="M501 174 Q521 122 592 137 Q671 125 674 233 L662 282 Q651 313 595 350 Q563 365 540 342 Q499 302 498 272 Q481 225 501 174 Z" fill="#be6a47" stroke="#342127" stroke-width="5" />
+    <path d="M502 194 Q530 137 618 158 L644 218 L630 253 L646 267 L621 308 L587 343 L559 342 Q507 298 506 273 Z" fill="#df9359" stroke="none" stroke-width="3" />
+    <path d="M509 194 L527 167 L584 159 L623 178 L626 204 Q590 191 560 221 Q532 193 509 206 Z" fill="#f6c888" stroke="none" stroke-width="3" />
+    <path d="M581 262 L628 251 L605 278 L579 289 Z" fill="#f6c888" stroke="none" stroke-width="3" />
+    <path d="M505 254 L541 264 L550 290 L517 277 Z" fill="#f6c888" stroke="none" stroke-width="3" />
+    <path d="M559 326 Q573 320 594 320 L577 338 Z" fill="#f6c888" stroke="none" stroke-width="3" />
+    <path d="M504.26 221.00 L514.40 209.00 L536.24 208.00 L558.08 218.00 L542.48 216.00 L524.54 214.00 Z" fill="#63322a" stroke="#342127" stroke-width="1.8" />
+    <path d="M507.38 239.00 L520.64 228.00 L532.34 226.00 L545.60 229.00 L554.96 235.00 L537.02 246.00 L523.76 247.00 Z" fill="#ffeab5" stroke="#342127" stroke-width="3" />
+    <ellipse cx="525" cy="235" rx="10" ry="10" fill="#63322a" stroke="#342127" stroke-width="2" />
+    <ellipse cx="524" cy="235" rx="6" ry="6" fill="#342127" stroke="none" stroke-width="1" />
+    <ellipse cx="521" cy="232" rx="2.7" ry="2.7" fill="#fff6d9" stroke="none" stroke-width="1" />
+    <path d="M508.16 237.00 L520.64 228.00 L534.68 226.00 L554.18 235.00 L558.86 233.00" fill="none" stroke="#342127" stroke-width="4.1" />
+    <path d="M510.50 244.00 L522.98 251.00 L540.92 249.00 L552.62 241.00" fill="none" stroke="#be6a47" stroke-width="3.7" />
+    <path d="M508.16 228.00 L516.74 221.00 L535.46 221.00" fill="none" stroke="#ffeab5" stroke-width="2.3" />
+    <path d="M547.16 248.00 L539.36 257.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M550.28 248.00 L543.26 257.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M553.40 248.00 L547.16 257.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M572.00 218.00 L585.00 206.00 L613.00 205.00 L641.00 215.00 L621.00 213.00 L598.00 211.00 Z" fill="#63322a" stroke="#342127" stroke-width="1.8" />
+    <path d="M576.00 236.00 L593.00 225.00 L608.00 223.00 L625.00 226.00 L637.00 232.00 L614.00 243.00 L597.00 244.00 Z" fill="#ffeab5" stroke="#342127" stroke-width="3" />
+    <ellipse cx="600" cy="232" rx="10" ry="10" fill="#63322a" stroke="#342127" stroke-width="2" />
+    <ellipse cx="599" cy="232" rx="6" ry="6" fill="#342127" stroke="none" stroke-width="1" />
+    <ellipse cx="596" cy="229" rx="2.7" ry="2.7" fill="#fff6d9" stroke="none" stroke-width="1" />
+    <path d="M577.00 234.00 L593.00 225.00 L611.00 223.00 L636.00 232.00 L642.00 230.00" fill="none" stroke="#342127" stroke-width="4.1" />
+    <path d="M580.00 241.00 L596.00 248.00 L619.00 246.00 L634.00 238.00" fill="none" stroke="#be6a47" stroke-width="3.7" />
+    <path d="M577.00 225.00 L588.00 218.00 L612.00 218.00" fill="none" stroke="#ffeab5" stroke-width="2.3" />
+    <path d="M627.00 245.00 L617.00 254.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M631.00 245.00 L622.00 254.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M635.00 245.00 L627.00 254.00" fill="none" stroke="#ffeab5" stroke-width="2" />
+    <path d="M559 210 Q568 236 568 270 L579 282 L552 284 Z" fill="#be6a47" stroke="none" stroke-width="3" />
+    <path d="M560 221 L551 272 Q546 285 561 284" fill="none" stroke="#63322a" stroke-width="3.8" />
+    <path d="M563 230 L561 266 L556 276" fill="none" stroke="#ffeab5" stroke-width="3.4" />
+    <path d="M566 283 Q582 272 578 284" fill="none" stroke="#63322a" stroke-width="3.5" />
+    <path d="M541 304 L560 296 L569 299 L577 295 L601 301 Q568 326 541 304 Z" fill="#aa3529" stroke="#be6a47" stroke-width="1.5" />
+    <path d="M541 304 L561 302 L568 304 L577 301 L600 301" fill="none" stroke="#342127" stroke-width="2.8" />
+    <path d="M558 310 L574 311" fill="none" stroke="#f6c888" stroke-width="2.7" />
+    <path d="M483 204 Q464 135 554 112 Q676 79 703 222 L670 238 L652 197 Q597 184 557 147 L518 168 Z" fill="#a4582f" stroke="#342127" stroke-width="5" />
+    <path d="M501 176 Q544 137 574 140 Q676 215 686 214" fill="none" stroke="#723c25" stroke-width="3.6" />
+    <path d="M501 166 Q544 129 574 134 Q676 193 686 209" fill="none" stroke="#d69a37" stroke-width="3.6" />
+    <path d="M501 156 Q544 121 574 128 Q676 171 686 204" fill="none" stroke="#723c25" stroke-width="3.6" />
+    <path d="M501 146 Q544 113 574 122 Q676 149 686 199" fill="none" stroke="#d69a37" stroke-width="3.6" />
+    <path d="M471 187 Q561 65 712 192" fill="none" stroke="#f4deb2" stroke-width="9" />
+    <path d="M471 187 Q561 65 712 192" fill="none" stroke="#d69a37" stroke-width="3" />
+    <ellipse cx="572" cy="135" rx="18" ry="18" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+    <ellipse cx="581.72" cy="135.0" rx="4.32" ry="4.32" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="576.86" cy="143.41776692478476" rx="4.32" ry="4.32" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="567.14" cy="143.41776692478476" rx="4.32" ry="4.32" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="562.28" cy="135.0" rx="4.32" ry="4.32" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="567.14" cy="126.58223307521526" rx="4.32" ry="4.32" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="576.86" cy="126.58223307521526" rx="4.32" ry="4.32" fill="#ffeab5" stroke="none" stroke-width="1" />
+    <ellipse cx="572" cy="135" rx="5.040000000000001" ry="5.040000000000001" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+    <path d="M382 535 Q399 493 393 467 L367 428 Q362 415 373 417 L400 435 L384 364 Q384 350 394 358 L416 416 L416 351 Q421 336 428 350 L436 419 L459 391 Q476 380 473 399 L461 424 Q483 421 478 440 L456 473 L433 544 Z" fill="#df9359" stroke="#342127" stroke-width="4.2" />
+    <path d="M459 425 L443 446 L428 438 Q419 431 431 428 L445 431 L460 408" fill="none" stroke="#63322a" stroke-width="3.5" />
+    <path d="M477 434 L451 462 L426 447" fill="none" stroke="#63322a" stroke-width="3.5" />
+    <path d="M397 440 Q424 453 411 482 L416 510" fill="none" stroke="#be6a47" stroke-width="4" />
+    <path d="M422 355 L423 414" fill="none" stroke="#ffeab5" stroke-width="4" />
+    <path d="M389 467 L402 485" fill="none" stroke="#ffeab5" stroke-width="4" />
+    <path d="M300 629 L355 503 L453 532 L466 624 Z" fill="#235488" stroke="#152944" stroke-width="5" />
+    <path d="M351 524 L364 486 Q421 482 464 530 L451 561 Z" fill="#d69a37" stroke="#342127" stroke-width="4" />
+    <ellipse cx="373" cy="505" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="391" cy="512" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="409" cy="519" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="427" cy="526" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="445" cy="533" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+    <path d="M806 628 L870 246" fill="none" stroke="#342127" stroke-width="20" />
+    <path d="M806 628 L870 246" fill="none" stroke="#d69a37" stroke-width="13" />
+    <path d="M804 625 L867 246" fill="none" stroke="#f6c888" stroke-width="3" />
+    <ellipse cx="870" cy="251" rx="15" ry="7" fill="#d69a37" stroke="#342127" stroke-width="3" />
+    <ellipse cx="872" cy="240" rx="13" ry="7" fill="#d69a37" stroke="#342127" stroke-width="3" />
+    <ellipse cx="874" cy="229" rx="11" ry="7" fill="#d69a37" stroke="#342127" stroke-width="3" />
+    <path d="M873 231 Q834 209 839 182 L868 201 Q856 176 883 145 Q898 177 884 205 L918 185 Q915 219 873 231 Z" fill="#fac85c" stroke="#342127" stroke-width="4" />
+    <path d="M862 587 L809 552 L788 495 L792 460 Q795 441 808 452 L811 476 L832 474 L850 476 Q865 479 852 492 Q866 501 850 510 Q859 522 845 525 Q850 535 840 539 L880 559 Z" fill="#df9359" stroke="#342127" stroke-width="4" />
+    <path d="M813 491 Q832 484 852 492" fill="none" stroke="#63322a" stroke-width="3" />
+    <path d="M824 484 L844 485" fill="none" stroke="#f6c888" stroke-width="3" />
+    <path d="M813 506 Q832 498 848 508" fill="none" stroke="#63322a" stroke-width="3" />
+    <path d="M824 499 L844 500" fill="none" stroke="#f6c888" stroke-width="3" />
+    <path d="M813 521 Q832 512 844 524" fill="none" stroke="#63322a" stroke-width="3" />
+    <path d="M824 514 L844 515" fill="none" stroke="#f6c888" stroke-width="3" />
+    <path d="M770 629 L814 545 L892 511 L941 630 Z" fill="#d69a37" stroke="#342127" stroke-width="5" />
+    <path d="M813 626 L842 568 L901 539 L951 633 Z" fill="#235488" stroke="#342127" stroke-width="4" />
+    <ellipse cx="824" cy="558" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="843" cy="549" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="862" cy="540" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+    <ellipse cx="881" cy="531" rx="5" ry="5" fill="#ffeab5" stroke="#681d29" stroke-width="2" />
+  </g>
+  <path d="M66.00 118.00 L531.00 118.00 L531.00 386.00 L66.00 386.00" fill="none" stroke="#681d29" stroke-width="6" />
+  <path d="M72.00 123.00 L525.00 123.00 L525.00 382.00 L72.00 382.00" fill="none" stroke="#fac85c" stroke-width="4" />
+  <path d="M134.00 104.00 L134.00 67.00 L152.72 67.00 L160.21 74.40 L160.21 81.80 L152.72 89.20 L134.00 89.20" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M130.26 104.00 L137.74 104.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M130.26 89.20 L137.74 89.20" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M175.19 104.00 L190.16 67.00 L205.14 104.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M171.44 104.00 L178.93 104.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M201.40 104.00 L208.88 104.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M182.67 89.20 L197.65 89.20" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M178.93 89.20 L186.42 89.20" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M193.91 89.20 L201.40 89.20" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M216.37 67.00 L242.58 104.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M212.63 67.00 L220.12 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M238.84 104.00 L246.33 104.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M242.58 67.00 L216.37 104.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M238.84 67.00 L246.33 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M212.63 104.00 L220.12 104.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M276.28 67.00 L291.26 104.00 L306.23 67.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M272.53 67.00 L280.02 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M302.49 67.00 L309.98 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M324.95 67.00 L336.19 67.00 L343.67 74.40 L343.67 96.60 L336.19 104.00 L324.95 104.00 L317.47 96.60 L317.47 74.40 L324.95 67.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M321.21 67.00 L328.70 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M321.21 67.00 L328.70 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M358.65 67.00 L358.65 104.00 L377.37 104.00 L384.86 100.30 L384.86 89.20 L377.37 85.50 L358.65 85.50 L377.37 85.50 L382.99 81.80 L382.99 70.70 L377.37 67.00 L358.65 67.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M354.91 67.00 L362.40 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M354.91 67.00 L362.40 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M407.33 67.00 L407.33 104.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M403.58 67.00 L411.07 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M403.58 104.00 L411.07 104.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M399.84 67.00 L414.81 67.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M396.09 67.00 L403.58 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M411.07 67.00 L418.56 67.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M399.84 104.00 L414.81 104.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M396.09 104.00 L403.58 104.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M411.07 104.00 L418.56 104.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M452.26 70.70 L444.77 67.00 L433.53 67.00 L426.05 70.70 L426.05 81.80 L452.26 89.20 L452.26 100.30 L444.77 104.00 L433.53 104.00 L426.05 100.30" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M448.51 70.70 L456.00 70.70" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M422.30 100.30 L429.79 100.30" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M133.73 421.00 L109.00 421.00 L109.00 458.00 L133.73 458.00" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M130.20 421.00 L137.26 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M130.20 458.00 L137.26 458.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M109.00 439.50 L126.66 439.50" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M105.47 439.50 L112.53 439.50" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M123.13 439.50 L130.20 439.50" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M172.59 428.40 L169.06 421.00 L154.93 421.00 L147.86 428.40 L147.86 450.60 L154.93 458.00 L165.52 458.00 L172.59 450.60 L172.59 439.50 L161.99 439.50" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M169.06 428.40 L176.12 428.40" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M158.46 439.50 L165.52 439.50" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M193.79 421.00 L204.38 421.00 L211.45 428.40 L211.45 450.60 L204.38 458.00 L193.79 458.00 L186.72 450.60 L186.72 428.40 L193.79 421.00" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M190.25 421.00 L197.32 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M190.25 421.00 L197.32 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M267.97 424.70 L260.91 421.00 L250.31 421.00 L243.24 424.70 L243.24 435.80 L267.97 443.20 L267.97 454.30 L260.91 458.00 L250.31 458.00 L243.24 454.30" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M264.44 424.70 L271.50 424.70" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M239.71 454.30 L246.78 454.30" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M282.10 421.00 L296.23 458.00 L310.36 421.00" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M278.57 421.00 L285.64 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M306.83 421.00 L313.90 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M320.96 458.00 L320.96 421.00 L335.09 446.90 L349.22 421.00 L349.22 458.00" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M317.43 458.00 L324.50 458.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M345.69 458.00 L352.76 458.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M381.02 421.00 L381.02 458.00 L405.75 458.00" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M377.49 421.00 L384.55 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M402.21 458.00 L409.28 458.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M419.88 421.00 L434.01 458.00 L448.14 421.00" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M416.35 421.00 L423.41 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M444.61 421.00 L451.67 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M458.74 421.00 L483.47 458.00" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M455.21 421.00 L462.27 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M479.93 458.00 L487.00 458.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M483.47 421.00 L458.74 458.00" fill="none" stroke="#342127" stroke-width="5.2284112149532715" />
+  <path d="M479.93 421.00 L487.00 421.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M455.21 458.00 L462.27 458.00" fill="none" stroke="#342127" stroke-width="2.472897196261682" />
+  <path d="M188.00 521.00 L188.00 484.00 L205.96 509.90 L223.92 484.00 L223.92 521.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M183.51 521.00 L192.49 521.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M219.43 521.00 L228.41 521.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M241.88 484.00 L259.84 521.00 L277.80 484.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M237.39 484.00 L246.37 484.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M273.31 484.00 L282.29 484.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M291.27 521.00 L291.27 484.00 L322.69 521.00 L322.69 484.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M286.78 521.00 L295.76 521.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M318.20 484.00 L327.18 484.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M340.65 484.00 L340.65 521.00 L358.61 521.00 L372.08 513.60 L372.08 491.40 L358.61 484.00 L340.65 484.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M336.16 484.00 L345.14 484.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M336.16 484.00 L345.14 484.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M399.02 484.00 L399.02 521.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M394.53 484.00 L403.51 484.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M394.53 521.00 L403.51 521.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M390.04 484.00 L408.00 484.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M385.55 484.00 L394.53 484.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M403.51 484.00 L412.49 484.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M390.04 521.00 L408.00 521.00" fill="none" stroke="#681d29" stroke-width="5.476" />
+  <path d="M385.55 521.00 L394.53 521.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M403.51 521.00 L412.49 521.00" fill="none" stroke="#681d29" stroke-width="2.59" />
+  <path d="M109.00 584.00 L109.00 547.00 L130.98 547.00 L139.77 554.40 L139.77 561.80 L130.98 569.20 L109.00 569.20" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M104.60 584.00 L113.40 584.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M104.60 569.20 L113.40 569.20" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M157.35 584.00 L174.93 547.00 L192.51 584.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M152.95 584.00 L161.74 584.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M188.12 584.00 L196.91 584.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M166.14 569.20 L183.72 569.20" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M161.74 569.20 L170.53 569.20" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M179.33 569.20 L188.12 569.20" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M205.70 547.00 L236.47 584.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M201.30 547.00 L210.09 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M232.07 584.00 L240.86 584.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M236.47 547.00 L205.70 584.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M232.07 547.00 L240.86 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M201.30 584.00 L210.09 584.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M276.02 547.00 L293.60 584.00 L311.19 547.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M271.63 547.00 L280.42 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M306.79 547.00 L315.58 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M333.16 547.00 L346.35 547.00 L355.14 554.40 L355.14 576.60 L346.35 584.00 L333.16 584.00 L324.37 576.60 L324.37 554.40 L333.16 547.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M328.77 547.00 L337.56 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M328.77 547.00 L337.56 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M372.72 547.00 L372.72 584.00 L394.70 584.00 L403.49 580.30 L403.49 569.20 L394.70 565.50 L372.72 565.50 L394.70 565.50 L401.29 561.80 L401.29 550.70 L394.70 547.00 L372.72 547.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M368.33 547.00 L377.12 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M368.33 547.00 L377.12 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M429.86 547.00 L429.86 584.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M425.47 547.00 L434.26 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M425.47 584.00 L434.26 584.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M421.07 547.00 L438.65 547.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M416.67 547.00 L425.47 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M434.26 547.00 L443.05 547.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M421.07 584.00 L438.65 584.00" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M416.67 584.00 L425.47 584.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M434.26 584.00 L443.05 584.00" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M482.60 550.70 L473.81 547.00 L460.63 547.00 L451.84 550.70 L451.84 561.80 L482.60 569.20 L482.60 580.30 L473.81 584.00 L460.63 584.00 L451.84 580.30" fill="none" stroke="#342127" stroke-width="5.476" />
+  <path d="M478.21 550.70 L487.00 550.70" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M447.44 580.30 L456.23 580.30" fill="none" stroke="#342127" stroke-width="2.59" />
+  <path d="M679.00 80.00 L793.00 80.00 L793.00 239.00 L679.00 239.00 Z" fill="#235488" stroke="#681d29" stroke-width="4" />
+  <ellipse cx="694" cy="93" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="694" cy="115" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="694" cy="137" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="694" cy="159" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="694" cy="181" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="694" cy="203" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="694" cy="225" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="779" cy="93" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="779" cy="115" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="779" cy="137" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="779" cy="159" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="779" cy="181" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="779" cy="203" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="779" cy="225" rx="6" ry="6" fill="#aa3529" stroke="#fac85c" stroke-width="2" />
+  <path d="M693 92 L779 92 L755 116 L755 204 L779 227 L693 227 L718 203 L718 116 Z" fill="#d69a37" stroke="#342127" stroke-width="3" />
+  <ellipse cx="736" cy="108" rx="10.5" ry="10.5" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="741.67" cy="108.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="112.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="112.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="730.33" cy="108.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="103.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="103.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="736" cy="108" rx="2.9400000000000004" ry="2.9400000000000004" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="736" cy="129" rx="10.5" ry="10.5" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="741.67" cy="129.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="133.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="133.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="730.33" cy="129.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="124.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="124.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="736" cy="129" rx="2.9400000000000004" ry="2.9400000000000004" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="736" cy="150" rx="10.5" ry="10.5" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="741.67" cy="150.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="154.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="154.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="730.33" cy="150.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="145.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="145.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="736" cy="150" rx="2.9400000000000004" ry="2.9400000000000004" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="736" cy="171" rx="10.5" ry="10.5" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="741.67" cy="171.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="175.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="175.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="730.33" cy="171.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="166.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="166.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="736" cy="171" rx="2.9400000000000004" ry="2.9400000000000004" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="736" cy="192" rx="10.5" ry="10.5" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="741.67" cy="192.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="196.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="196.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="730.33" cy="192.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="187.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="187.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="736" cy="192" rx="2.9400000000000004" ry="2.9400000000000004" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="736" cy="213" rx="10.5" ry="10.5" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="741.67" cy="213.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="217.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="217.91036403945776" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="730.33" cy="213.0" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="733.165" cy="208.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="738.835" cy="208.08963596054224" rx="2.52" ry="2.52" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="736" cy="213" rx="2.9400000000000004" ry="2.9400000000000004" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <path d="M868.00 120.00 L870.10 111.64 L878.39 114.00 L872.20 108.00 L878.39 102.00 L870.10 104.36 L868.00 96.00 L865.90 104.36 L857.61 102.00 L863.80 108.00 L857.61 114.00 L865.90 111.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M903.00 120.00 L905.10 111.64 L913.39 114.00 L907.20 108.00 L913.39 102.00 L905.10 104.36 L903.00 96.00 L900.90 104.36 L892.61 102.00 L898.80 108.00 L892.61 114.00 L900.90 111.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M938.00 120.00 L940.10 111.64 L948.39 114.00 L942.20 108.00 L948.39 102.00 L940.10 104.36 L938.00 96.00 L935.90 104.36 L927.61 102.00 L933.80 108.00 L927.61 114.00 L935.90 111.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M973.00 120.00 L975.10 111.64 L983.39 114.00 L977.20 108.00 L983.39 102.00 L975.10 104.36 L973.00 96.00 L970.90 104.36 L962.61 102.00 L968.80 108.00 L962.61 114.00 L970.90 111.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M1008.00 120.00 L1010.10 111.64 L1018.39 114.00 L1012.20 108.00 L1018.39 102.00 L1010.10 104.36 L1008.00 96.00 L1005.90 104.36 L997.61 102.00 L1003.80 108.00 L997.61 114.00 L1005.90 111.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1043.00 120.00 L1045.10 111.64 L1053.39 114.00 L1047.20 108.00 L1053.39 102.00 L1045.10 104.36 L1043.00 96.00 L1040.90 104.36 L1032.61 102.00 L1038.80 108.00 L1032.61 114.00 L1040.90 111.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M1078.00 120.00 L1080.10 111.64 L1088.39 114.00 L1082.20 108.00 L1088.39 102.00 L1080.10 104.36 L1078.00 96.00 L1075.90 104.36 L1067.61 102.00 L1073.80 108.00 L1067.61 114.00 L1075.90 111.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M818.00 124.00 L818.00 92.00 L853.00 124.00 L853.00 92.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M813.00 124.00 L823.00 124.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M848.00 92.00 L858.00 92.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M818.00 176.00 L818.00 144.00 L834.85 144.00 L841.58 150.40 L841.58 156.80 L834.85 163.20 L818.00 163.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M814.63 176.00 L821.37 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M814.63 163.20 L821.37 163.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M855.06 176.00 L855.06 144.00 L871.90 144.00 L878.64 150.40 L878.64 156.80 L871.90 163.20 L855.06 163.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M851.69 176.00 L858.43 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M851.69 163.20 L858.43 163.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M865.17 163.20 L878.64 176.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M861.80 163.20 L868.54 163.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M875.27 176.00 L882.01 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M898.86 144.00 L898.86 176.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M895.49 144.00 L902.23 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M895.49 176.00 L902.23 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M892.12 144.00 L905.60 144.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M888.75 144.00 L895.49 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M902.23 144.00 L908.96 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M892.12 176.00 L905.60 176.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M888.75 176.00 L895.49 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M902.23 176.00 L908.96 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M915.70 176.00 L915.70 144.00 L939.29 176.00 L939.29 144.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M912.33 176.00 L919.07 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M935.92 144.00 L942.65 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M976.35 147.20 L969.61 144.00 L959.50 144.00 L952.76 150.40 L952.76 169.60 L959.50 176.00 L969.61 176.00 L976.35 172.80" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M972.98 147.20 L979.71 147.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M972.98 172.80 L979.71 172.80" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M996.56 144.00 L996.56 176.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M993.19 144.00 L999.93 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M993.19 176.00 L999.93 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M989.82 144.00 L1003.30 144.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M986.45 144.00 L993.19 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M999.93 144.00 L1006.67 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M989.82 176.00 L1003.30 176.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M986.45 176.00 L993.19 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M999.93 176.00 L1006.67 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1013.40 176.00 L1013.40 144.00 L1030.25 144.00 L1036.99 150.40 L1036.99 156.80 L1030.25 163.20 L1013.40 163.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M1010.04 176.00 L1016.77 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1010.04 163.20 L1016.77 163.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1057.20 144.00 L1057.20 176.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M1053.83 144.00 L1060.57 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1053.83 176.00 L1060.57 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1050.46 144.00 L1063.94 144.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M1047.10 144.00 L1053.83 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1060.57 144.00 L1067.31 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1050.46 176.00 L1063.94 176.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M1047.10 176.00 L1053.83 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1060.57 176.00 L1067.31 176.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1080.79 144.00 L1090.89 144.00 L1097.63 150.40 L1097.63 169.60 L1090.89 176.00 L1080.79 176.00 L1074.05 169.60 L1074.05 150.40 L1080.79 144.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M1077.42 144.00 L1084.15 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1077.42 144.00 L1084.15 144.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1004.00 224.00 L1006.10 215.64 L1014.39 218.00 L1008.20 212.00 L1014.39 206.00 L1006.10 208.36 L1004.00 200.00 L1001.90 208.36 L993.61 206.00 L999.80 212.00 L993.61 218.00 L1001.90 215.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1039.00 224.00 L1041.10 215.64 L1049.39 218.00 L1043.20 212.00 L1049.39 206.00 L1041.10 208.36 L1039.00 200.00 L1036.90 208.36 L1028.61 206.00 L1034.80 212.00 L1028.61 218.00 L1036.90 215.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M1074.00 224.00 L1076.10 215.64 L1084.39 218.00 L1078.20 212.00 L1084.39 206.00 L1076.10 208.36 L1074.00 200.00 L1071.90 208.36 L1063.61 206.00 L1069.80 212.00 L1063.61 218.00 L1071.90 215.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1109.00 224.00 L1111.10 215.64 L1119.39 218.00 L1113.20 212.00 L1119.39 206.00 L1111.10 208.36 L1109.00 200.00 L1106.90 208.36 L1098.61 206.00 L1104.80 212.00 L1098.61 218.00 L1106.90 215.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M845.32 196.00 L818.00 196.00 L818.00 228.00 L845.32 228.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M841.41 196.00 L849.22 196.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M841.41 228.00 L849.22 228.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M818.00 212.00 L837.51 212.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M814.10 212.00 L821.90 212.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M833.61 212.00 L841.41 212.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M860.93 228.00 L860.93 196.00 L880.44 196.00 L888.24 202.40 L888.24 208.80 L880.44 215.20 L860.93 215.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M857.02 228.00 L864.83 228.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M857.02 215.20 L864.83 215.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M872.63 215.20 L888.24 228.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M868.73 215.20 L876.54 215.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M884.34 228.00 L892.15 228.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M903.85 228.00 L919.46 196.00 L935.07 228.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M899.95 228.00 L907.76 228.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M931.17 228.00 L938.98 228.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M911.66 215.20 L927.27 215.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M907.76 215.20 L915.56 215.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M923.37 215.20 L931.17 215.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M946.78 196.00 L978.00 196.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M942.88 196.00 L950.68 196.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M974.10 196.00 L981.90 196.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M962.39 196.00 L962.39 228.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M958.49 196.00 L966.29 196.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M958.49 228.00 L966.29 228.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M961.00 276.00 L963.10 267.64 L971.39 270.00 L965.20 264.00 L971.39 258.00 L963.10 260.36 L961.00 252.00 L958.90 260.36 L950.61 258.00 L956.80 264.00 L950.61 270.00 L958.90 267.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M996.00 276.00 L998.10 267.64 L1006.39 270.00 L1000.20 264.00 L1006.39 258.00 L998.10 260.36 L996.00 252.00 L993.90 260.36 L985.61 258.00 L991.80 264.00 L985.61 270.00 L993.90 267.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1031.00 276.00 L1033.10 267.64 L1041.39 270.00 L1035.20 264.00 L1041.39 258.00 L1033.10 260.36 L1031.00 252.00 L1028.90 260.36 L1020.61 258.00 L1026.80 264.00 L1020.61 270.00 L1028.90 267.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M1066.00 276.00 L1068.10 267.64 L1076.39 270.00 L1070.20 264.00 L1076.39 258.00 L1068.10 260.36 L1066.00 252.00 L1063.90 260.36 L1055.61 258.00 L1061.80 264.00 L1055.61 270.00 L1063.90 267.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1101.00 276.00 L1103.10 267.64 L1111.39 270.00 L1105.20 264.00 L1111.39 258.00 L1103.10 260.36 L1101.00 252.00 L1098.90 260.36 L1090.61 258.00 L1096.80 264.00 L1090.61 270.00 L1098.90 267.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M695.00 248.00 L710.00 280.00 L725.00 248.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M691.25 248.00 L698.75 248.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M721.25 248.00 L728.75 248.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M762.50 248.00 L736.25 248.00 L736.25 280.00 L762.50 280.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M758.75 248.00 L766.25 248.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M758.75 280.00 L766.25 280.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M736.25 264.00 L755.00 264.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M732.50 264.00 L740.00 264.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M751.25 264.00 L758.75 264.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M777.50 280.00 L777.50 248.00 L796.25 248.00 L803.75 254.40 L803.75 260.80 L796.25 267.20 L777.50 267.20" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M773.75 280.00 L781.25 280.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M773.75 267.20 L781.25 267.20" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M788.75 267.20 L803.75 280.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M785.00 267.20 L792.50 267.20" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M800.00 280.00 L807.50 280.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M818.75 248.00 L818.75 280.00 L837.50 280.00 L845.00 276.80 L845.00 267.20 L837.50 264.00 L818.75 264.00 L837.50 264.00 L843.12 260.80 L843.12 251.20 L837.50 248.00 L818.75 248.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M815.00 248.00 L822.50 248.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M815.00 248.00 L822.50 248.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M860.00 248.00 L875.00 280.00 L890.00 248.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M856.25 248.00 L863.75 248.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M886.25 248.00 L893.75 248.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M901.25 280.00 L901.25 248.00 L916.25 270.40 L931.25 248.00 L931.25 280.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M897.50 280.00 L905.00 280.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M927.50 280.00 L935.00 280.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M722.69 300.00 L695.00 300.00 L695.00 332.00 L722.69 332.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M718.74 300.00 L726.65 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M718.74 332.00 L726.65 332.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M695.00 316.00 L714.78 316.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M691.04 316.00 L698.96 316.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M710.82 316.00 L718.74 316.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M738.52 300.00 L770.16 300.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M734.56 300.00 L742.47 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M766.21 300.00 L774.12 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M754.34 300.00 L754.34 332.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M750.38 300.00 L758.30 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M750.38 332.00 L758.30 332.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M801.81 300.00 L817.64 332.00 L833.46 300.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M797.86 300.00 L805.77 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M829.51 300.00 L837.42 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M873.02 300.00 L845.33 300.00 L845.33 332.00 L873.02 332.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M869.07 300.00 L876.98 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M869.07 332.00 L876.98 332.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M845.33 316.00 L865.11 316.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M841.37 316.00 L849.29 316.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M861.15 316.00 L869.07 316.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M888.85 332.00 L888.85 300.00 L908.63 300.00 L916.54 306.40 L916.54 312.80 L908.63 319.20 L888.85 319.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M884.89 332.00 L892.80 332.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M884.89 319.20 L892.80 319.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M900.71 319.20 L916.54 332.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M896.76 319.20 L904.67 319.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M912.58 332.00 L920.49 332.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M932.36 300.00 L932.36 332.00 L952.14 332.00 L960.05 328.80 L960.05 319.20 L952.14 316.00 L932.36 316.00 L952.14 316.00 L958.08 312.80 L958.08 303.20 L952.14 300.00 L932.36 300.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M928.41 300.00 L936.32 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M928.41 300.00 L936.32 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M975.88 300.00 L991.70 332.00 L1007.53 300.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M971.92 300.00 L979.84 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1003.57 300.00 L1011.48 300.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1019.40 332.00 L1019.40 300.00 L1035.22 322.40 L1051.04 300.00 L1051.04 332.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M1015.44 332.00 L1023.35 332.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1047.09 332.00 L1055.00 332.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M723.00 352.00 L695.00 352.00 L695.00 384.00 L723.00 384.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M719.00 352.00 L727.00 352.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M719.00 384.00 L727.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M695.00 368.00 L715.00 368.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M691.00 368.00 L699.00 368.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M711.00 368.00 L719.00 368.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M739.00 384.00 L739.00 352.00 L759.00 352.00 L767.00 358.40 L767.00 364.80 L759.00 371.20 L739.00 371.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M735.00 384.00 L743.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M735.00 371.20 L743.00 371.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M751.00 371.20 L767.00 384.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M747.00 371.20 L755.00 371.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M763.00 384.00 L771.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M783.00 384.00 L799.00 352.00 L815.00 384.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M779.00 384.00 L787.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M811.00 384.00 L819.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M791.00 371.20 L807.00 371.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M787.00 371.20 L795.00 371.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M803.00 371.20 L811.00 371.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M827.00 352.00 L859.00 352.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M823.00 352.00 L831.00 352.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M855.00 352.00 L863.00 352.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M843.00 352.00 L843.00 384.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M839.00 352.00 L847.00 352.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M839.00 384.00 L847.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M891.00 384.00 L907.00 352.00 L923.00 384.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M887.00 384.00 L895.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M919.00 384.00 L927.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M899.00 371.20 L915.00 371.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M895.00 371.20 L903.00 371.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M911.00 371.20 L919.00 371.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M935.00 384.00 L935.00 352.00 L955.00 352.00 L963.00 358.40 L963.00 364.80 L955.00 371.20 L935.00 371.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M931.00 384.00 L939.00 384.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M931.00 371.20 L939.00 371.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M979.00 352.00 L995.00 384.00 L1011.00 352.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M975.00 352.00 L983.00 352.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1007.00 352.00 L1015.00 352.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1023.00 352.00 L1023.00 384.00 L1039.00 384.00 L1051.00 377.60 L1051.00 358.40 L1039.00 352.00 L1023.00 352.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M1019.00 352.00 L1027.00 352.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M1019.00 352.00 L1027.00 352.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M881.00 432.00 L883.10 423.64 L891.39 426.00 L885.20 420.00 L891.39 414.00 L883.10 416.36 L881.00 408.00 L878.90 416.36 L870.61 414.00 L876.80 420.00 L870.61 426.00 L878.90 423.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M916.00 432.00 L918.10 423.64 L926.39 426.00 L920.20 420.00 L926.39 414.00 L918.10 416.36 L916.00 408.00 L913.90 416.36 L905.61 414.00 L911.80 420.00 L905.61 426.00 L913.90 423.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M951.00 432.00 L953.10 423.64 L961.39 426.00 L955.20 420.00 L961.39 414.00 L953.10 416.36 L951.00 408.00 L948.90 416.36 L940.61 414.00 L946.80 420.00 L940.61 426.00 L948.90 423.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M986.00 432.00 L988.10 423.64 L996.39 426.00 L990.20 420.00 L996.39 414.00 L988.10 416.36 L986.00 408.00 L983.90 416.36 L975.61 414.00 L981.80 420.00 L975.61 426.00 L983.90 423.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1021.00 432.00 L1023.10 423.64 L1031.39 426.00 L1025.20 420.00 L1031.39 414.00 L1023.10 416.36 L1021.00 408.00 L1018.90 416.36 L1010.61 414.00 L1016.80 420.00 L1010.61 426.00 L1018.90 423.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M1056.00 432.00 L1058.10 423.64 L1066.39 426.00 L1060.20 420.00 L1066.39 414.00 L1058.10 416.36 L1056.00 408.00 L1053.90 416.36 L1045.61 414.00 L1051.80 420.00 L1045.61 426.00 L1053.90 423.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1091.00 432.00 L1093.10 423.64 L1101.39 426.00 L1095.20 420.00 L1101.39 414.00 L1093.10 416.36 L1091.00 408.00 L1088.90 416.36 L1080.61 414.00 L1086.80 420.00 L1080.61 426.00 L1088.90 423.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M695.00 404.00 L695.00 436.00 L710.24 436.00 L721.67 429.60 L721.67 410.40 L710.24 404.00 L695.00 404.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M691.19 404.00 L698.81 404.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M691.19 404.00 L698.81 404.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M763.57 404.00 L736.90 404.00 L736.90 436.00 L763.57 436.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M759.76 404.00 L767.38 404.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M759.76 436.00 L767.38 436.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M736.90 420.00 L755.95 420.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M733.10 420.00 L740.71 420.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M752.14 420.00 L759.76 420.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M778.81 404.00 L794.05 436.00 L809.29 404.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M775.00 404.00 L782.62 404.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M805.48 404.00 L813.10 404.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M820.71 436.00 L820.71 404.00 L835.95 426.40 L851.19 404.00 L851.19 436.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M816.90 436.00 L824.52 436.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M847.38 436.00 L855.00 436.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M723.82 456.00 L695.00 456.00 L695.00 488.00 L723.82 488.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M719.71 456.00 L727.94 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M719.71 488.00 L727.94 488.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M695.00 472.00 L715.59 472.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M690.88 472.00 L699.12 472.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M711.47 472.00 L719.71 472.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M740.29 456.00 L773.24 456.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M736.18 456.00 L744.41 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M769.12 456.00 L777.35 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M756.76 456.00 L756.76 488.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M752.65 456.00 L760.88 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M752.65 488.00 L760.88 488.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M806.18 456.00 L806.18 488.00 L822.65 488.00 L835.00 481.60 L835.00 462.40 L822.65 456.00 L806.18 456.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M802.06 456.00 L810.29 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M802.06 456.00 L810.29 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M880.29 456.00 L851.47 456.00 L851.47 488.00 L880.29 488.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M876.18 456.00 L884.41 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M876.18 488.00 L884.41 488.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M851.47 472.00 L872.06 472.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M847.35 472.00 L855.59 472.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M867.94 472.00 L876.18 472.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M896.76 456.00 L913.24 488.00 L929.71 456.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M892.65 456.00 L900.88 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M925.59 456.00 L933.82 456.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M970.88 459.20 L962.65 456.00 L950.29 456.00 L942.06 459.20 L942.06 468.80 L970.88 475.20 L970.88 484.80 L962.65 488.00 L950.29 488.00 L942.06 484.80" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M966.76 459.20 L975.00 459.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M937.94 484.80 L946.18 484.80" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M881.00 536.00 L883.10 527.64 L891.39 530.00 L885.20 524.00 L891.39 518.00 L883.10 520.36 L881.00 512.00 L878.90 520.36 L870.61 518.00 L876.80 524.00 L870.61 530.00 L878.90 527.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M916.00 536.00 L918.10 527.64 L926.39 530.00 L920.20 524.00 L926.39 518.00 L918.10 520.36 L916.00 512.00 L913.90 520.36 L905.61 518.00 L911.80 524.00 L905.61 530.00 L913.90 527.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M951.00 536.00 L953.10 527.64 L961.39 530.00 L955.20 524.00 L961.39 518.00 L953.10 520.36 L951.00 512.00 L948.90 520.36 L940.61 518.00 L946.80 524.00 L940.61 530.00 L948.90 527.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M986.00 536.00 L988.10 527.64 L996.39 530.00 L990.20 524.00 L996.39 518.00 L988.10 520.36 L986.00 512.00 L983.90 520.36 L975.61 518.00 L981.80 524.00 L975.61 530.00 L983.90 527.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1021.00 536.00 L1023.10 527.64 L1031.39 530.00 L1025.20 524.00 L1031.39 518.00 L1023.10 520.36 L1021.00 512.00 L1018.90 520.36 L1010.61 518.00 L1016.80 524.00 L1010.61 530.00 L1018.90 527.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M1056.00 536.00 L1058.10 527.64 L1066.39 530.00 L1060.20 524.00 L1066.39 518.00 L1058.10 520.36 L1056.00 512.00 L1053.90 520.36 L1045.61 518.00 L1051.80 524.00 L1045.61 530.00 L1053.90 527.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1091.00 536.00 L1093.10 527.64 L1101.39 530.00 L1095.20 524.00 L1101.39 518.00 L1093.10 520.36 L1091.00 512.00 L1088.90 520.36 L1080.61 518.00 L1086.80 524.00 L1080.61 530.00 L1088.90 527.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M722.32 508.00 L695.00 508.00 L695.00 540.00 L722.32 540.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M718.41 508.00 L726.22 508.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M718.41 540.00 L726.22 540.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M695.00 524.00 L714.51 524.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M691.10 524.00 L698.90 524.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M710.61 524.00 L718.41 524.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M737.93 540.00 L737.93 508.00 L757.44 508.00 L765.24 514.40 L765.24 520.80 L757.44 527.20 L737.93 527.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M734.02 540.00 L741.83 540.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M734.02 527.20 L741.83 527.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M749.63 527.20 L765.24 540.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M745.73 527.20 L753.54 527.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M761.34 540.00 L769.15 540.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M780.85 540.00 L796.46 508.00 L812.07 540.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M776.95 540.00 L784.76 540.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M808.17 540.00 L815.98 540.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M788.66 527.20 L804.27 527.20" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M784.76 527.20 L792.56 527.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M800.37 527.20 L808.17 527.20" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M823.78 508.00 L855.00 508.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M819.88 508.00 L827.68 508.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M851.10 508.00 L858.90 508.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M839.39 508.00 L839.39 540.00" fill="none" stroke="#342127" stroke-width="5.120000000000001" />
+  <path d="M835.49 508.00 L843.29 508.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M835.49 540.00 L843.29 540.00" fill="none" stroke="#342127" stroke-width="2.2399999999999998" />
+  <path d="M961.00 588.00 L963.10 579.64 L971.39 582.00 L965.20 576.00 L971.39 570.00 L963.10 572.36 L961.00 564.00 L958.90 572.36 L950.61 570.00 L956.80 576.00 L950.61 582.00 L958.90 579.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M996.00 588.00 L998.10 579.64 L1006.39 582.00 L1000.20 576.00 L1006.39 570.00 L998.10 572.36 L996.00 564.00 L993.90 572.36 L985.61 570.00 L991.80 576.00 L985.61 582.00 L993.90 579.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1031.00 588.00 L1033.10 579.64 L1041.39 582.00 L1035.20 576.00 L1041.39 570.00 L1033.10 572.36 L1031.00 564.00 L1028.90 572.36 L1020.61 570.00 L1026.80 576.00 L1020.61 582.00 L1028.90 579.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M1066.00 588.00 L1068.10 579.64 L1076.39 582.00 L1070.20 576.00 L1076.39 570.00 L1068.10 572.36 L1066.00 564.00 L1063.90 572.36 L1055.61 570.00 L1061.80 576.00 L1055.61 582.00 L1063.90 579.64 Z" fill="#d69a37" stroke="none" stroke-width="3" />
+  <path d="M1101.00 588.00 L1103.10 579.64 L1111.39 582.00 L1105.20 576.00 L1111.39 570.00 L1103.10 572.36 L1101.00 564.00 L1098.90 572.36 L1090.61 570.00 L1096.80 576.00 L1090.61 582.00 L1098.90 579.64 Z" fill="#aa3529" stroke="none" stroke-width="3" />
+  <path d="M695.00 560.00 L710.00 592.00 L725.00 560.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M691.25 560.00 L698.75 560.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M721.25 560.00 L728.75 560.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M762.50 560.00 L736.25 560.00 L736.25 592.00 L762.50 592.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M758.75 560.00 L766.25 560.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M758.75 592.00 L766.25 592.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M736.25 576.00 L755.00 576.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M732.50 576.00 L740.00 576.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M751.25 576.00 L758.75 576.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M777.50 592.00 L777.50 560.00 L796.25 560.00 L803.75 566.40 L803.75 572.80 L796.25 579.20 L777.50 579.20" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M773.75 592.00 L781.25 592.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M773.75 579.20 L781.25 579.20" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M788.75 579.20 L803.75 592.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M785.00 579.20 L792.50 579.20" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M800.00 592.00 L807.50 592.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M818.75 560.00 L818.75 592.00 L837.50 592.00 L845.00 588.80 L845.00 579.20 L837.50 576.00 L818.75 576.00 L837.50 576.00 L843.12 572.80 L843.12 563.20 L837.50 560.00 L818.75 560.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M815.00 560.00 L822.50 560.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M815.00 560.00 L822.50 560.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M860.00 560.00 L875.00 592.00 L890.00 560.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M856.25 560.00 L863.75 560.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M886.25 560.00 L893.75 560.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M901.25 592.00 L901.25 560.00 L916.25 582.40 L931.25 560.00 L931.25 592.00" fill="none" stroke="#681d29" stroke-width="5.120000000000001" />
+  <path d="M897.50 592.00 L905.00 592.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M927.50 592.00 L935.00 592.00" fill="none" stroke="#681d29" stroke-width="2.2399999999999998" />
+  <path d="M27.16 66.00 L25.58 69.00 L24.13 72.00 L22.86 75.00 L21.79 78.00 L20.95 81.00 L20.37 84.00 L20.06 87.00 L20.02 90.00 L20.26 93.00 L20.77 96.00 L21.53 99.00 L22.54 102.00 L23.76 105.00 L25.16 108.00 L26.71 111.00 L28.37 114.00 L30.10 117.00 L31.84 120.00 L33.57 123.00 L35.23 126.00 L36.79 129.00 L38.19 132.00 L39.42 135.00 L40.43 138.00 L41.21 141.00 L41.73 144.00 L41.98 147.00 L41.95 150.00 L41.64 153.00 L41.07 156.00 L40.24 159.00 L39.18 162.00 L37.91 165.00 L36.47 168.00 L34.89 171.00 L33.22 174.00 L31.48 177.00 L29.74 180.00 L28.02 183.00 L26.38 186.00 L24.86 189.00 L23.49 192.00 L22.31 195.00 L21.35 198.00 L20.64 201.00 L20.18 204.00 L20.00 207.00 L20.10 210.00 L20.47 213.00 L21.11 216.00 L21.99 219.00 L23.11 222.00 L24.42 225.00 L25.90 228.00 L27.50 231.00 L29.20 234.00 L30.94 237.00 L32.68 240.00 L34.38 243.00 L36.00 246.00 L37.49 249.00 L38.81 252.00 L39.94 255.00 L40.84 258.00 L41.50 261.00 L41.88 264.00 L42.00 267.00 L41.84 270.00 L41.40 273.00 L40.70 276.00 L39.76 279.00 L38.59 282.00 L37.24 285.00 L35.72 288.00 L34.09 291.00 L32.38 294.00 L30.64 297.00 L28.90 300.00 L27.22 303.00 L25.63 306.00 L24.18 309.00 L22.90 312.00 L21.82 315.00 L20.98 318.00 L20.39 321.00 L20.06 324.00 L20.02 327.00 L20.24 330.00 L20.75 333.00 L21.50 336.00 L22.50 339.00 L23.72 342.00 L25.11 345.00 L26.66 348.00 L28.32 351.00 L30.04 354.00 L31.79 357.00 L33.51 360.00 L35.18 363.00 L36.73 366.00 L38.15 369.00 L39.38 372.00 L40.40 375.00 L41.19 378.00 L41.72 381.00 L41.97 384.00 L41.95 387.00 L41.66 390.00 L41.09 393.00 L40.27 396.00 L39.22 399.00 L37.96 402.00 L36.52 405.00 L34.95 408.00 L33.27 411.00 L31.54 414.00 L29.79 417.00 L28.08 420.00 L26.44 423.00 L24.91 426.00 L23.54 429.00 L22.35 432.00 L21.38 435.00 L20.66 438.00 L20.20 441.00 L20.00 444.00 L20.09 447.00 L20.45 450.00 L21.08 453.00 L21.96 456.00 L23.07 459.00 L24.37 462.00 L25.85 465.00 L27.45 468.00 L29.14 471.00 L30.88 474.00 L32.62 477.00 L34.33 480.00 L35.95 483.00 L37.44 486.00 L38.77 489.00 L39.90 492.00 L40.81 495.00 L41.48 498.00 L41.88 501.00 L42.00 504.00 L41.85 507.00 L41.42 510.00 L40.73 513.00 L39.79 516.00 L38.64 519.00 L37.29 522.00 L35.78 525.00 L34.15 528.00 L32.44 531.00 L30.70 534.00 L28.96 537.00 L27.27 540.00 L25.68 543.00 L24.22 546.00 L22.94 549.00 L21.85 552.00 L21.00 555.00 L20.40 558.00 L20.07 561.00 L20.01 564.00 L20.23 567.00 L20.72 570.00 L21.48 573.00 L22.47 576.00 L23.67 579.00 L25.06 582.00 L26.61 585.00 L28.26 588.00 L29.98 591.00 L31.73 594.00 L33.45 597.00 L35.12 600.00 L36.68 603.00 L38.10 606.00 L39.34 609.00 L40.37 612.00 L41.17 615.00" fill="none" stroke="#175452" stroke-width="4" />
+  <ellipse cx="31" cy="97" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="97.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="102.61184461652316" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="102.61184461652316" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="97.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="91.38815538347684" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="91.38815538347684" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="97" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="31" cy="156" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="156.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="161.61184461652317" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="161.61184461652317" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="156.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="150.38815538347683" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="150.38815538347683" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="156" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="31" cy="215" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="215.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="220.61184461652317" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="220.61184461652317" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="215.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="209.38815538347683" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="209.38815538347683" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="215" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="31" cy="274" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="274.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="279.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="279.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="274.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="268.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="268.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="274" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="31" cy="333" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="333.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="338.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="338.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="333.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="327.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="327.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="333" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="31" cy="392" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="392.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="397.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="397.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="392.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="386.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="386.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="392" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="31" cy="451" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="451.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="456.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="456.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="451.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="445.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="445.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="451" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="31" cy="510" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="510.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="515.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="515.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="510.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="504.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="504.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="510" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="31" cy="569" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="37.480000000000004" cy="569.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="574.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.76" cy="574.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="24.52" cy="569.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="27.759999999999998" cy="563.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="34.24" cy="563.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="31" cy="569" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <path d="M1165.16 66.00 L1163.58 69.00 L1162.13 72.00 L1160.86 75.00 L1159.79 78.00 L1158.95 81.00 L1158.37 84.00 L1158.06 87.00 L1158.02 90.00 L1158.26 93.00 L1158.77 96.00 L1159.53 99.00 L1160.54 102.00 L1161.76 105.00 L1163.16 108.00 L1164.71 111.00 L1166.37 114.00 L1168.10 117.00 L1169.84 120.00 L1171.57 123.00 L1173.23 126.00 L1174.79 129.00 L1176.19 132.00 L1177.42 135.00 L1178.43 138.00 L1179.21 141.00 L1179.73 144.00 L1179.98 147.00 L1179.95 150.00 L1179.64 153.00 L1179.07 156.00 L1178.24 159.00 L1177.18 162.00 L1175.91 165.00 L1174.47 168.00 L1172.89 171.00 L1171.22 174.00 L1169.48 177.00 L1167.74 180.00 L1166.02 183.00 L1164.38 186.00 L1162.86 189.00 L1161.49 192.00 L1160.31 195.00 L1159.35 198.00 L1158.64 201.00 L1158.18 204.00 L1158.00 207.00 L1158.10 210.00 L1158.47 213.00 L1159.11 216.00 L1159.99 219.00 L1161.11 222.00 L1162.42 225.00 L1163.90 228.00 L1165.50 231.00 L1167.20 234.00 L1168.94 237.00 L1170.68 240.00 L1172.38 243.00 L1174.00 246.00 L1175.49 249.00 L1176.81 252.00 L1177.94 255.00 L1178.84 258.00 L1179.50 261.00 L1179.88 264.00 L1180.00 267.00 L1179.84 270.00 L1179.40 273.00 L1178.70 276.00 L1177.76 279.00 L1176.59 282.00 L1175.24 285.00 L1173.72 288.00 L1172.09 291.00 L1170.38 294.00 L1168.64 297.00 L1166.90 300.00 L1165.22 303.00 L1163.63 306.00 L1162.18 309.00 L1160.90 312.00 L1159.82 315.00 L1158.98 318.00 L1158.39 321.00 L1158.06 324.00 L1158.02 327.00 L1158.24 330.00 L1158.75 333.00 L1159.50 336.00 L1160.50 339.00 L1161.72 342.00 L1163.11 345.00 L1164.66 348.00 L1166.32 351.00 L1168.04 354.00 L1169.79 357.00 L1171.51 360.00 L1173.18 363.00 L1174.73 366.00 L1176.15 369.00 L1177.38 372.00 L1178.40 375.00 L1179.19 378.00 L1179.72 381.00 L1179.97 384.00 L1179.95 387.00 L1179.66 390.00 L1179.09 393.00 L1178.27 396.00 L1177.22 399.00 L1175.96 402.00 L1174.52 405.00 L1172.95 408.00 L1171.27 411.00 L1169.54 414.00 L1167.79 417.00 L1166.08 420.00 L1164.44 423.00 L1162.91 426.00 L1161.54 429.00 L1160.35 432.00 L1159.38 435.00 L1158.66 438.00 L1158.20 441.00 L1158.00 444.00 L1158.09 447.00 L1158.45 450.00 L1159.08 453.00 L1159.96 456.00 L1161.07 459.00 L1162.37 462.00 L1163.85 465.00 L1165.45 468.00 L1167.14 471.00 L1168.88 474.00 L1170.62 477.00 L1172.33 480.00 L1173.95 483.00 L1175.44 486.00 L1176.77 489.00 L1177.90 492.00 L1178.81 495.00 L1179.48 498.00 L1179.88 501.00 L1180.00 504.00 L1179.85 507.00 L1179.42 510.00 L1178.73 513.00 L1177.79 516.00 L1176.64 519.00 L1175.29 522.00 L1173.78 525.00 L1172.15 528.00 L1170.44 531.00 L1168.70 534.00 L1166.96 537.00 L1165.27 540.00 L1163.68 543.00 L1162.22 546.00 L1160.94 549.00 L1159.85 552.00 L1159.00 555.00 L1158.40 558.00 L1158.07 561.00 L1158.01 564.00 L1158.23 567.00 L1158.72 570.00 L1159.48 573.00 L1160.47 576.00 L1161.67 579.00 L1163.06 582.00 L1164.61 585.00 L1166.26 588.00 L1167.98 591.00 L1169.73 594.00 L1171.45 597.00 L1173.12 600.00 L1174.68 603.00 L1176.10 606.00 L1177.34 609.00 L1178.37 612.00 L1179.17 615.00" fill="none" stroke="#175452" stroke-width="4" />
+  <ellipse cx="1169" cy="97" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="97.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="102.61184461652316" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="102.61184461652316" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="97.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="91.38815538347684" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="91.38815538347684" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="97" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="1169" cy="156" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="156.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="161.61184461652317" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="161.61184461652317" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="156.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="150.38815538347683" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="150.38815538347683" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="156" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="1169" cy="215" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="215.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="220.61184461652317" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="220.61184461652317" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="215.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="209.38815538347683" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="209.38815538347683" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="215" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="1169" cy="274" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="274.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="279.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="279.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="274.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="268.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="268.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="274" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="1169" cy="333" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="333.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="338.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="338.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="333.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="327.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="327.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="333" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="1169" cy="392" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="392.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="397.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="397.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="392.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="386.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="386.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="392" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="1169" cy="451" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="451.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="456.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="456.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="451.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="445.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="445.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="451" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="1169" cy="510" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="510.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="515.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="515.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="510.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="504.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="504.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="510" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+  <ellipse cx="1169" cy="569" rx="12" ry="12" fill="#681d29" stroke="#fac85c" stroke-width="2" />
+  <ellipse cx="1175.48" cy="569.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="574.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="574.6118446165232" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1162.52" cy="569.0" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1165.76" cy="563.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1172.24" cy="563.3881553834768" rx="2.88" ry="2.88" fill="#ffeab5" stroke="none" stroke-width="1" />
+  <ellipse cx="1169" cy="569" rx="3.3600000000000003" ry="3.3600000000000003" fill="#d69a37" stroke="#342127" stroke-width="1.5" />
+</svg>

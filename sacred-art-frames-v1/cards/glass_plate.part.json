@@ -1,0 +1,16 @@
+{
+  "name": "glass_plate",
+  "kind": "prop",
+  "ja": "色ガラス",
+  "words": [
+    "色ガラス",
+    "stained glass"
+  ],
+  "module": "parts.py",
+  "call": "plate('glass')",
+  "never": [
+    "現存作の複製",
+    "寸法を伴う空間配置"
+  ],
+  "from": "cartoon.py, surface.py, film.py / MIT. Text references in 資料.md"
+}

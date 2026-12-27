@@ -1,0 +1,5 @@
+kind,frames,full_Y_step,window_step_area,window_red_step_area,full_Y_reversals,full_red_reversals,local_Y_rev_per_s
+panel,120,0.000865,0.000199,3.6e-05,0,0,1
+book,120,0.002627,0.174262,0.019766,0,0,1
+glass,120,9e-05,0.039551,9e-05,0,0,0
+mosaic,120,0.000327,0.08025,0.012071,0,0,0
